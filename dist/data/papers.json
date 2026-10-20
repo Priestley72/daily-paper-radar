@@ -2,7 +2,7 @@
   {
     "date": "2026-09-29",
     "title": "从能力蒸馏到可控生成：9 月 29 日（待补齐）",
-    "summary": "本期已核验 48 篇，覆盖能力蒸馏、推理效率、视觉与音乐生成，以及智能体训练和机器人执行。新增卡片关注训练引擎概率校准、修图工具参数生成、上下文数据合成与有效模型深度。编辑建议先看 MALA、YuE2 和 Physical Coding。最近核对 API 为 109 篇、页面为 105 篇，差异尚待复核；本期仍未完整，优先论文精读待补齐。",
+    "summary": "本期已核验 52 篇，覆盖能力蒸馏、推理效率、视觉与音乐生成，以及智能体训练和机器人执行。新增卡片关注训练引擎概率校准、修图工具参数生成、上下文数据合成与有效模型深度。编辑建议先看 MALA、YuE2 和 Physical Coding。最近核对 API 为 109 篇、页面为 105 篇，差异尚待复核；本期仍未完整，优先论文精读待补齐。",
     "papers": [
       {
         "id": "2609.29233",
@@ -771,6 +771,70 @@
         "github": "https://github.com/ahmedheakl/VQS",
         "huggingface": "https://huggingface.co/papers/2609.33855",
         "arxiv": "https://arxiv.org/abs/2609.33855"
+      },
+      {
+        "id": "2609.32241",
+        "title": "Residual Transferability in Neural Image Watermarking",
+        "authors": "Ziping Dong、Qi Li 等",
+        "topics": [
+          "图像水印",
+          "安全"
+        ],
+        "explainer": "论文用残差可迁移性衡量图像水印证据转移到无关图片后仍能被解码的程度。受控实验指出，系统间差异主要与架构设计有关，并分析让水印更依赖原始载体图像的机制。作者另提出无需重设计架构的 CoverLock，在已有高可迁移系统中改善抗伪造与鲁棒性之间的权衡。",
+        "why": "编辑判断：适合关注水印真实性而不只是检测率的人。应区分水印能否抗编辑与能否防伪造，这两类安全目标不同，降低迁移性也需检查正常解码的代价。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2609.32241",
+        "arxiv": "https://arxiv.org/abs/2609.32241"
+      },
+      {
+        "id": "2609.35743",
+        "title": "InfiniHand: Streaming World-Space Hand Motion Estimation from Egocentric Video",
+        "authors": "Kerui Ren、Kaiwen Song 等",
+        "topics": [
+          "手部重建",
+          "流式视觉"
+        ],
+        "explainer": "InfiniHand 从未标定的第一视角视频直接联合估计手部参数、相机轨迹与世界空间手部位置，避免独立手姿和 SLAM 串联系统的误差累积。框架结合持续时空记忆与手部中心特征，先学习相机空间先验，再训练流式世界重建。论文报告基准精度、漂移和吞吐改善，并测试野外视频。",
+        "why": "编辑判断：适合关注可穿戴感知及长视频手部跟踪的人。应重点检查相机运动与手部运动的解耦能力，以及速度测试的硬件和输入分辨率是否可比。",
+        "priority": null,
+        "project": "https://infinihand.github.io/",
+        "github": "https://github.com/infinihand/InfiniHand",
+        "huggingface": "https://huggingface.co/papers/2609.35743",
+        "arxiv": "https://arxiv.org/abs/2609.35743"
+      },
+      {
+        "id": "2609.35734",
+        "title": "GeoVerse: World-Consistent Novel View Synthesis in Geometric Latent Space",
+        "authors": "Kerui Ren、Tao Lu 等",
+        "topics": [
+          "新视角合成",
+          "三维生成"
+        ],
+        "explainer": "GeoVerse 在预训练三维模型的几何潜空间生成新视角，并通过适配器注入视频生成模型的多层外观特征，以补全未观察区域。全局空间记忆持续整合已观察和合成内容，再重投影为目标视角引导，约束后续预测共享场景结构。论文报告视觉质量和跨视角几何一致性的改善。",
+        "why": "编辑判断：适合关注稀疏输入下场景补全的人。全局记忆也可能保留早期生成错误，因此值得检查长轨迹、多次回访和未见区域中一致性的实际边界。",
+        "priority": null,
+        "project": "https://geoverse-nvs.github.io/",
+        "github": "https://github.com/geoverse-nvs/GeoVerse",
+        "huggingface": "https://huggingface.co/papers/2609.35734",
+        "arxiv": "https://arxiv.org/abs/2609.35734"
+      },
+      {
+        "id": "2609.23033",
+        "title": "WaveFront Decoding: Parallelized Self-Speculative Decoding for Looped Language Models",
+        "authors": "Hyeongju Ha、Jae-Joon Kim 等",
+        "topics": [
+          "推理加速",
+          "循环模型"
+        ],
+        "explainer": "Wavefront Decoding 利用循环语言模型中间迭代输出提出草稿，并将不同 token、不同深度的状态批量送入共享循环块。对角波前同时推进浅层起草与深层验证，拒绝的草稿由完整深度预测修正，不再严格分开草稿和验证阶段。方法无需训练，并在多个任务类别测试加速效果。",
+        "why": "编辑判断：适合研究循环模型解码延迟的人。阅读时应区分普通波前调度与额外 KV 共享的收益，并核对不同采样设置是否保持完整深度的验证语义。",
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/summerbro-hhj/wavefront-decoding",
+        "huggingface": "https://huggingface.co/papers/2609.23033",
+        "arxiv": "https://arxiv.org/abs/2609.23033"
       }
     ]
   },
