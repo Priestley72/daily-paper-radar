@@ -2,7 +2,7 @@
   {
     "date": "2026-09-29",
     "title": "从能力蒸馏到可控生成：9 月 29 日（待补齐）",
-    "summary": "本期已核验 56 篇，覆盖能力蒸馏、推理效率、视觉与音乐生成，以及智能体训练和机器人执行。新增卡片关注训练引擎概率校准、修图工具参数生成、上下文数据合成与有效模型深度。编辑建议先看 MALA、YuE2 和 Physical Coding。最近核对 API 为 109 篇、页面为 105 篇，差异尚待复核；本期仍未完整，优先论文精读待补齐。",
+    "summary": "本期已核验 60 篇，覆盖能力蒸馏、推理效率、视觉与音乐生成，以及智能体训练和机器人执行。新增卡片关注训练引擎概率校准、修图工具参数生成、上下文数据合成与有效模型深度。编辑建议先看 MALA、YuE2 和 Physical Coding。最近核对 API 为 109 篇、页面为 105 篇，差异尚待复核；本期仍未完整，优先论文精读待补齐。",
     "papers": [
       {
         "id": "2609.29233",
@@ -899,6 +899,70 @@
         "github": "https://github.com/Hongyi-Du/Relic",
         "huggingface": "https://huggingface.co/papers/2609.32965",
         "arxiv": "https://arxiv.org/abs/2609.32965"
+      },
+      {
+        "id": "2609.34899",
+        "title": "ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport",
+        "authors": "Zhuchenyang Liu、Ziyi Wang 等",
+        "topics": [
+          "文档检索",
+          "蒸馏"
+        ],
+        "explainer": "ColNanoVDR 将多向量视觉文档检索的查询编码器蒸馏成小型文本模型，查询时仍使用教师已有索引。训练只需教师查询嵌入，不必编码和缓存所有文档页；带学习权重的最优传输对齐学生与教师 token，也不要求分词一一对应。论文给出与 MaxSim 分数误差的联系并评估查询效率。",
+        "why": "编辑判断：适合已有大型文档索引但查询编码成本高的场景。收益主要在查询侧，不能当作文档索引也被压缩；还应核对跨语言与复杂查询的质量损失。",
+        "priority": null,
+        "project": "https://huggingface.co/nanovdr",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2609.34899",
+        "arxiv": "https://arxiv.org/abs/2609.34899"
+      },
+      {
+        "id": "2609.35069",
+        "title": "RenderRank: Learning to Rerank Text with Compressed Visual Tokens",
+        "authors": "Seongtae Hong、Youngjoon Jang 等",
+        "topics": [
+          "文档重排",
+          "视觉压缩"
+        ],
+        "explainer": "RenderRank 将文档文字渲染成图像，用压缩视觉 token 进行查询相关性评分，减少每个候选文档的输入长度。训练先对齐文本教师的相关性分数，再优化同一查询下正负文档的相对得分。作者在普通与长文档检索数据集上比较排序质量、输入 token 数和实际吞吐。",
+        "why": "编辑判断：适合候选文档多、重排输入成本高的任务。应把文本渲染成本和视觉编码开销算入端到端比较，并关注版式、字号变化是否影响相关性判断。",
+        "priority": null,
+        "project": "https://huggingface.co/nlpai-lab/RenderRank-2B",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2609.35069",
+        "arxiv": "https://arxiv.org/abs/2609.35069"
+      },
+      {
+        "id": "2609.34060",
+        "title": "KVCMAS: Efficient KV cache Correction for Shared Context in Multi-Agent Systems",
+        "authors": "Hyesung Jeon、Hyeongju Ha 等",
+        "topics": [
+          "多智能体",
+          "缓存共享"
+        ],
+        "explainer": "KVCMAS 解决不同角色前缀令相同共享上下文产生不同 KV 缓存的问题。系统以紧凑低秩状态描述智能体间的缓存差异，沿工作流连续校正，不需额外参考预填充，并保留首个智能体的精确缓存。论文在语言及视觉语言工作负载中评估准确率、并发首 token 延迟和显存使用。",
+        "why": "编辑判断：适合共享主干、通过提示词分工的服务系统。应检查长流程中校正误差是否累积，以及高并发测试下节省显存与延迟的实际交换关系。",
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/hjeon2k/KVCMAS",
+        "huggingface": "https://huggingface.co/papers/2609.34060",
+        "arxiv": "https://arxiv.org/abs/2609.34060"
+      },
+      {
+        "id": "2609.34054",
+        "title": "PReCache: Efficient KV Cache Sharing for Multi-LoRA Agents via Low-Rank Precomputation and Neutral Reconstruction",
+        "authors": "Hyesung Jeon、Hyeongju Ha 等",
+        "topics": [
+          "多智能体",
+          "LoRA"
+        ],
+        "explainer": "PReCache 面向同一主干配多组 LoRA 的智能体，分享基础缓存并提前计算角色专属低秩缓存，减少重复处理历史。PreLRShared 偏重避免重新预填充；ReBaseShared 从不含适配器的隐藏状态重建基础缓存，减轻前一角色表示的干扰，并为串行及并发场景安排不同重建时机。",
+        "why": "编辑判断：应区分两种设计的速度与准确率侧重，而不是合并成单一加速数字。尤其值得检查共享缓存后，角色专属行为是否仍由当前 LoRA 控制。",
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/hjeon2k/PReCache",
+        "huggingface": "https://huggingface.co/papers/2609.34054",
+        "arxiv": "https://arxiv.org/abs/2609.34054"
       }
     ]
   },
