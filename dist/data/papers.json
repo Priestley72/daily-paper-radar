@@ -2,7 +2,7 @@
   {
     "date": "2026-09-29",
     "title": "从能力蒸馏到可控生成：9 月 29 日（待补齐）",
-    "summary": "本期已核验 52 篇，覆盖能力蒸馏、推理效率、视觉与音乐生成，以及智能体训练和机器人执行。新增卡片关注训练引擎概率校准、修图工具参数生成、上下文数据合成与有效模型深度。编辑建议先看 MALA、YuE2 和 Physical Coding。最近核对 API 为 109 篇、页面为 105 篇，差异尚待复核；本期仍未完整，优先论文精读待补齐。",
+    "summary": "本期已核验 56 篇，覆盖能力蒸馏、推理效率、视觉与音乐生成，以及智能体训练和机器人执行。新增卡片关注训练引擎概率校准、修图工具参数生成、上下文数据合成与有效模型深度。编辑建议先看 MALA、YuE2 和 Physical Coding。最近核对 API 为 109 篇、页面为 105 篇，差异尚待复核；本期仍未完整，优先论文精读待补齐。",
     "papers": [
       {
         "id": "2609.29233",
@@ -835,6 +835,70 @@
         "github": "https://github.com/summerbro-hhj/wavefront-decoding",
         "huggingface": "https://huggingface.co/papers/2609.23033",
         "arxiv": "https://arxiv.org/abs/2609.23033"
+      },
+      {
+        "id": "2609.34754",
+        "title": "Draft-KV: Learning Useful Latent Communication Between Language Models",
+        "authors": "Linquan Wu、Shichang Meng 等",
+        "topics": [
+          "模型通信",
+          "隐状态"
+        ],
+        "explainer": "Draft-KV 检查模型间传递内部状态是否真的传递了当前问题的信息，而不是仅靠接口训练提升接收者。方法发送共享模型起草答案时产生的 KV 状态，经投影放入门控侧记忆；渐进训练先重建消息再学习回答，并限制错配消息的伤害。两个模型保持冻结，仅训练通信接口。",
+        "why": "编辑判断：随机替换消息的对照尤其值得看，它能区分接口收益与消息内容收益。仍需检查通信开销、问题泄漏控制，以及不同模型组合上的泛化。",
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/Svardfox/Draft-KV",
+        "huggingface": "https://huggingface.co/papers/2609.34754",
+        "arxiv": "https://arxiv.org/abs/2609.34754"
+      },
+      {
+        "id": "2609.35551",
+        "title": "BaRe-Mem: Bayesian Reliability Memory for Robust and Adaptive Agent Consultation",
+        "authors": "Peilin Feng、Zhengyang Huang 等",
+        "topics": [
+          "多智能体",
+          "可靠性"
+        ],
+        "explainer": "BaRe-Mem 用在线贝叶斯记忆跟踪顾问的可靠性，根据中心模型的内部信念和历史交互更新估计。可靠性决定如何采纳顾问回复，以及何时咨询或自主推理；同样机制也用于团队成员分配。论文在多个基准和中心模型下测试误导信息，报告相比辩论及多数投票更稳定的表现。",
+        "why": "编辑判断：适合关注咨询可能反而降低表现的场景。应检查错误反馈如何影响可靠性估计，以及历史信誉能否适应任务变化，而不能把内部信念当作客观真值。",
+        "priority": null,
+        "project": "https://huggingface.co/spaces/Sssunset/BaRe-Mem",
+        "github": "https://github.com/declare-lab/BaRe-Mem",
+        "huggingface": "https://huggingface.co/papers/2609.35551",
+        "arxiv": "https://arxiv.org/abs/2609.35551"
+      },
+      {
+        "id": "2609.32353",
+        "title": "Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction",
+        "authors": "Junxian Li、Ruixuan Yang 等",
+        "topics": [
+          "视觉压缩",
+          "蒸馏"
+        ],
+        "explainer": "LT-OPD 让只保留少量视觉 token 的学生生成回答，再由冻结的完整视觉版本沿学生实际生成的轨迹提供分布监督。训练逐步降低视觉预算，以缓和极低信息输入下的不稳定。论文在多个视觉语言主干与基准上报告能力恢复，并减少缓存和预填充计算，不增加额外推理模块。",
+        "why": "编辑判断：适合比较压缩后的再训练策略。性能恢复不等于与完整输入等价，尤其要看细粒度视觉任务的损失，以及训练成本是否抵消部署收益。",
+        "priority": null,
+        "project": "https://lijunxian111.github.io/lt-opd-project/",
+        "github": "https://github.com/Yrxxxxxxxx1007/LT-OPD",
+        "huggingface": "https://huggingface.co/papers/2609.32353",
+        "arxiv": "https://arxiv.org/abs/2609.32353"
+      },
+      {
+        "id": "2609.32965",
+        "title": "Relic: From Multi-Agent Collaboration to Persistent Organizational Capability",
+        "authors": "Hongyi Du、Tianyi Zhang 等",
+        "topics": [
+          "多智能体",
+          "协作协议"
+        ],
+        "explainer": "Relic 把反复出现的协作失败转成组织持有的可执行协议。成员从可见工作中提议规则并决定采纳，运行时将触发条件、责任、证据和执行后果绑定起来，协议也可修订或退役。作者在软件任务中比较无协议、只读规则和可执行绑定，检查经验能否在团队成员更换后继续发挥作用。",
+        "why": "编辑判断：它区分了记住教训与运行时落实教训。应关注协议维护和错误规则的成本，以及收益是否来自可执行约束，而不是仅增加流程或上下文。",
+        "priority": null,
+        "project": "https://www.hongyidu.ai/projects/relic",
+        "github": "https://github.com/Hongyi-Du/Relic",
+        "huggingface": "https://huggingface.co/papers/2609.32965",
+        "arxiv": "https://arxiv.org/abs/2609.32965"
       }
     ]
   },
