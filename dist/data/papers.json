@@ -2,7 +2,7 @@
   {
     "date": "2026-12-09",
     "title": "12 月 9 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 35 篇，重点关注智能体如何证明改进、运行框架成本，以及模型能否真正利用视觉证据。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时榜单可见的全部 44 篇。重点包括研究智能体如何证明改进、端侧手机控制、运行框架成本和文档解析标注保真。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.12838",
@@ -21,6 +21,22 @@
         "arxiv": "https://arxiv.org/abs/2612.12838"
       },
       {
+        "id": "2612.06285",
+        "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+        "authors": "Amir Jalalirad、Tribhuvanesh Orekondy 等",
+        "topics": [
+          "手机智能体",
+          "结构化工具"
+        ],
+        "explainer": "FireAnt 用轻量模拟应用训练，并借助可移植动作层把基于结构化 API 的策略接到手机。论文在 MobileWorld、MobileGym++ 上比较了成功率与资源开销，并演示真机运行；方法依赖可用的结构化接口，不是纯截图控制。",
+        "why": "比较端侧 Agent 时，应把接口覆盖、成功率和资源开销分别报告。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.06285",
+        "arxiv": "https://arxiv.org/abs/2612.06285"
+      },
+      {
         "id": "2612.05657",
         "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
         "authors": "",
@@ -30,7 +46,7 @@
         ],
         "explainer": "比较八个模型、三种运行框架和四套编码或终端基准。同为 Claude Fable 5，在 Terminal-Bench 4.0 上 Claude Code 成本是 Pi 的 2.1 倍，成功率未发现显著差异。论文将部分差距归于每轮重发的工具定义和上下文；不代表 GUI Agent 上也如此。",
         "why": "评估模型之外，还可以固定模型，对比运行框架引入的实际成本。",
-        "priority": 2,
+        "priority": 3,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.05657",
@@ -46,7 +62,7 @@
         ],
         "explainer": "把公开基准上暴露的失败转成可执行新任务和验证过的轨迹，再微调。APEX-Agents 1.0 的专项模型 Pass@1 较同版底座高 4.10 个百分点，在 1.1 反而低 9.58 点；混合训练模型在 1.1 高 12.09 点。版本变化不一定只涉及评分。",
         "why": "评估时可分别留出原任务变体、新任务种子与全新任务族。",
-        "priority": 3,
+        "priority": 4,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.09708",
@@ -62,7 +78,7 @@
         ],
         "explainer": "从成功轨迹提取按时间排列的关键状态变化，作为 RL 的辅助训练目标，而不是只预测下一条观测。Qwen2.5-7B-Instruct 在 ALFWorld 和 WebShop 的成功率较 GRPO 分别高 9.5、5.8 个百分点；未额外采集环境交互。",
         "why": "用有序状态变化刻画任务进展，提供比逐步复述观测更直接的监督。",
-        "priority": 4,
+        "priority": 5,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13675",
@@ -78,11 +94,27 @@
         ],
         "explainer": "同一训练题和配方下，给推理轨迹加上定位框或将框移除。17 个基准上，三种轨迹来源各自的平均变化都不超过 0.2 分，换轨迹来源最多差 2.5 分。能画准框与推理实际用到图像证据应分别评估。",
         "why": "评测应区分模型能否指出证据，以及最终判断是否依赖证据。",
-        "priority": 5,
+        "priority": 6,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11792",
         "arxiv": "https://arxiv.org/abs/2612.11792"
+      },
+      {
+        "id": "2612.07483",
+        "title": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
+        "authors": "Pius Horn、Janis Keuper",
+        "topics": [
+          "OCR",
+          "文档解析"
+        ],
+        "explainer": "从带结构标签的 PDF 提取阅读顺序、版面框、公式和表格，而不直接猜测 LaTeX 源文件如何排列。等量训练数据对照中，作者在 olmOCR-Bench 和 OmniDocBench 的科学文档子集上报告了改善。",
+        "why": "将标注保真度和训练数据量拆开比较，便于判断解析错误究竟来自哪里。",
+        "priority": 7,
+        "project": null,
+        "github": "https://github.com/phorn1/groundtex",
+        "huggingface": "https://huggingface.co/papers/2612.07483",
+        "arxiv": "https://arxiv.org/abs/2612.07483"
       },
       {
         "id": "2612.11333",
@@ -94,11 +126,27 @@
         ],
         "explainer": "用同一底座搭出流式教师：先看当前帧，按需取回历史，再决定是否回应；将流程蒸馏进单模型。论文在三个底座、九项流式基准上评估，并单独检查离线视频理解是否保留。",
         "why": "把历史检索和何时回应放进同一条可对照的训练流程。",
-        "priority": 6,
+        "priority": 8,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11333",
         "arxiv": "https://arxiv.org/abs/2612.11333"
+      },
+      {
+        "id": "2612.08251",
+        "title": "Off-Policy Hindsight Distillation",
+        "authors": "Sarthak Harne、Yash Pandya 等",
+        "topics": [
+          "智能体训练",
+          "工具调用"
+        ],
+        "explainer": "学生重放同一 GRPO 训练中教师的历史轨迹，由稍后的教师检查点提供逐词元信号，不必另采学生轨迹。Qwen3-8B 混合域实验中，单教师版本在 τ²-bench 多轮工具任务上较 GRPO 高 8.5 个百分点，训练成本为 1.19 倍。",
+        "why": "评估蒸馏效率时，同时比较工具任务得分与总训练成本。",
+        "priority": 9,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.08251",
+        "arxiv": "https://arxiv.org/abs/2612.08251"
       },
       {
         "id": "2612.12517",
@@ -110,11 +158,27 @@
         ],
         "explainer": "在同一语音模型里并行生成私下推理和对外讲话，但等推理有依据后才报结论或数字。同权重的 1,000 道 Big Bench Audio 题上，仅改这条发言规则，口语答案正确率 83.1%→97.6%，撤回率 11.6%→2.2%，首声多等 0.34 秒。",
         "why": "准确率、撤回率与首声延迟可以分别测量，不能只报其中一项。",
-        "priority": 7,
+        "priority": 10,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.12517",
         "arxiv": "https://arxiv.org/abs/2612.12517"
+      },
+      {
+        "id": "2612.13205",
+        "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+        "authors": "Zhengxuan Wei、Hanzhuo Huang 等",
+        "topics": [
+          "世界模型",
+          "视觉记忆"
+        ],
+        "explainer": "让同一个视频扩散模型既写入压缩历史，又在场景重访时读取它，无须单独的记忆编码器。MBench 上较作者测试的最强基线高 7.56 分；该指标衡量视频场景，不是 GUI 细节还原。",
+        "why": "值得对比共享生成器与独立记忆编码器在相同预算下的效果。",
+        "priority": 11,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13205",
+        "arxiv": "https://arxiv.org/abs/2612.13205"
       },
       {
         "id": "2612.13504",
@@ -126,7 +190,7 @@
         ],
         "explainer": "为不同注意力头选择历史摘要、原始视觉片段或二者兼用。作者在 WBench 报告画质接近全历史 KV，另测得更低延迟和峰值显存。它支持按用途分配视觉历史的思路，但没验证 GUI 小字或坐标的保留效果。",
         "why": "比较摘要与原始细节时，还要单独验证关键信息是否保留。",
-        "priority": 8,
+        "priority": 12,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13504",
@@ -142,7 +206,7 @@
         ],
         "explainer": "让模型优化自己的推理栈，但每版先由独立验证器检查再接替原版本。作者报告仅凭回放或输出容差会放过四个受控错误候选；独立验证能拦下。这是计算基础设施的自优化，不是模型能力普遍提升。",
         "why": "将性能门槛和正确性门槛分开，避免错误进入下一轮迭代。",
-        "priority": 9,
+        "priority": 13,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11567",
@@ -158,7 +222,7 @@
         ],
         "explainer": "把作者采用的黎曼猜想 Lean 形式化证明拆成 113 个可回查的定理单元，再整理为七步路线图。作者用模型依说明重建 Lean 证明来检查局部说明的忠实性；不等于验证真人读者能否理解。",
         "why": "局部可复验的定理说明与全局路线图各解决不同的阅读难题。",
-        "priority": 10,
+        "priority": 14,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13303",
@@ -180,6 +244,21 @@
         "arxiv": "https://arxiv.org/abs/2612.11712"
       },
       {
+        "id": "2612.13005",
+        "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+        "authors": "",
+        "topics": [
+          "三维重建"
+        ],
+        "explainer": "从稀疏航拍分块补全体素与纹理网格，再拼接城市；未见城市的实验专门评估极少视角下的几何重建。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13005",
+        "arxiv": "https://arxiv.org/abs/2612.13005"
+      },
+      {
         "id": "2612.11880",
         "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
         "authors": "",
@@ -196,20 +275,20 @@
         "arxiv": "https://arxiv.org/abs/2612.11880"
       },
       {
-        "id": "2612.09718",
-        "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
-        "authors": "",
+        "id": "2612.09310",
+        "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+        "authors": "Chengxiang Huang、Haopeng Zhang 等",
         "topics": [
-          "机器人",
-          "世界模型"
+          "自蒸馏",
+          "训练稳定性"
         ],
-        "explainer": "筛选和整理第一人称人类操作视频，为通用灵巧机器人策略预训练世界动作模型，减少对大量真实机器人演示的依赖。",
+        "explainer": "校准自蒸馏中熵降过快的监督目标，在十五种任务与规模设置中考察表现及跨种子稳定性。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.09718",
-        "arxiv": "https://arxiv.org/abs/2612.09718"
+        "huggingface": "https://huggingface.co/papers/2612.09310",
+        "arxiv": "https://arxiv.org/abs/2612.09310"
       },
       {
         "id": "2612.13700",
@@ -228,21 +307,6 @@
         "arxiv": "https://arxiv.org/abs/2612.13700"
       },
       {
-        "id": "2612.11717",
-        "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-        "authors": "",
-        "topics": [
-          "四维重建"
-        ],
-        "explainer": "让共享的时空查询融合不同视角和时刻的观测，直接生成连续的四维高斯场景，减少逐帧预测造成的闪烁与重复图元。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.11717",
-        "arxiv": "https://arxiv.org/abs/2612.11717"
-      },
-      {
         "id": "2612.00568",
         "title": "Quantization Everywhere with Rotated Fourier Surrogate",
         "authors": "",
@@ -258,19 +322,50 @@
         "arxiv": "https://arxiv.org/abs/2612.00568"
       },
       {
-        "id": "2612.13005",
-        "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+        "id": "2612.09718",
+        "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
         "authors": "",
         "topics": [
-          "三维重建"
+          "机器人",
+          "世界模型"
         ],
-        "explainer": "从稀疏航拍分块补全体素与纹理网格，再拼接城市；未见城市的实验专门评估极少视角下的几何重建。",
+        "explainer": "筛选和整理第一人称人类操作视频，为通用灵巧机器人策略预训练世界动作模型，减少对大量真实机器人演示的依赖。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.13005",
-        "arxiv": "https://arxiv.org/abs/2612.13005"
+        "huggingface": "https://huggingface.co/papers/2612.09718",
+        "arxiv": "https://arxiv.org/abs/2612.09718"
+      },
+      {
+        "id": "2612.12434",
+        "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+        "authors": "",
+        "topics": [
+          "RNA 表征"
+        ],
+        "explainer": "研究面向 RNA 序列表征的轻量基础模型，关注参数效率及模型表征的可解释性。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12434",
+        "arxiv": "https://arxiv.org/abs/2612.12434"
+      },
+      {
+        "id": "2612.11717",
+        "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+        "authors": "",
+        "topics": [
+          "四维重建"
+        ],
+        "explainer": "让共享的时空查询融合不同视角和时刻的观测，直接生成连续的四维高斯场景，减少逐帧预测造成的闪烁与重复图元。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11717",
+        "arxiv": "https://arxiv.org/abs/2612.11717"
       },
       {
         "id": "2612.01887",
@@ -305,6 +400,21 @@
         "arxiv": "https://arxiv.org/abs/2612.07734"
       },
       {
+        "id": "2612.12225",
+        "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+        "authors": "",
+        "topics": [
+          "端侧图像生成"
+        ],
+        "explainer": "把文生图和单图／多图指令编辑合进移动端扩散模型，用混合注意力、潜空间降采样和步数蒸馏降低开销。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12225",
+        "arxiv": "https://arxiv.org/abs/2612.12225"
+      },
+      {
         "id": "2612.13684",
         "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
         "authors": "",
@@ -321,19 +431,52 @@
         "arxiv": "https://arxiv.org/abs/2612.13684"
       },
       {
-        "id": "2612.12434",
-        "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-        "authors": "",
+        "id": "2612.11322",
+        "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+        "authors": "Mohan Jing、Yue Yang 等",
         "topics": [
-          "RNA 表征"
+          "在线蒸馏",
+          "模型分布"
         ],
-        "explainer": "研究面向 RNA 序列表征的轻量基础模型，关注参数效率及模型表征的可解释性。",
+        "explainer": "用学生架构可表示的输出分布解释教师的可拟合性，并在 Qwen3 系列比较同架构、大教师和按领域路由的蒸馏。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.12434",
-        "arxiv": "https://arxiv.org/abs/2612.12434"
+        "huggingface": "https://huggingface.co/papers/2612.11322",
+        "arxiv": "https://arxiv.org/abs/2612.11322"
+      },
+      {
+        "id": "2612.09934",
+        "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+        "authors": "",
+        "topics": [
+          "视频生成",
+          "推理优化"
+        ],
+        "explainer": "为昇腾 NPU 重组稀疏注意力访问，并改进视频生成的低清草图和高清细化，兼顾布局保留和细节恢复。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.09934",
+        "arxiv": "https://arxiv.org/abs/2612.09934"
+      },
+      {
+        "id": "2612.13637",
+        "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+        "authors": "",
+        "topics": [
+          "视频评测",
+          "工业应用"
+        ],
+        "explainer": "用 500 个工业视频任务分别评估几何、物理、时间一致性等维度，并对缺失关键事件的片段降分；不是通用画质榜。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13637",
+        "arxiv": "https://arxiv.org/abs/2612.13637"
       },
       {
         "id": "2612.08204",
@@ -349,6 +492,21 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.08204",
         "arxiv": "https://arxiv.org/abs/2612.08204"
+      },
+      {
+        "id": "2612.11172",
+        "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+        "authors": "",
+        "topics": [
+          "推理解码"
+        ],
+        "explainer": "冻结基础模型，用轻量评分头过滤可能降低任务成功率的候选词元，尝试改善结果又尽量不改变原本正确的生成。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11172",
+        "arxiv": "https://arxiv.org/abs/2612.11172"
       },
       {
         "id": "2612.13428",
@@ -367,20 +525,36 @@
         "arxiv": "https://arxiv.org/abs/2612.13428"
       },
       {
-        "id": "2612.09934",
-        "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+        "id": "2611.38753",
+        "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars",
         "authors": "",
         "topics": [
-          "视频生成",
-          "推理优化"
+          "三维头像",
+          "扩散模型"
         ],
-        "explainer": "为昇腾 NPU 重组稀疏注意力访问，并改进视频生成的低清草图和高清细化，兼顾布局保留和细节恢复。",
+        "explainer": "用一步扩散从单张图构建可动画的高斯头像，再按表情混合外观，让动态细节不全依赖几何变形。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.09934",
-        "arxiv": "https://arxiv.org/abs/2612.09934"
+        "huggingface": "https://huggingface.co/papers/2611.38753",
+        "arxiv": "https://arxiv.org/abs/2611.38753"
+      },
+      {
+        "id": "2612.11698",
+        "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+        "authors": "Chih-Hao Lin、Jin Huang 等",
+        "topics": [
+          "图像编辑",
+          "视觉词元"
+        ],
+        "explainer": "用稀疏编辑图挑出需要更新的潜在词元，直接保留其余词元；论文在图像和视频模型中分别检查局部编辑保真与扩散计算量。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11698",
+        "arxiv": "https://arxiv.org/abs/2612.11698"
       },
       {
         "id": "2612.09674",
@@ -414,35 +588,20 @@
         "arxiv": "https://arxiv.org/abs/2612.08857"
       },
       {
-        "id": "2611.38753",
-        "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars",
-        "authors": "",
+        "id": "2612.06757",
+        "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+        "authors": "Yilei Zhao、Wentao Zhang 等",
         "topics": [
-          "三维头像",
-          "扩散模型"
+          "后训练",
+          "课程学习"
         ],
-        "explainer": "用一步扩散从单张图构建可动画的高斯头像，再按表情混合外观，让动态细节不全依赖几何变形。",
+        "explainer": "筛选靠近学生当前能力边界的题目，并让教师根据重复失败生成可执行验证的中间练习。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2611.38753",
-        "arxiv": "https://arxiv.org/abs/2611.38753"
-      },
-      {
-        "id": "2612.12225",
-        "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
-        "authors": "",
-        "topics": [
-          "端侧图像生成"
-        ],
-        "explainer": "把文生图和单图／多图指令编辑合进移动端扩散模型，用混合注意力、潜空间降采样和步数蒸馏降低开销。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.12225",
-        "arxiv": "https://arxiv.org/abs/2612.12225"
+        "huggingface": "https://huggingface.co/papers/2612.06757",
+        "arxiv": "https://arxiv.org/abs/2612.06757"
       },
       {
         "id": "2612.10420",
@@ -459,22 +618,6 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.10420",
         "arxiv": "https://arxiv.org/abs/2612.10420"
-      },
-      {
-        "id": "2612.13637",
-        "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
-        "authors": "",
-        "topics": [
-          "视频评测",
-          "工业应用"
-        ],
-        "explainer": "用 500 个工业视频任务分别评估几何、物理、时间一致性等维度，并对缺失关键事件的片段降分；不是通用画质榜。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.13637",
-        "arxiv": "https://arxiv.org/abs/2612.13637"
       },
       {
         "id": "2612.02194",
@@ -524,6 +667,22 @@
         "arxiv": "https://arxiv.org/abs/2612.05042"
       },
       {
+        "id": "2612.12298",
+        "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+        "authors": "Md Mubtasim Ahasan、Pranjal Kumar Nandi 等",
+        "topics": [
+          "流式交互",
+          "动作生成"
+        ],
+        "explainer": "用严格因果的语音和动作编码生成随语手势，并通过替换未来音频来审计系统是否提前偷看后续输入。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12298",
+        "arxiv": "https://arxiv.org/abs/2612.12298"
+      },
+      {
         "id": "2612.11651",
         "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
         "authors": "",
@@ -538,21 +697,6 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11651",
         "arxiv": "https://arxiv.org/abs/2612.11651"
-      },
-      {
-        "id": "2612.11172",
-        "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
-        "authors": "",
-        "topics": [
-          "推理解码"
-        ],
-        "explainer": "冻结基础模型，用轻量评分头过滤可能降低任务成功率的候选词元，尝试改善结果又尽量不改变原本正确的生成。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.11172",
-        "arxiv": "https://arxiv.org/abs/2612.11172"
       }
     ]
   },
