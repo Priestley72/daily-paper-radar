@@ -2,7 +2,7 @@
   {
     "date": "2026-12-09",
     "title": "12 月 9 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 53 篇，重点看研究智能体的证据审计、手机端控制和多模态候选决策。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时榜单可见的全部 56 篇，重点看研究智能体的证据审计、手机端控制和多模态候选决策。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.12838",
@@ -13,9 +13,9 @@
           "自进化"
         ],
         "explainer": "80 道可执行研究题要求 Agent 改良已有方法，再由独立验证器用隐藏输入检查。19 个模型×运行框架组合中，最好均分 48.7／100（基线方法为 0、参考方法为 60），所有组合在隐藏输入上的成绩都低于可见输入。适合用来区分迭代能否跑通、是否过拟合反馈，以及改进能否泛化。",
-        "why": "把可见指标与隐藏泛化分开，适合评估反复迭代究竟改善了什么。",
+        "why": "另在从最佳可用方案出发的 20 道跨领域题上，GPT-6.2 Astra＋Codex 隐藏评测有 11 题进步、5 题退步，平均增 1.4 分；1 分以内视为不变。改进版应与未改的基线复测。",
         "priority": 1,
-        "project": null,
+        "project": "https://rsi-exam.ai/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.12838",
         "arxiv": "https://arxiv.org/abs/2612.12838"
@@ -149,6 +149,22 @@
         "arxiv": "https://arxiv.org/abs/2612.07483"
       },
       {
+        "id": "2612.12957",
+        "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+        "authors": "Jeffrey T. H. Wong、Cheng Zhang 等",
+        "topics": [
+          "研究智能体",
+          "量化"
+        ],
+        "explainer": "让 Agent 针对给定模型与 GPU 一起搜索量化方案和推理内核。作者报告四小时搜索后，在所测精度持平的设置下，相对 RTX PRO 6000 上的 MACaQ 和 H200 上的 NVFP4 分别达到 1.26 倍和 1.23 倍性能。",
+        "why": "比较时需限定模型、硬件与服务框架，并把搜索成本和最终推理收益分开。",
+        "priority": 10,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12957",
+        "arxiv": "https://arxiv.org/abs/2612.12957"
+      },
+      {
         "id": "2612.11333",
         "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
         "authors": "",
@@ -158,7 +174,7 @@
         ],
         "explainer": "用同一底座搭出流式教师：先看当前帧，按需取回历史，再决定是否回应；将流程蒸馏进单模型。论文在三个底座、九项流式基准上评估，并单独检查离线视频理解是否保留。",
         "why": "把历史检索和何时回应放进同一条可对照的训练流程。",
-        "priority": 10,
+        "priority": 11,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11333",
@@ -174,11 +190,27 @@
         ],
         "explainer": "学生重放同一 GRPO 训练中教师的历史轨迹，由稍后的教师检查点提供逐词元信号，不必另采学生轨迹。Qwen3-8B 混合域实验中，单教师版本在 τ²-bench 多轮工具任务上较 GRPO 高 8.5 个百分点，训练成本为 1.19 倍。",
         "why": "评估蒸馏效率时，同时比较工具任务得分与总训练成本。",
-        "priority": 11,
+        "priority": 12,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.08251",
         "arxiv": "https://arxiv.org/abs/2612.08251"
+      },
+      {
+        "id": "2612.07966",
+        "title": "A Simple World Action Model",
+        "authors": "Haodong Li、Shaoteng Liu 等",
+        "topics": [
+          "机器人",
+          "世界动作模型"
+        ],
+        "explainer": "直接从冻结视觉特征回归下一段动作，不生成未来画面，也不做迭代去噪。在训练中见过的任务设置下，作者报告 LIBERO 98.5%、RoboTwin 2.0 93.0% 的最佳成功率，最快 H100 配置的延迟不含输入输出。",
+        "why": "结果适合用来检验复杂动作建模是否有必要，不代表对新任务的迁移。",
+        "priority": 13,
+        "project": "https://haodong2000.github.io/FAR/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.07966",
+        "arxiv": "https://arxiv.org/abs/2612.07966"
       },
       {
         "id": "2612.12517",
@@ -190,7 +222,7 @@
         ],
         "explainer": "在同一语音模型里并行生成私下推理和对外讲话，但等推理有依据后才报结论或数字。同权重的 1,000 道 Big Bench Audio 题上，仅改这条发言规则，口语答案正确率 83.1%→97.6%，撤回率 11.6%→2.2%，首声多等 0.34 秒。",
         "why": "准确率、撤回率与首声延迟可以分别测量，不能只报其中一项。",
-        "priority": 12,
+        "priority": 14,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.12517",
@@ -206,7 +238,7 @@
         ],
         "explainer": "让同一个视频扩散模型既写入压缩历史，又在场景重访时读取它，无须单独的记忆编码器。MBench 上较作者测试的最强基线高 7.56 分；该指标衡量视频场景，不是 GUI 细节还原。",
         "why": "值得对比共享生成器与独立记忆编码器在相同预算下的效果。",
-        "priority": 13,
+        "priority": 15,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13205",
@@ -222,7 +254,7 @@
         ],
         "explainer": "为不同注意力头选择历史摘要、原始视觉片段或二者兼用。作者在 WBench 报告画质接近全历史 KV，另测得更低延迟和峰值显存。它支持按用途分配视觉历史的思路，但没验证 GUI 小字或坐标的保留效果。",
         "why": "比较摘要与原始细节时，还要单独验证关键信息是否保留。",
-        "priority": 14,
+        "priority": 16,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13504",
@@ -238,7 +270,7 @@
         ],
         "explainer": "让模型优化自己的推理栈，但每版先由独立验证器检查再接替原版本。作者报告仅凭回放或输出容差会放过四个受控错误候选；独立验证能拦下。这是计算基础设施的自优化，不是模型能力普遍提升。",
         "why": "将性能门槛和正确性门槛分开，避免错误进入下一轮迭代。",
-        "priority": 15,
+        "priority": 17,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11567",
@@ -252,10 +284,10 @@
           "Lean",
           "形式化数学"
         ],
-        "explainer": "把作者采用的黎曼猜想 Lean 形式化证明拆成 113 个可回查的定理单元，再整理为七步路线图。作者用模型依说明重建 Lean 证明来检查局部说明的忠实性；不等于验证真人读者能否理解。",
+        "explainer": "把 Alpöge 的黎曼猜想 Lean 证明的紧凑重写版 grh-compact 拆成 113 个可回查的定理单元，再整理为七步双语路线图。作者用模型按详细说明重建 Lean 证明来检查忠实性；这不等于真人阅读效果，也不能直接套用完整档案的声明位置。",
         "why": "局部可复验的定理说明与全局路线图各解决不同的阅读难题。",
-        "priority": 16,
-        "project": null,
+        "priority": 18,
+        "project": "https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/overview.html",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13303",
         "arxiv": "https://arxiv.org/abs/2612.13303"
@@ -323,6 +355,21 @@
         "arxiv": "https://arxiv.org/abs/2612.11880"
       },
       {
+        "id": "2612.00568",
+        "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+        "authors": "",
+        "topics": [
+          "模型量化"
+        ],
+        "explainer": "以反映量化结构的傅里叶代理近似梯度，在权重和激活等量化设置中对照常用的反向近似。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.00568",
+        "arxiv": "https://arxiv.org/abs/2612.00568"
+      },
+      {
         "id": "2612.09718",
         "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
         "authors": "",
@@ -337,21 +384,6 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.09718",
         "arxiv": "https://arxiv.org/abs/2612.09718"
-      },
-      {
-        "id": "2612.00568",
-        "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-        "authors": "",
-        "topics": [
-          "模型量化"
-        ],
-        "explainer": "以反映量化结构的傅里叶代理近似梯度，在权重和激活等量化设置中对照常用的反向近似。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.00568",
-        "arxiv": "https://arxiv.org/abs/2612.00568"
       },
       {
         "id": "2612.13700",
@@ -385,6 +417,22 @@
         "arxiv": "https://arxiv.org/abs/2612.12225"
       },
       {
+        "id": "2612.11698",
+        "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+        "authors": "Chih-Hao Lin、Jin Huang 等",
+        "topics": [
+          "图像编辑",
+          "视觉词元"
+        ],
+        "explainer": "用稀疏编辑图挑出需要更新的潜在词元，直接保留其余词元；论文在图像和视频模型中分别检查局部编辑保真与扩散计算量。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11698",
+        "arxiv": "https://arxiv.org/abs/2612.11698"
+      },
+      {
         "id": "2612.12434",
         "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
         "authors": "",
@@ -416,21 +464,6 @@
         "arxiv": "https://arxiv.org/abs/2612.09674"
       },
       {
-        "id": "2612.11717",
-        "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-        "authors": "",
-        "topics": [
-          "四维重建"
-        ],
-        "explainer": "让共享的时空查询融合不同视角和时刻的观测，直接生成连续的四维高斯场景，减少逐帧预测造成的闪烁与重复图元。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.11717",
-        "arxiv": "https://arxiv.org/abs/2612.11717"
-      },
-      {
         "id": "2612.11322",
         "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
         "authors": "Mohan Jing、Yue Yang 等",
@@ -447,20 +480,19 @@
         "arxiv": "https://arxiv.org/abs/2612.11322"
       },
       {
-        "id": "2612.11698",
-        "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
-        "authors": "Chih-Hao Lin、Jin Huang 等",
+        "id": "2612.11717",
+        "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+        "authors": "",
         "topics": [
-          "图像编辑",
-          "视觉词元"
+          "四维重建"
         ],
-        "explainer": "用稀疏编辑图挑出需要更新的潜在词元，直接保留其余词元；论文在图像和视频模型中分别检查局部编辑保真与扩散计算量。",
+        "explainer": "让共享的时空查询融合不同视角和时刻的观测，直接生成连续的四维高斯场景，减少逐帧预测造成的闪烁与重复图元。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.11698",
-        "arxiv": "https://arxiv.org/abs/2612.11698"
+        "huggingface": "https://huggingface.co/papers/2612.11717",
+        "arxiv": "https://arxiv.org/abs/2612.11717"
       },
       {
         "id": "2612.07734",
@@ -511,22 +543,6 @@
         "arxiv": "https://arxiv.org/abs/2612.01887"
       },
       {
-        "id": "2612.06757",
-        "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
-        "authors": "Yilei Zhao、Wentao Zhang 等",
-        "topics": [
-          "后训练",
-          "课程学习"
-        ],
-        "explainer": "筛选靠近学生当前能力边界的题目，并让教师根据重复失败生成可执行验证的中间练习。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.06757",
-        "arxiv": "https://arxiv.org/abs/2612.06757"
-      },
-      {
         "id": "2612.11879",
         "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
         "authors": "Haoran Que、Kai-Xuan Ding 等",
@@ -541,6 +557,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11879",
         "arxiv": "https://arxiv.org/abs/2612.11879"
+      },
+      {
+        "id": "2612.06757",
+        "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+        "authors": "Yilei Zhao、Wentao Zhang 等",
+        "topics": [
+          "后训练",
+          "课程学习"
+        ],
+        "explainer": "筛选靠近学生当前能力边界的题目，并让教师根据重复失败生成可执行验证的中间练习。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.06757",
+        "arxiv": "https://arxiv.org/abs/2612.06757"
       },
       {
         "id": "2612.09934",
@@ -574,6 +606,22 @@
         "arxiv": "https://arxiv.org/abs/2612.11172"
       },
       {
+        "id": "2612.13428",
+        "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+        "authors": "",
+        "topics": [
+          "视频生成",
+          "混合注意力"
+        ],
+        "explainer": "让自回归视频模型跨帧联合更新压缩记忆，并按预算选择要换成混合注意力的层，避免所有层统一替换而累积质量损失。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13428",
+        "arxiv": "https://arxiv.org/abs/2612.13428"
+      },
+      {
         "id": "2612.13637",
         "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
         "authors": "",
@@ -605,20 +653,20 @@
         "arxiv": "https://arxiv.org/abs/2612.08204"
       },
       {
-        "id": "2612.13428",
-        "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
-        "authors": "",
+        "id": "2612.13496",
+        "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+        "authors": "Aaron Olender、Roni Itkin 等",
         "topics": [
-          "视频生成",
-          "混合注意力"
+          "三维重建",
+          "高斯溅射"
         ],
-        "explainer": "让自回归视频模型跨帧联合更新压缩记忆，并按预算选择要换成混合注意力的层，避免所有层统一替换而累积质量损失。",
+        "explainer": "从高斯渲染的射线深度分布选取多个位置，在输入视图取样并融合细节，避免把增强效果押在单个深度估计上。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.13428",
-        "arxiv": "https://arxiv.org/abs/2612.13428"
+        "huggingface": "https://huggingface.co/papers/2612.13496",
+        "arxiv": "https://arxiv.org/abs/2612.13496"
       },
       {
         "id": "2611.38753",
@@ -653,22 +701,6 @@
         "arxiv": "https://arxiv.org/abs/2612.13564"
       },
       {
-        "id": "2612.13496",
-        "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
-        "authors": "Aaron Olender、Roni Itkin 等",
-        "topics": [
-          "三维重建",
-          "高斯溅射"
-        ],
-        "explainer": "从高斯渲染的射线深度分布选取多个位置，在输入视图取样并融合细节，避免把增强效果押在单个深度估计上。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.13496",
-        "arxiv": "https://arxiv.org/abs/2612.13496"
-      },
-      {
         "id": "2612.10420",
         "title": "AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair",
         "authors": "",
@@ -683,6 +715,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.10420",
         "arxiv": "https://arxiv.org/abs/2612.10420"
+      },
+      {
+        "id": "2612.13358",
+        "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+        "authors": "Zhonghao Dai、Yunfeng Wu 等",
+        "topics": [
+          "视频编辑",
+          "稀疏注意力"
+        ],
+        "explainer": "让视频编辑只看对应源帧和有限历史，并在首步圈定后续要处理的区域；作者的端到端流式结果为两张 A100 上 2.4 FPS、八张 B200 上 24 FPS。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13358",
+        "arxiv": "https://arxiv.org/abs/2612.13358"
       },
       {
         "id": "2612.08857",
@@ -700,20 +748,19 @@
         "arxiv": "https://arxiv.org/abs/2612.08857"
       },
       {
-        "id": "2612.13358",
-        "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-        "authors": "Zhonghao Dai、Yunfeng Wu 等",
+        "id": "2612.05042",
+        "title": "Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion",
+        "authors": "",
         "topics": [
-          "视频编辑",
-          "稀疏注意力"
+          "图像编辑"
         ],
-        "explainer": "让视频编辑只看对应源帧和有限历史，并在首步圈定后续要处理的区域；作者的端到端流式结果为两张 A100 上 2.4 FPS、八张 B200 上 24 FPS。",
+        "explainer": "联合生成可编辑前景层和补全背景，移除物体时把投影、反射等连带效果一并处理，避免整张图都被重绘。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.13358",
-        "arxiv": "https://arxiv.org/abs/2612.13358"
+        "huggingface": "https://huggingface.co/papers/2612.05042",
+        "arxiv": "https://arxiv.org/abs/2612.05042"
       },
       {
         "id": "2612.13444",
@@ -764,19 +811,20 @@
         "arxiv": "https://arxiv.org/abs/2612.10316"
       },
       {
-        "id": "2612.05042",
-        "title": "Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion",
-        "authors": "",
+        "id": "2612.12068",
+        "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
+        "authors": "Luca Di Giammarino、Emanuele Giacomini",
         "topics": [
-          "图像编辑"
+          "视觉里程计",
+          "传感器校准"
         ],
-        "explainer": "联合生成可编辑前景层和补全背景，移除物体时把投影、反射等连带效果一并处理，避免整张图都被重绘。",
+        "explainer": "在未知镜头内参和相机与惯导外参时联合估计校准与轨迹，并在七套数据中对照有标定和无标定的跟踪表现。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.05042",
-        "arxiv": "https://arxiv.org/abs/2612.05042"
+        "huggingface": "https://huggingface.co/papers/2612.12068",
+        "arxiv": "https://arxiv.org/abs/2612.12068"
       },
       {
         "id": "2612.11873",
