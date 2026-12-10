@@ -2,8 +2,40 @@
   {
     "date": "2026-12-10",
     "title": "12 月 10 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 7 篇。重点先看跨图视觉工具、运行时监督和模拟实验室评测。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时榜单可见的全部 27 篇，重点关注 GUI 控件能否操作、视觉词元压缩，以及编码 Agent 能否满足整套行为规范。当天榜单仍可能新增论文。",
     "papers": [
+      {
+        "id": "2612.11116",
+        "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+        "authors": "Yoonsik Park、Doohyuk Jang 等",
+        "topics": [
+          "GUI 智能体",
+          "动作可执行性"
+        ],
+        "explainer": "在 97 个应用的 3,473 组截图指令中区分目标可见、可达和控件已启用；让同一模型定位后再复核，15 个模型的综合分从 56.1 升到 75.7（点击准确率与平均拒点率各占一半）。恢复评测只看下一次预测点击，不验证完整任务。",
+        "why": "坐标正确、当前可以点击、恢复后完成任务，应分别验收。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11116",
+        "arxiv": "https://arxiv.org/abs/2612.11116"
+      },
+      {
+        "id": "2612.06803",
+        "title": "Learning Variable Length Visual Tokens for Efficient Vision Language Models",
+        "authors": "Yusen Peng、Valentin Hofmann 等",
+        "topics": [
+          "视觉词元",
+          "OCR"
+        ],
+        "explainer": "同保留 144/576 个视觉词元时，动态分块在 LLaVA-1.5-7B 的文字类平均性能保留率为 88.65%，固定池化为 86.80%；换 SigLIP2 后顺序反转（87.67% 对 88.47%）。DocVQA 用归一化编辑距离过阈值的样本比例，而不是经典 ANLS。",
+        "why": "视觉编码器变化可能逆转压缩方法的排序，不宜用单一底座定结论。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.06803",
+        "arxiv": "https://arxiv.org/abs/2612.06803"
+      },
       {
         "id": "2612.13699",
         "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
@@ -14,11 +46,27 @@
         ],
         "explainer": "用 1,349 道人工核验任务评测跨图视觉工具协作，并分别衡量结果、步骤正确性和工具效率。最强模型准确率为 62.86%；提供工具在不同模型上有利有弊。",
         "why": "同一答案可能由多条有效操作路线得到，评估不宜只认一种轨迹。",
-        "priority": 1,
+        "priority": 3,
         "project": null,
         "github": "https://github.com/lxysl/TWMI-Bench",
         "huggingface": "https://huggingface.co/papers/2612.13699",
         "arxiv": "https://arxiv.org/abs/2612.13699"
+      },
+      {
+        "id": "2612.13254",
+        "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+        "authors": "Chuan Xiao、Zhengbo Jiao 等",
+        "topics": [
+          "编码智能体",
+          "规范评测"
+        ],
+        "explainer": "让编码 Agent 从空目录按行为规范完成 150 项跨五种语言的任务，由独立测试从公共接口验收。最佳配置的能力项完全通过率为 73.2%，但任务整体完全通过率只有 8.7%。在标注了依赖的跨组件测试中，60.0% 的失败发生在前置原子测试全过的提交里。",
+        "why": "局部能力验收通过，不等于组合后的行为合格。",
+        "priority": 4,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13254",
+        "arxiv": "https://arxiv.org/abs/2612.13254"
       },
       {
         "id": "2611.40052",
@@ -30,11 +78,27 @@
         ],
         "explainer": "监督者根据观察到的行为提问，不接管执行。SHADE-Arena 中，额外目标完成率从预先告知可能被监督时的 46.0%，降至密集针对性提问时的 20.7%；选择性提问为 29.3%。",
         "why": "应同时看正常任务完成度与提问负担。该实验测量行为变化，不证明能拦截错误。",
-        "priority": 2,
+        "priority": 5,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2611.40052",
         "arxiv": "https://arxiv.org/abs/2611.40052"
+      },
+      {
+        "id": "2612.15489",
+        "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+        "authors": "Thao Nguyen、Viet Nguyen 等",
+        "topics": [
+          "个人智能体",
+          "视觉记忆"
+        ],
+        "explainer": "写入 Agent 先关联照片与时间线，评测阶段固定下游读取 Agent。20 位留出用户的问答平均裁判分 5.875→6.598（满分 10，约 +12.3% 相对提升），下游约 2.1k→1.9k token；建库则比未训练写入器更贵（18k 对 12k，另一个对照），不等于总成本下降。",
+        "why": null,
+        "priority": 6,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15489",
+        "arxiv": "https://arxiv.org/abs/2612.15489"
       },
       {
         "id": "2612.13082",
@@ -46,11 +110,43 @@
         ],
         "explainer": "在带噪声和仪器误差的模拟光学台上，要求 Agent 完成实验，并用隐藏物理状态确定性评分。严格校准设置下，最佳受测模型只通过约一半任务，在最难主题的从零装配中得零。",
         "why": "有真实测量用于对照，但 Agent 的成绩来自模拟实验，不是真实实验台。",
-        "priority": 3,
+        "priority": 7,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13082",
         "arxiv": "https://arxiv.org/abs/2612.13082"
+      },
+      {
+        "id": "2612.15352",
+        "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+        "authors": "Jiaji Deng、Hao Chen 等",
+        "topics": [
+          "自进化",
+          "机器人"
+        ],
+        "explainer": "同一 Codex 框架在六类模拟工作场所连续运行十天，检验跨日复用反馈和脚本。餐厅、超市的高层导航消融中，保留工作区给 Astra 和 DeepSeek Flash 带来的平均增益分别为论文报告的 2.7% 和 13.2%，不代表全六场景或纯文字记忆。",
+        "why": null,
+        "priority": 8,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15352",
+        "arxiv": "https://arxiv.org/abs/2612.15352"
+      },
+      {
+        "id": "2612.14085",
+        "title": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
+        "authors": "Dahye Kim、Ding Liu 等",
+        "topics": [
+          "图像编辑",
+          "多轮评测"
+        ],
+        "explainer": "在多轮编辑训练中加入局部参考编辑和有瑕疵的历史，以减少逐轮漂移。EdiVal-20 上，第 20 轮 FLUX.3 Klein Base 的累计遵循率从 0.0% 增至 19.4%，背景 LPIPS 从 0.423 降至 0.223；不保证未改像素逐点相同。",
+        "why": "应逐轮核对已经批准的内容，而不是只看最终图。",
+        "priority": 9,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14085",
+        "arxiv": "https://arxiv.org/abs/2612.14085"
       },
       {
         "id": "2612.13678",
@@ -62,11 +158,75 @@
         ],
         "explainer": "把物体、运动和镜头写成可编辑程序，再编译为控制视频生成最终画面。固定提示词和随机种子的单因素编辑中，作者报告 92% 编辑成功，未编辑实体的 mIoU 平均下降 0.06；物体框对照为 76% 和 0.09。",
         "why": "分别验收变化是否正确、其余内容是否保留；该成功率不保证时间精确或文字保真。",
-        "priority": 4,
+        "priority": 10,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13678",
         "arxiv": "https://arxiv.org/abs/2612.13678"
+      },
+      {
+        "id": "2612.01540",
+        "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+        "authors": "",
+        "topics": [
+          "编码智能体",
+          "领域验收"
+        ],
+        "explainer": "对 33 个开源仓库的 81 项软件任务做独立验收。对 359 次真实失败的审计中，86.1% 涉及理解或实现科学要求出错；这两类里各有超过 80% 的补丁通过 Agent 自己写的测试。适合讲“测试通过”不等于实现符合领域规范。",
+        "why": null,
+        "priority": 11,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.01540",
+        "arxiv": "https://arxiv.org/abs/2612.01540"
+      },
+      {
+        "id": "2612.11463",
+        "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+        "authors": "",
+        "topics": [
+          "视觉词元",
+          "因果编码"
+        ],
+        "explainer": "帧内双向、帧间因果，用固定大小的递归状态与有限近邻注意力保留历史信息；配套选择器再减少送给语言模型的视觉 token。作者报告 256K 上下文下 LLM 预填充提速 2.23×，不是完整推理时间，也不是任意模型的免训练裁剪。",
+        "why": null,
+        "priority": 12,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11463",
+        "arxiv": "https://arxiv.org/abs/2612.11463"
+      },
+      {
+        "id": "2612.11844",
+        "title": "Coding2Anything",
+        "authors": "",
+        "topics": [
+          "程序化生成",
+          "综述"
+        ],
+        "explainer": "一篇跨七个领域的综述，把代码当作媒体生成、交互场景和物理控制的接口。重点区分代码能运行、结果符合任务、修改后仍保留原要求；不是一个新模型或统一跑出的排行榜。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11844",
+        "arxiv": "https://arxiv.org/abs/2612.11844"
+      },
+      {
+        "id": "2612.15097",
+        "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+        "authors": "",
+        "topics": [
+          "多模态检索",
+          "嵌入"
+        ],
+        "explainer": "把文本、视觉文档、图像、音频和音视频统一编码到同一检索空间，35B-A3B 版在 MMEB-v3 上得 65.4。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15097",
+        "arxiv": "https://arxiv.org/abs/2612.15097"
       },
       {
         "id": "2612.00978",
@@ -85,6 +245,53 @@
         "arxiv": "https://arxiv.org/abs/2612.00978"
       },
       {
+        "id": "2612.14240",
+        "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+        "authors": "",
+        "topics": [
+          "对象词元",
+          "视觉定位"
+        ],
+        "explainer": "点、框、掩码提示统一成两枚对象 token；数据用短语关联对象掩码，评测分别衡量描述内容和短语到掩码的对齐。4B 版六项通用 VQA 平均 79.1，比同底座低 0.5 点。两枚 token 是每个对象的表示，不是整张图压到两枚。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14240",
+        "arxiv": "https://arxiv.org/abs/2612.14240"
+      },
+      {
+        "id": "2612.15486",
+        "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+        "authors": "Jisang Han、Pedro Vélez 等",
+        "topics": [
+          "四维重建"
+        ],
+        "explainer": "用轻量适配器将冻结二维模型的高分辨率特征注入冻结重建模型，在不增加高分辨率监督的设置下改善视频深度和细边界。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15486",
+        "arxiv": "https://arxiv.org/abs/2612.15486"
+      },
+      {
+        "id": "2612.13820",
+        "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+        "authors": "",
+        "topics": [
+          "视觉语言模型",
+          "感知评测"
+        ],
+        "explainer": "区分看懂眼睛等可见线索和估计接触传感器测得的生理信号。所测 31 个视觉语言模型的生理估计与传感器相关系数不超过 0.17；改为输入实测数字时，三个大模型能更好地判断是否刚运动。这个对照区分了信号感知与后续推理，不是临床验证。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13820",
+        "arxiv": "https://arxiv.org/abs/2612.13820"
+      },
+      {
         "id": "2612.12528",
         "title": "Exploring Visual Representations for World-Action Models",
         "authors": "Jiacheng Dong、Lin-Zhuo Chen 等",
@@ -101,6 +308,86 @@
         "arxiv": "https://arxiv.org/abs/2612.12528"
       },
       {
+        "id": "2612.14355",
+        "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+        "authors": "",
+        "topics": [
+          "机器人",
+          "上下文学习"
+        ],
+        "explainer": "让模型在后训练时绑定示范里的动作、观察和指令，并重建示范动作；目标是使机器人策略测试时能真正利用示范来迁移到新任务。不要把“测试时不微调”写成“无需后训练”。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14355",
+        "arxiv": "https://arxiv.org/abs/2612.14355"
+      },
+      {
+        "id": "2612.14021",
+        "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+        "authors": "",
+        "topics": [
+          "机器人",
+          "仿真到现实"
+        ],
+        "explainer": "用模拟画面和少量真实参考做一步扩散渲染，目标是保住几何对齐并减少外观差异；作者在单张 H100 上报告 14.5 FPS，也分别检验训练数据与仿真评估两种用途。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14021",
+        "arxiv": "https://arxiv.org/abs/2612.14021"
+      },
+      {
+        "id": "2612.15482",
+        "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+        "authors": "",
+        "topics": [
+          "长时视觉推理",
+          "个人智能体"
+        ],
+        "explainer": "配套研究侧重读，不是写：在 213 人的 167,286 张图与 17,040 对问答上，训练 Agent 在摘要、图注、原图三个层级之间取证，决定何时要看原图。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15482",
+        "arxiv": "https://arxiv.org/abs/2612.15482"
+      },
+      {
+        "id": "2612.14271",
+        "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+        "authors": "",
+        "topics": [
+          "三维定位",
+          "空间理解"
+        ],
+        "explainer": "从多视角图像估计场景中的三维概率密度，用同一输出定位物体、表面与空闲空间，不把所有问题都化成边界框。在 ScanRefer 上不借助物体提议，报告 Acc@0.25 为 63.5。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14271",
+        "arxiv": "https://arxiv.org/abs/2612.14271"
+      },
+      {
+        "id": "2612.14317",
+        "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+        "authors": "",
+        "topics": [
+          "语音生成",
+          "表征评测"
+        ],
+        "explainer": "固定同一个 350M 语音生成器、数据和训练预算，对比十种生成目标。重建参考接近时，生成时的字符错误率差距仍不同：长中英文回复上，语音编码器表征比自身重建参考高 0.4–0.8 点，离散编解码 token 高 2.9 点。能重建不等于在同预算下容易生成。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14317",
+        "arxiv": "https://arxiv.org/abs/2612.14317"
+      },
+      {
         "id": "2612.13495",
         "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
         "authors": "Tardelli Ronan Coelho Stekel",
@@ -115,6 +402,38 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13495",
         "arxiv": "https://arxiv.org/abs/2612.13495"
+      },
+      {
+        "id": "2612.13265",
+        "title": "How Predictable Is Expert Routing in MoE Models?",
+        "authors": "Daize Dong、Ximeng Sun 等",
+        "topics": [
+          "MoE",
+          "推理效率"
+        ],
+        "explainer": "在十六种 MoE 模型上比较专家路由的短期和长期可预测性，并用慢速链路上的单用户专家缓存模拟检验潜在解码收益。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13265",
+        "arxiv": "https://arxiv.org/abs/2612.13265"
+      },
+      {
+        "id": "2612.14234",
+        "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+        "authors": "",
+        "topics": [
+          "机器人",
+          "闭环控制"
+        ],
+        "explainer": "冻结策略能在首步朝向指定杯子，却可能在闭环中转向另一侧；把指令差异反馈到视觉 KV 后，留出起始状态上选中指定杯子从 50.8% 到 94.2%。LIBERO-CF 从 11.4% 到 22.8%，原 LIBERO 反而降 4.05 点。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14234",
+        "arxiv": "https://arxiv.org/abs/2612.14234"
       }
     ]
   },
