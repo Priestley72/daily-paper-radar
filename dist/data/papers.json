@@ -2,7 +2,7 @@
   {
     "date": "2026-12-10",
     "title": "12 月 10 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 48 篇，重点看 GUI 控件能否操作、视觉词元压缩、交互演示的浏览器验收，以及 Agent 运行和证据保留。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时榜单可见的全部 53 篇，重点看 GUI 控件能否操作、视觉词元压缩、交互演示的浏览器验收，以及 Agent 运行和证据保留。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.11116",
@@ -197,6 +197,22 @@
         "arxiv": "https://arxiv.org/abs/2612.14376"
       },
       {
+        "id": "2611.37830",
+        "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+        "authors": "Weihang Li、Junwen Huang 等",
+        "topics": [
+          "机器人",
+          "闭环控制"
+        ],
+        "explainer": "把定量指令转成物体的三维目标位姿，并在每段动作后重新估计当前位姿与剩余偏差。作者在 LIBERO-Pose 的总体成功率为 71.3%，受测最强学习基线为 17.4%。",
+        "why": "有助于区分下达动作和检查动作效果；结果限于论文的定量操作基准。",
+        "priority": 13,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2611.37830",
+        "arxiv": "https://arxiv.org/abs/2611.37830"
+      },
+      {
         "id": "2612.15352",
         "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
         "authors": "Jiaji Deng、Hao Chen 等",
@@ -206,7 +222,7 @@
         ],
         "explainer": "同一 Codex 框架在六类模拟工作场所连续运行十天，检验跨日复用反馈和脚本。餐厅、超市的高层导航消融中，保留工作区给 Astra 和 DeepSeek Flash 带来的平均增益分别为论文报告的 2.7% 和 13.2%，不代表全六场景或纯文字记忆。",
         "why": null,
-        "priority": 13,
+        "priority": 14,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15352",
@@ -222,7 +238,7 @@
         ],
         "explainer": "在五种底座上比较权重剪枝的校准数据及视觉、文本输入如何分配。任务名称相近不保证剪枝后保真，且编码器和语言模块偏好的数据不同。",
         "why": "这是权重剪枝，不是直接删输入中的视觉词元。",
-        "priority": 14,
+        "priority": 15,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15336",
@@ -238,7 +254,7 @@
         ],
         "explainer": "在多轮编辑训练中加入局部参考编辑和有瑕疵的历史，以减少逐轮漂移。EdiVal-20 上，第 20 轮 FLUX.3 Klein Base 的累计遵循率从 0.0% 增至 19.4%，背景 LPIPS 从 0.423 降至 0.223；不保证未改像素逐点相同。",
         "why": "应逐轮核对已经批准的内容，而不是只看最终图。",
-        "priority": 15,
+        "priority": 16,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.14085",
@@ -254,7 +270,7 @@
         ],
         "explainer": "每处理完一个窗口，按层和注意力头重新判断哪些 KV 值得保留，而不是一次性删掉。在 Qwen3-4B-Thinking 的六项长上下文基准上，作者未发现与全缓存准确率有显著差异。",
         "why": "这不是免训练压缩；结果还需结合实际缓存体积与端到端开销。",
-        "priority": 16,
+        "priority": 17,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.10052",
@@ -270,7 +286,7 @@
         ],
         "explainer": "把物体、运动和镜头写成可编辑程序，再编译为控制视频生成最终画面。固定提示词和随机种子的单因素编辑中，作者报告 92% 编辑成功，未编辑实体的 mIoU 平均下降 0.06；物体框对照为 76% 和 0.09。",
         "why": "分别验收变化是否正确、其余内容是否保留；该成功率不保证时间精确或文字保真。",
-        "priority": 17,
+        "priority": 18,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.13678",
@@ -286,7 +302,7 @@
         ],
         "explainer": "对 33 个开源仓库的 81 项软件任务做独立验收。对 359 次真实失败的审计中，86.1% 涉及理解或实现科学要求出错；这两类里各有超过 80% 的补丁通过 Agent 自己写的测试。适合讲“测试通过”不等于实现符合领域规范。",
         "why": null,
-        "priority": 18,
+        "priority": 19,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.01540",
@@ -302,7 +318,7 @@
         ],
         "explainer": "帧内双向、帧间因果，用固定大小的递归状态与有限近邻注意力保留历史信息；配套选择器再减少送给语言模型的视觉 token。作者报告 256K 上下文下 LLM 预填充提速 2.23×，不是完整推理时间，也不是任意模型的免训练裁剪。",
         "why": null,
-        "priority": 19,
+        "priority": 20,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11463",
@@ -373,6 +389,22 @@
         "arxiv": "https://arxiv.org/abs/2612.14240"
       },
       {
+        "id": "2612.00978",
+        "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+        "authors": "Shan You、Fei Wang 等",
+        "topics": [
+          "具身智能",
+          "世界动作模型"
+        ],
+        "explainer": "用分层指令和大规模第一人称预训练，让机器人能执行不同时间尺度的指令及中途更新；论文在真实机器人少样本和连续子任务中对比了训练数据规模。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.00978",
+        "arxiv": "https://arxiv.org/abs/2612.00978"
+      },
+      {
         "id": "2612.15486",
         "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
         "authors": "Jisang Han、Pedro Vélez 等",
@@ -388,20 +420,20 @@
         "arxiv": "https://arxiv.org/abs/2612.15486"
       },
       {
-        "id": "2612.00978",
-        "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-        "authors": "Shan You、Fei Wang 等",
+        "id": "2612.05870",
+        "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+        "authors": "Anna Borisiuk、Andrey Savchenko 等",
         "topics": [
-          "具身智能",
-          "世界动作模型"
+          "模型遗忘",
+          "评测"
         ],
-        "explainer": "用分层指令和大规模第一人称预训练，让机器人能执行不同时间尺度的指令及中途更新；论文在真实机器人少样本和连续子任务中对比了训练数据规模。",
+        "explainer": "用重新学回目标事实所需的训练步数区分暂时不输出与真正移除；在 TOFU 的若干受测检查点上，重新学习明显快于从未学过的对照。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.00978",
-        "arxiv": "https://arxiv.org/abs/2612.00978"
+        "huggingface": "https://huggingface.co/papers/2612.05870",
+        "arxiv": "https://arxiv.org/abs/2612.05870"
       },
       {
         "id": "2612.15485",
@@ -436,22 +468,6 @@
         "arxiv": "https://arxiv.org/abs/2612.12528"
       },
       {
-        "id": "2612.05870",
-        "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
-        "authors": "Anna Borisiuk、Andrey Savchenko 等",
-        "topics": [
-          "模型遗忘",
-          "评测"
-        ],
-        "explainer": "用重新学回目标事实所需的训练步数区分暂时不输出与真正移除；在 TOFU 的若干受测检查点上，重新学习明显快于从未学过的对照。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.05870",
-        "arxiv": "https://arxiv.org/abs/2612.05870"
-      },
-      {
         "id": "2612.14355",
         "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
         "authors": "",
@@ -482,54 +498,6 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.07627",
         "arxiv": "https://arxiv.org/abs/2612.07627"
-      },
-      {
-        "id": "2612.14021",
-        "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
-        "authors": "",
-        "topics": [
-          "机器人",
-          "仿真到现实"
-        ],
-        "explainer": "用模拟画面和少量真实参考做一步扩散渲染，目标是保住几何对齐并减少外观差异；作者在单张 H100 上报告 14.5 FPS，也分别检验训练数据与仿真评估两种用途。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.14021",
-        "arxiv": "https://arxiv.org/abs/2612.14021"
-      },
-      {
-        "id": "2612.13495",
-        "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
-        "authors": "Tardelli Ronan Coelho Stekel",
-        "topics": [
-          "时间序列",
-          "评测泄漏"
-        ],
-        "explainer": "用横跨 13 个太阳周期的滚动评测，区分居中平滑缩短实际预测提前量，与分解使用未来数据造成的虚假收益。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.13495",
-        "arxiv": "https://arxiv.org/abs/2612.13495"
-      },
-      {
-        "id": "2612.14481",
-        "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
-        "authors": "Lu Wang、Zhenyu Zhou 等",
-        "topics": [
-          "文生图",
-          "扩散蒸馏"
-        ],
-        "explainer": "把教师的条件信号与跨条件共享的样本参考结合，以减少少步生成蒸馏对额外扩散模型及逐条件样本的依赖。",
-        "why": null,
-        "priority": null,
-        "project": "https://zju-pi.github.io/diff-distiller/camr/",
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.14481",
-        "arxiv": "https://arxiv.org/abs/2612.14481"
       },
       {
         "id": "2612.09588",
@@ -580,20 +548,20 @@
         "arxiv": "https://arxiv.org/abs/2612.15467"
       },
       {
-        "id": "2612.03679",
-        "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
-        "authors": "Seungyoon Lee、Seongtae Hong 等",
+        "id": "2611.41415",
+        "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
+        "authors": "Zhuoyuan Li、Jiahao Lu 等",
         "topics": [
-          "检索增强",
-          "证据压缩"
+          "流式视觉",
+          "三维跟踪"
         ],
-        "explainer": "在检索增强生成前提取支持问题的证据，以答案质量和压缩率共同训练轻量压缩器，并将压缩延迟纳入评估。",
+        "explainer": "用固定大小的长期状态和近期细节跟踪单目视频中的三维点，不依赖未来帧；作者在给定视频尺寸下报告含在线重建的 17 FPS。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.03679",
-        "arxiv": "https://arxiv.org/abs/2612.03679"
+        "huggingface": "https://huggingface.co/papers/2611.41415",
+        "arxiv": "https://arxiv.org/abs/2611.41415"
       },
       {
         "id": "2612.15482",
@@ -612,20 +580,20 @@
         "arxiv": "https://arxiv.org/abs/2612.15482"
       },
       {
-        "id": "2612.14271",
-        "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+        "id": "2612.14021",
+        "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
         "authors": "",
         "topics": [
-          "三维定位",
-          "空间理解"
+          "机器人",
+          "仿真到现实"
         ],
-        "explainer": "从多视角图像估计场景中的三维概率密度，用同一输出定位物体、表面与空闲空间，不把所有问题都化成边界框。在 ScanRefer 上不借助物体提议，报告 Acc@0.25 为 63.5。",
+        "explainer": "用模拟画面和少量真实参考做一步扩散渲染，目标是保住几何对齐并减少外观差异；作者在单张 H100 上报告 14.5 FPS，也分别检验训练数据与仿真评估两种用途。",
         "why": null,
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.14271",
-        "arxiv": "https://arxiv.org/abs/2612.14271"
+        "huggingface": "https://huggingface.co/papers/2612.14021",
+        "arxiv": "https://arxiv.org/abs/2612.14021"
       },
       {
         "id": "2612.14317",
@@ -642,6 +610,182 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.14317",
         "arxiv": "https://arxiv.org/abs/2612.14317"
+      },
+      {
+        "id": "2612.13495",
+        "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
+        "authors": "Tardelli Ronan Coelho Stekel",
+        "topics": [
+          "时间序列",
+          "评测泄漏"
+        ],
+        "explainer": "用横跨 13 个太阳周期的滚动评测，区分居中平滑缩短实际预测提前量，与分解使用未来数据造成的虚假收益。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13495",
+        "arxiv": "https://arxiv.org/abs/2612.13495"
+      },
+      {
+        "id": "2612.14607",
+        "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+        "authors": "Xukun Qin、Pingrui Zhang 等",
+        "topics": [
+          "具身智能",
+          "仿真渲染"
+        ],
+        "explainer": "把具身仿真的物理计算与画面渲染拆开，多场景共享静态几何和光照缓存，提升批量训练时的渲染并发。",
+        "why": "标题中的 200 倍以上指特定渲染对比，不是全部训练流程的通用提速。",
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/xkqin/SpatialRT",
+        "huggingface": "https://huggingface.co/papers/2612.14607",
+        "arxiv": "https://arxiv.org/abs/2612.14607"
+      },
+      {
+        "id": "2612.14592",
+        "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
+        "authors": "Cibe Hariharan Kumaresan、Sethuraman T A",
+        "topics": [
+          "信息抽取",
+          "规则遵循"
+        ],
+        "explainer": "用可在推理时编辑的自然语言规则定义实体范围、优先级和例外，直接抽取精确字符区间；论文将参与检查点选择的数据集与其余数据集分开报告。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14592",
+        "arxiv": "https://arxiv.org/abs/2612.14592"
+      },
+      {
+        "id": "2611.37241",
+        "title": "Scene-Graph Steering for Video Diffusion Models",
+        "authors": "Leonardo Stoppani、Donald Shenaj 等",
+        "topics": [
+          "视频生成",
+          "空间关系"
+        ],
+        "explainer": "用场景图描述并联合核对多个物体之间的空间关系，无需预设边界框布局。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2611.37241",
+        "arxiv": "https://arxiv.org/abs/2611.37241"
+      },
+      {
+        "id": "2612.14481",
+        "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+        "authors": "Lu Wang、Zhenyu Zhou 等",
+        "topics": [
+          "文生图",
+          "扩散蒸馏"
+        ],
+        "explainer": "把教师的条件信号与跨条件共享的样本参考结合，以减少少步生成蒸馏对额外扩散模型及逐条件样本的依赖。",
+        "why": null,
+        "priority": null,
+        "project": "https://zju-pi.github.io/diff-distiller/camr/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14481",
+        "arxiv": "https://arxiv.org/abs/2612.14481"
+      },
+      {
+        "id": "2609.27461",
+        "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+        "authors": "Zeyu Zhang、Dingyi Rong 等",
+        "topics": [
+          "GUI 智能体",
+          "安全评测"
+        ],
+        "explainer": "测量人和 GUI Agent 对动态验证码的视觉感知差距；在作者的 600 个实例上，人类准确率 99.6%，所测最佳 GUI Agent 为 16.8%。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2609.27461",
+        "arxiv": "https://arxiv.org/abs/2609.27461"
+      },
+      {
+        "id": "2612.03679",
+        "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+        "authors": "Seungyoon Lee、Seongtae Hong 等",
+        "topics": [
+          "检索增强",
+          "证据压缩"
+        ],
+        "explainer": "在检索增强生成前提取支持问题的证据，以答案质量和压缩率共同训练轻量压缩器，并将压缩延迟纳入评估。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.03679",
+        "arxiv": "https://arxiv.org/abs/2612.03679"
+      },
+      {
+        "id": "2612.13265",
+        "title": "How Predictable Is Expert Routing in MoE Models?",
+        "authors": "Daize Dong、Ximeng Sun 等",
+        "topics": [
+          "MoE",
+          "推理效率"
+        ],
+        "explainer": "在十六种 MoE 模型上比较专家路由的短期和长期可预测性，并用慢速链路上的单用户专家缓存模拟检验潜在解码收益。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13265",
+        "arxiv": "https://arxiv.org/abs/2612.13265"
+      },
+      {
+        "id": "2612.14234",
+        "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+        "authors": "",
+        "topics": [
+          "机器人",
+          "闭环控制"
+        ],
+        "explainer": "冻结策略能在首步朝向指定杯子，却可能在闭环中转向另一侧；把指令差异反馈到视觉 KV 后，留出起始状态上选中指定杯子从 50.8% 到 94.2%。LIBERO-CF 从 11.4% 到 22.8%，原 LIBERO 反而降 4.05 点。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14234",
+        "arxiv": "https://arxiv.org/abs/2612.14234"
+      },
+      {
+        "id": "2612.14271",
+        "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+        "authors": "",
+        "topics": [
+          "三维定位",
+          "空间理解"
+        ],
+        "explainer": "从多视角图像估计场景中的三维概率密度，用同一输出定位物体、表面与空闲空间，不把所有问题都化成边界框。在 ScanRefer 上不借助物体提议，报告 Acc@0.25 为 63.5。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14271",
+        "arxiv": "https://arxiv.org/abs/2612.14271"
+      },
+      {
+        "id": "2611.37825",
+        "title": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
+        "authors": "Shen Ou-Yang、Dong Chen 等",
+        "topics": [
+          "图像编辑",
+          "人像重拍"
+        ],
+        "explainer": "把人像编辑拆成镜头、姿态或光照调整，让视频模型产生不同调整幅度的中间帧，再选出合适的一帧。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2611.37825",
+        "arxiv": "https://arxiv.org/abs/2611.37825"
       },
       {
         "id": "2612.09279",
@@ -676,22 +820,6 @@
         "arxiv": "https://arxiv.org/abs/2612.15426"
       },
       {
-        "id": "2609.27461",
-        "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
-        "authors": "Zeyu Zhang、Dingyi Rong 等",
-        "topics": [
-          "GUI 智能体",
-          "安全评测"
-        ],
-        "explainer": "测量人和 GUI Agent 对动态验证码的视觉感知差距；在作者的 600 个实例上，人类准确率 99.6%，所测最佳 GUI Agent 为 16.8%。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2609.27461",
-        "arxiv": "https://arxiv.org/abs/2609.27461"
-      },
-      {
         "id": "2612.12549",
         "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
         "authors": "Lei Wang、Dong Xiang 等",
@@ -722,54 +850,6 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.08720",
         "arxiv": "https://arxiv.org/abs/2612.08720"
-      },
-      {
-        "id": "2611.41415",
-        "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
-        "authors": "Zhuoyuan Li、Jiahao Lu 等",
-        "topics": [
-          "流式视觉",
-          "三维跟踪"
-        ],
-        "explainer": "用固定大小的长期状态和近期细节跟踪单目视频中的三维点，不依赖未来帧；作者在给定视频尺寸下报告含在线重建的 17 FPS。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2611.41415",
-        "arxiv": "https://arxiv.org/abs/2611.41415"
-      },
-      {
-        "id": "2612.13265",
-        "title": "How Predictable Is Expert Routing in MoE Models?",
-        "authors": "Daize Dong、Ximeng Sun 等",
-        "topics": [
-          "MoE",
-          "推理效率"
-        ],
-        "explainer": "在十六种 MoE 模型上比较专家路由的短期和长期可预测性，并用慢速链路上的单用户专家缓存模拟检验潜在解码收益。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.13265",
-        "arxiv": "https://arxiv.org/abs/2612.13265"
-      },
-      {
-        "id": "2612.14234",
-        "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
-        "authors": "",
-        "topics": [
-          "机器人",
-          "闭环控制"
-        ],
-        "explainer": "冻结策略能在首步朝向指定杯子，却可能在闭环中转向另一侧；把指令差异反馈到视觉 KV 后，留出起始状态上选中指定杯子从 50.8% 到 94.2%。LIBERO-CF 从 11.4% 到 22.8%，原 LIBERO 反而降 4.05 点。",
-        "why": null,
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.14234",
-        "arxiv": "https://arxiv.org/abs/2612.14234"
       }
     ]
   },
