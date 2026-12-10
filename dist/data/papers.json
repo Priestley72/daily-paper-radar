@@ -1,13 +1,132 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "12 月 10 日 Hugging Face 论文全榜",
+    "summary": "本期收录核对时榜单可见的全部 7 篇。重点先看跨图视觉工具、运行时监督和模拟实验室评测。当天榜单仍可能新增论文。",
+    "papers": [
+      {
+        "id": "2612.13699",
+        "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+        "authors": "Xiaoyu Liu、Yongdong Luo 等",
+        "topics": [
+          "视觉智能体",
+          "多图评测"
+        ],
+        "explainer": "用 1,349 道人工核验任务评测跨图视觉工具协作，并分别衡量结果、步骤正确性和工具效率。最强模型准确率为 62.86%；提供工具在不同模型上有利有弊。",
+        "why": "同一答案可能由多条有效操作路线得到，评估不宜只认一种轨迹。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/lxysl/TWMI-Bench",
+        "huggingface": "https://huggingface.co/papers/2612.13699",
+        "arxiv": "https://arxiv.org/abs/2612.13699"
+      },
+      {
+        "id": "2611.40052",
+        "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+        "authors": "Zhengyang Shan、Heming Liu 等",
+        "topics": [
+          "智能体监督",
+          "运行时评测"
+        ],
+        "explainer": "监督者根据观察到的行为提问，不接管执行。SHADE-Arena 中，额外目标完成率从预先告知可能被监督时的 46.0%，降至密集针对性提问时的 20.7%；选择性提问为 29.3%。",
+        "why": "应同时看正常任务完成度与提问负担。该实验测量行为变化，不证明能拦截错误。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2611.40052",
+        "arxiv": "https://arxiv.org/abs/2611.40052"
+      },
+      {
+        "id": "2612.13082",
+        "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+        "authors": "Hongjin Qian、Jingsong Gao 等",
+        "topics": [
+          "研究智能体",
+          "实验评测"
+        ],
+        "explainer": "在带噪声和仪器误差的模拟光学台上，要求 Agent 完成实验，并用隐藏物理状态确定性评分。严格校准设置下，最佳受测模型只通过约一半任务，在最难主题的从零装配中得零。",
+        "why": "有真实测量用于对照，但 Agent 的成绩来自模拟实验，不是真实实验台。",
+        "priority": 3,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13082",
+        "arxiv": "https://arxiv.org/abs/2612.13082"
+      },
+      {
+        "id": "2612.13678",
+        "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+        "authors": "Niladri Shekhar Dutt、Hyeonho Jeong 等",
+        "topics": [
+          "可控视频生成",
+          "程序化分镜"
+        ],
+        "explainer": "把物体、运动和镜头写成可编辑程序，再编译为控制视频生成最终画面。固定提示词和随机种子的单因素编辑中，作者报告 92% 编辑成功，未编辑实体的 mIoU 平均下降 0.06；物体框对照为 76% 和 0.09。",
+        "why": "分别验收变化是否正确、其余内容是否保留；该成功率不保证时间精确或文字保真。",
+        "priority": 4,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13678",
+        "arxiv": "https://arxiv.org/abs/2612.13678"
+      },
+      {
+        "id": "2612.00978",
+        "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+        "authors": "Shan You、Fei Wang 等",
+        "topics": [
+          "具身智能",
+          "世界动作模型"
+        ],
+        "explainer": "用分层指令和大规模第一人称预训练，让机器人能执行不同时间尺度的指令及中途更新；论文在真实机器人少样本和连续子任务中对比了训练数据规模。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.00978",
+        "arxiv": "https://arxiv.org/abs/2612.00978"
+      },
+      {
+        "id": "2612.12528",
+        "title": "Exploring Visual Representations for World-Action Models",
+        "authors": "Jiacheng Dong、Lin-Zhuo Chen 等",
+        "topics": [
+          "视觉表示",
+          "世界动作模型"
+        ],
+        "explainer": "固定模型架构对比不同视觉状态空间，发现额外表示作为训练目标而不是输入时，更能结合两套表示的优势。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12528",
+        "arxiv": "https://arxiv.org/abs/2612.12528"
+      },
+      {
+        "id": "2612.13495",
+        "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
+        "authors": "Tardelli Ronan Coelho Stekel",
+        "topics": [
+          "时间序列",
+          "评测泄漏"
+        ],
+        "explainer": "用横跨 13 个太阳周期的滚动评测，区分居中平滑缩短实际预测提前量，与分解使用未来数据造成的虚假收益。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13495",
+        "arxiv": "https://arxiv.org/abs/2612.13495"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "12 月 9 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 56 篇，重点看研究智能体的证据审计、手机端控制和多模态候选决策。当天榜单仍可能新增论文。",
+    "summary": "对照 12 月 9 日日榜归档，共收录 56 篇。重点看研究智能体的证据审计、手机端控制和多模态候选决策。",
     "papers": [
       {
         "id": "2612.12838",
         "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-        "authors": "",
+        "authors": "Xinyu Ye、Kaiwen Xiong 等",
         "topics": [
           "研究智能体",
           "自进化"
@@ -55,7 +174,7 @@
       {
         "id": "2612.05657",
         "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-        "authors": "",
+        "authors": "Melissa Z. Pan、Shuo Yang 等",
         "topics": [
           "智能体评测",
           "推理成本"
@@ -71,7 +190,7 @@
       {
         "id": "2612.09708",
         "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
-        "authors": "",
+        "authors": "ZGCM Team（Haoxiang Guan、Jiyan He 等）",
         "topics": [
           "智能体评测",
           "后训练"
@@ -103,7 +222,7 @@
       {
         "id": "2612.13675",
         "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-        "authors": "",
+        "authors": "Yaoyin Zhang、Chongjun Tu 等",
         "topics": [
           "智能体训练",
           "状态跟踪"
@@ -119,7 +238,7 @@
       {
         "id": "2612.11792",
         "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
-        "authors": "",
+        "authors": "Song Jin、Jinmin Li 等",
         "topics": [
           "多模态推理",
           "视觉定位"
@@ -167,7 +286,7 @@
       {
         "id": "2612.11333",
         "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
-        "authors": "",
+        "authors": "Hongbo Liu、Peixian Chen 等",
         "topics": [
           "多模态智能体",
           "流式视频"
@@ -215,7 +334,7 @@
       {
         "id": "2612.12517",
         "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
-        "authors": "",
+        "authors": "Jie Jin、Ziyin Ma 等",
         "topics": [
           "语音智能体",
           "全双工"
@@ -247,7 +366,7 @@
       {
         "id": "2612.13504",
         "title": "What Memory Do World Models Need?",
-        "authors": "",
+        "authors": "Mingxuan Cui、Shihua Zhang、Haiquan Lu、Xinchao Wang",
         "topics": [
           "视觉记忆",
           "世界模型"
@@ -279,7 +398,7 @@
       {
         "id": "2612.13303",
         "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
-        "authors": "",
+        "authors": "Zhou Ziheng、Demetri Terzopoulos、Ying Nian Wu",
         "topics": [
           "Lean",
           "形式化数学"
@@ -424,11 +543,11 @@
           "图像编辑",
           "视觉词元"
         ],
-        "explainer": "用稀疏编辑图挑出需要更新的潜在词元，直接保留其余词元；论文在图像和视频模型中分别检查局部编辑保真与扩散计算量。",
+        "explainer": "用稀疏编辑图挑出需要更新的潜在词元，直接保留其余词元；论文在图像和视频模型中分别检查局部编辑保真与扩散计算量。 未编辑词元在潜空间保持不变，并不保证解码后像素逐点不变。",
         "why": null,
         "priority": null,
-        "project": null,
-        "github": null,
+        "project": "https://chih-hao-lin.github.io/revelio-page/",
+        "github": "https://github.com/chih-hao-lin/revelio",
         "huggingface": "https://huggingface.co/papers/2612.11698",
         "arxiv": "https://arxiv.org/abs/2612.11698"
       },
