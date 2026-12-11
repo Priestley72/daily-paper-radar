@@ -2,8 +2,152 @@
   {
     "date": "2026-12-11",
     "title": "12 月 11 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时开榜可见的全部 7 篇。重点看具身 Agent 的可达性、多视角世界的一致性、按指令微调动作，以及半连续扩散语言模型。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时榜单可见的全部 26 篇。重点看 Agent 运行时如何维护状态、停滞时如何结束迭代、图像编辑怎样核对整条指令，以及流式视频如何利用历史缓存。当天榜单仍可能新增论文。",
     "papers": [
+      {
+        "id": "2612.05288",
+        "title": "Perdura: The Model Decides, the Runtime Keeps State",
+        "authors": "Haoyu Wang、Zhen Wang 等",
+        "topics": [
+          "Agent 状态",
+          "运行框架"
+        ],
+        "explainer": "让运行时维护程序与任务状态，只把当前决策需要的状态呈现给模型。八种模型与基准组合中有七种达到得分与成本的帕累托前沿；逐项去掉三种状态机制时，所测强模型分数仍在重复实验波动范围内，但成本增加 11%–38%。",
+        "why": "把状态恢复、重复执行外部操作和最终成功率分开测。",
+        "priority": 1,
+        "project": "https://r0k1e.github.io/perdura-agent/",
+        "github": "https://github.com/R0k1e/perdura-agent",
+        "huggingface": "https://huggingface.co/papers/2612.05288",
+        "arxiv": "https://arxiv.org/abs/2612.05288"
+      },
+      {
+        "id": "2612.17346",
+        "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+        "authors": "Hongyang Du、Yunfei Xie 等",
+        "topics": [
+          "图像编辑",
+          "版式控制"
+        ],
+        "explainer": "在扩散中途把图像解码到像素空间，让编程 Agent 修改文字或布局，再对改动区域重新编码和去噪。无需微调底层图像模型，论文分别评估图像生成、单轮和多轮编辑。",
+        "why": "适合比较确定性排字与继续生成修改；仍需单独验收文字和非目标区域。",
+        "priority": 2,
+        "project": "https://hongyang-du.github.io/code_as_pixels/",
+        "github": "https://github.com/Hongyang-Du/code_as_pixels",
+        "huggingface": "https://huggingface.co/papers/2612.17346",
+        "arxiv": "https://arxiv.org/abs/2612.17346"
+      },
+      {
+        "id": "2612.16893",
+        "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+        "authors": "Peiyuan Zhang、Qiuwei Ren 等",
+        "topics": [
+          "图像编辑评测",
+          "指令遵循"
+        ],
+        "explainer": "用 1,300 个任务测试图像编辑中的场景复杂度、约束和多操作组合，并分别评估逐项执行与区域保留。最高难度下，GPT Image 2 满足 87.28% 的单项要求，却仅完整完成 41.38% 的任务。",
+        "why": "逐项通过率不能替代整页交付检查，尤其是改动以外的内容。",
+        "priority": 3,
+        "project": null,
+        "github": "https://github.com/VisionXLab/C3-Edit",
+        "huggingface": "https://huggingface.co/papers/2612.16893",
+        "arxiv": "https://arxiv.org/abs/2612.16893"
+      },
+      {
+        "id": "2612.17119",
+        "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+        "authors": "Jiaojiao Han、Zhenjie Wan 等",
+        "topics": [
+          "Agent 停止策略",
+          "可解释性"
+        ],
+        "explainer": "CAFE 检查稀疏自编码器特征解释是否仍有进展；停滞时结束反复修订，转入有输出侧证据的终检。消融分别观察到提前交接节省词元、补充证据主要改善解释质量。",
+        "why": "对照固定轮数与停滞规则时，分别计成本、错误停止和终检结果。",
+        "priority": 4,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.17119",
+        "arxiv": "https://arxiv.org/abs/2612.17119"
+      },
+      {
+        "id": "2612.16984",
+        "title": "Can Coding Agents Build Search Engines?",
+        "authors": "Jianlyu Chen、Bingyu Yan 等",
+        "topics": [
+          "编程 Agent",
+          "检索评测"
+        ],
+        "explainer": "用 47 项构建或优化搜索系统的任务评估编程 Agent，允许在公开验证数据上迭代，最终用隔离的查询测试。多数运行可交付可执行方案，但检索质量、延迟和泛化仍有差距。",
+        "why": "把能运行、没见过的查询上是否有效，以及延迟是否达标分开验收。",
+        "priority": 5,
+        "project": "https://search-engine-bench.github.io/",
+        "github": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+        "huggingface": "https://huggingface.co/papers/2612.16984",
+        "arxiv": "https://arxiv.org/abs/2612.16984"
+      },
+      {
+        "id": "2612.15631",
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "authors": "Zekai Zhang、Yanran Zhang 等",
+        "topics": [
+          "SVG",
+          "多模态生成"
+        ],
+        "explainer": "Qwen-SVG 把文字、图像、动画和声音统一成可执行代码生成；可用字符或轮廓表达文字、路径表达图形，另用可渲染的频域表示编码音频。论文在九类任务上验证这一共用表示。",
+        "why": "适合作为可编辑伴随产物的参考，但代码可修改不等于导入 PowerPoint 后文字仍可编辑。",
+        "priority": 6,
+        "project": null,
+        "github": "https://github.com/QwenLM/Qwen-SVG",
+        "huggingface": "https://huggingface.co/papers/2612.15631",
+        "arxiv": "https://arxiv.org/abs/2612.15631"
+      },
+      {
+        "id": "2612.17232",
+        "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+        "authors": "Ahmed Heakl、Abdelrahman Elsayed 等",
+        "topics": [
+          "流式视频",
+          "KV 缓存"
+        ],
+        "explainer": "逐块缓存视频上下文，把退出现有窗口的注意力 KV 移到磁盘，回溯时可取回而不用重编码画面。GPU 上 0.8B 版本相对反复重建上下文的同方案快 2.6 倍；输出时机另行训练和评估。",
+        "why": "把历史可找回、答得对和及时开口分开测，并记录缓存成本。",
+        "priority": 7,
+        "project": null,
+        "github": "https://github.com/ahmedheakl/EfficientStream",
+        "huggingface": "https://huggingface.co/papers/2612.17232",
+        "arxiv": "https://arxiv.org/abs/2612.17232"
+      },
+      {
+        "id": "2612.17172",
+        "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+        "authors": "Ruiyang Si、Guodong Lv 等",
+        "topics": [
+          "具身 Agent",
+          "动作表示"
+        ],
+        "explainer": "将低级动作、任务级调用和必要的语义注释统一到代码。论文在五个仿真基准上报告，相比同规模显式推理 Agent，词元消耗约为其 1/18 至 1/45；额外语义注释和真实机器人演示是不同证据。",
+        "why": "可在相同底座与控制接口下，分开比较动作表示、推理成本和实际完成。",
+        "priority": 8,
+        "project": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.17172",
+        "arxiv": "https://arxiv.org/abs/2612.17172"
+      },
+      {
+        "id": "2612.15170",
+        "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+        "authors": "Boyuan Sun、Xin Liu 等",
+        "topics": [
+          "多模态训练",
+          "视觉信号"
+        ],
+        "explainer": "在 13 个多模态检查点上缩小视觉输入，测试语言解码器中不同门控的梯度响应。作者发现 SiLU 或线性门可能阻隔历史上下文并放大梯度，sigmoid 门则表现不同。",
+        "why": "这属于单输入衰减的机制诊断，不能直接推断删掉空间词元会有同样效果。",
+        "priority": 9,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15170",
+        "arxiv": "https://arxiv.org/abs/2612.15170"
+      },
       {
         "id": "2612.14377",
         "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
@@ -14,7 +158,7 @@
         ],
         "explainer": "把机械臂可达区域投到第一视角，结合在线地图和分层动作，把跨房间找物和高频操控分开处理。在 100 个 BEHAVIOR-1K 任务上，MobileRUA 的成功率为 42%，对比 RoboHarness V2 的 26%；这是该基准结果，不是家庭实机表现。",
         "why": "可用来设计「看见目标、到得了目标、操作成功」三个独立指标。",
-        "priority": 1,
+        "priority": 10,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.14377",
@@ -30,7 +174,7 @@
         ],
         "explainer": "用共享三维锚点让不同观察者交换同一空间位置的视觉信息。SharedScene-Bench 上，静态和动态场景的跨视角一致性均优于对比方法；视觉质量的优势仅在静态场景中明确报告。",
         "why": "把不同视角是否指向同一实体与单帧画质分开验收。",
-        "priority": 2,
+        "priority": 11,
         "project": "https://kowoonho.github.io/Worlds-at-Anchor/",
         "github": "https://github.com/kowoonho/Worlds-at-Anchor",
         "huggingface": "https://huggingface.co/papers/2612.09618",
@@ -46,7 +190,7 @@
         ],
         "explainer": "EditAnimate 用指令对比训练减少模型照抄参考视频的倾向，让它改指定的运动属性，同时保留其余动作。论文在实拍视频等样例上分别比较指令修改与原动作保留。",
         "why": "验证编辑时把目标修改和非目标内容保留分开，而不是只看整体相似度。",
-        "priority": 3,
+        "priority": 12,
         "project": "https://editanimate.github.io/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15464",
@@ -62,7 +206,7 @@
         ],
         "explainer": "把预训练自回归模型转换为按块生成的半连续扩散模型：未确定位置继续去噪，高置信度位置提交为离散词元。7B 版本约用 11 亿额外训练词元；相对 Fast-dLLM v2，HumanEval Plus 与 MBPP Plus 上分别达到 1.27× 和 1.14× 吞吐，并提高基准得分。",
         "why": "比较生成效率时可同时看吞吐和正确率，不把单项结果推广成全任务提速。",
-        "priority": 4,
+        "priority": 13,
         "project": null,
         "github": "https://github.com/xyangzhou/SC-dLLM",
         "huggingface": "https://huggingface.co/papers/2612.16310",
@@ -115,6 +259,164 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15683",
         "arxiv": "https://arxiv.org/abs/2612.15683"
+      },
+      {
+        "id": "2612.16321",
+        "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+        "authors": "Sule Bai、Ximan Liu 等",
+        "topics": [
+          "电商多模态"
+        ],
+        "explainer": "为零售场景训练三种规模的视觉语言模型，结合领域数据、分阶段训练与部署优化，并在自建电商基准上比较表现。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.16321",
+        "arxiv": "https://arxiv.org/abs/2612.16321"
+      },
+      {
+        "id": "2612.17335",
+        "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+        "authors": "Honggyu An、Mungyeom Kim 等",
+        "topics": [
+          "流式三维重建"
+        ],
+        "explainer": "利用既有三维高斯与视觉词元的双重记忆，在流式重建时复用已覆盖区域，重点补全新区域和重建不足处。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.17335",
+        "arxiv": "https://arxiv.org/abs/2612.17335"
+      },
+      {
+        "id": "2612.14489",
+        "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+        "authors": "Longfei Liu、Yuting Li 等",
+        "topics": [
+          "目标检测",
+          "视觉蒸馏"
+        ],
+        "explainer": "让紧凑检测器保留高分辨率局部特征，在低分辨率层集中全局注意力，并用单尺度 ViT 教师蒸馏多尺度表示。",
+        "why": null,
+        "priority": null,
+        "project": "https://intellindust-ai-lab.github.io/projects/H2-DETR/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14489",
+        "arxiv": "https://arxiv.org/abs/2612.14489"
+      },
+      {
+        "id": "2612.15910",
+        "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+        "authors": "Mingrui Zhao、Pengkai Zhu 等",
+        "topics": [
+          "SVG",
+          "矢量重建"
+        ],
+        "explainer": "将位图拆解为有顺序的轮廓层与局部形状片段，生成仍可编辑的路径、描边和填充，而不只追求渲染图像相似。",
+        "why": null,
+        "priority": null,
+        "project": "https://mingrui-zhao.github.io/StruC/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15910",
+        "arxiv": "https://arxiv.org/abs/2612.15910"
+      },
+      {
+        "id": "2612.17345",
+        "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+        "authors": "Li-Zhong Szu-Tu、Ting-Lin Wu 等",
+        "topics": [
+          "三维重建",
+          "折射"
+        ],
+        "explainer": "用适配封闭容器折射的高斯光线追踪，把容器、介质与物体分开，以便从隔着液体拍摄的照片中重建物体。",
+        "why": null,
+        "priority": null,
+        "project": "https://sytwu.github.io/VITRO/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.17345",
+        "arxiv": "https://arxiv.org/abs/2612.17345"
+      },
+      {
+        "id": "2612.16424",
+        "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+        "authors": "Meng-Li Shih、Yu-Hsuan Yeh 等",
+        "topics": [
+          "视频生成",
+          "第一视角"
+        ],
+        "explainer": "用单个第三视角视频中的人体运动、场景几何与相机信息引导生成器，合成同一活动的第一人称视频。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.16424",
+        "arxiv": "https://arxiv.org/abs/2612.16424"
+      },
+      {
+        "id": "2612.16034",
+        "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+        "authors": "Guanqun Yang、Jiangrui Zheng 等",
+        "topics": [
+          "软件安全",
+          "补丁溯源"
+        ],
+        "explainer": "建立利用仓库完整历史评估安全修复提交定位的基准，帮助判断哪些软件版本包含已披露问题的修复。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.16034",
+        "arxiv": "https://arxiv.org/abs/2612.16034"
+      },
+      {
+        "id": "2612.13611",
+        "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+        "authors": "Zijing Hu、Fengda Zhang 等",
+        "topics": [
+          "具身学习",
+          "动作标注"
+        ],
+        "explainer": "以机器人部件运动变化定位动作边界，再让视觉语言模型把这些动作事件聚合为带时间位置的子任务标注。",
+        "why": null,
+        "priority": null,
+        "project": "https://hu-zijing.github.io/VAGA/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13611",
+        "arxiv": "https://arxiv.org/abs/2612.13611"
+      },
+      {
+        "id": "2612.16496",
+        "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+        "authors": "Jialuo Li、Chieh-Yun Chen 等",
+        "topics": [
+          "图像生成",
+          "强化学习"
+        ],
+        "explainer": "Imago 用分层评测、奖励对照和按提示长度安排的训练比较组合式图像生成，并独立报告视觉吸引力。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.16496",
+        "arxiv": "https://arxiv.org/abs/2612.16496"
+      },
+      {
+        "id": "2612.15466",
+        "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+        "authors": "Hongzhou Lin、Mikhail Belkin",
+        "topics": [
+          "形式化证明",
+          "评测可信度"
+        ],
+        "explainer": "讨论形式化证明结果的可信度审计：验证器接受并不自动等于数学主张已被可靠证明，应单独核查证明目标与验证机制。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15466",
+        "arxiv": "https://arxiv.org/abs/2612.15466"
       }
     ]
   },
