@@ -1,8 +1,127 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "12 月 11 日 Hugging Face 论文全榜",
+    "summary": "本期收录核对时开榜可见的全部 7 篇。重点看具身 Agent 的可达性、多视角世界的一致性、按指令微调动作，以及半连续扩散语言模型。当天榜单仍可能新增论文。",
+    "papers": [
+      {
+        "id": "2612.14377",
+        "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+        "authors": "Zetian Song、Yijin Wang 等",
+        "topics": [
+          "具身 Agent",
+          "动作可达性"
+        ],
+        "explainer": "把机械臂可达区域投到第一视角，结合在线地图和分层动作，把跨房间找物和高频操控分开处理。在 100 个 BEHAVIOR-1K 任务上，MobileRUA 的成功率为 42%，对比 RoboHarness V2 的 26%；这是该基准结果，不是家庭实机表现。",
+        "why": "可用来设计「看见目标、到得了目标、操作成功」三个独立指标。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14377",
+        "arxiv": "https://arxiv.org/abs/2612.14377"
+      },
+      {
+        "id": "2612.09618",
+        "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+        "authors": "Woonho Ko、Minjun Kim 等",
+        "topics": [
+          "多视角世界模型",
+          "空间一致性"
+        ],
+        "explainer": "用共享三维锚点让不同观察者交换同一空间位置的视觉信息。SharedScene-Bench 上，静态和动态场景的跨视角一致性均优于对比方法；视觉质量的优势仅在静态场景中明确报告。",
+        "why": "把不同视角是否指向同一实体与单帧画质分开验收。",
+        "priority": 2,
+        "project": "https://kowoonho.github.io/Worlds-at-Anchor/",
+        "github": "https://github.com/kowoonho/Worlds-at-Anchor",
+        "huggingface": "https://huggingface.co/papers/2612.09618",
+        "arxiv": "https://arxiv.org/abs/2612.09618"
+      },
+      {
+        "id": "2612.15464",
+        "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+        "authors": "Luchao Qi、Ishan Rajendrakumar Dave 等",
+        "topics": [
+          "视频编辑",
+          "指令遵循"
+        ],
+        "explainer": "EditAnimate 用指令对比训练减少模型照抄参考视频的倾向，让它改指定的运动属性，同时保留其余动作。论文在实拍视频等样例上分别比较指令修改与原动作保留。",
+        "why": "验证编辑时把目标修改和非目标内容保留分开，而不是只看整体相似度。",
+        "priority": 3,
+        "project": "https://editanimate.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15464",
+        "arxiv": "https://arxiv.org/abs/2612.15464"
+      },
+      {
+        "id": "2612.16310",
+        "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+        "authors": "Xinyang Zhou、Zigeng Chen 等",
+        "topics": [
+          "扩散语言模型",
+          "生成效率"
+        ],
+        "explainer": "把预训练自回归模型转换为按块生成的半连续扩散模型：未确定位置继续去噪，高置信度位置提交为离散词元。7B 版本约用 11 亿额外训练词元；相对 Fast-dLLM v2，HumanEval Plus 与 MBPP Plus 上分别达到 1.27× 和 1.14× 吞吐，并提高基准得分。",
+        "why": "比较生成效率时可同时看吞吐和正确率，不把单项结果推广成全任务提速。",
+        "priority": 4,
+        "project": null,
+        "github": "https://github.com/xyangzhou/SC-dLLM",
+        "huggingface": "https://huggingface.co/papers/2612.16310",
+        "arxiv": "https://arxiv.org/abs/2612.16310"
+      },
+      {
+        "id": "2612.01299",
+        "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+        "authors": "Weiyi Xue、Jialiang Chen 等",
+        "topics": [
+          "三维重建",
+          "4K 渲染"
+        ],
+        "explainer": "用稀疏视锥体素融合多视角特征，并逐级加入 2K 与 4K 细节；论文报告可从少于 10 张前向 4K 图像约两秒重建用于新视角渲染的高斯场景。",
+        "why": null,
+        "priority": null,
+        "project": "https://weiyixue999.github.io/4K4World.github.io/",
+        "github": "https://github.com/weiyixue999/4K4World",
+        "huggingface": "https://huggingface.co/papers/2612.01299",
+        "arxiv": "https://arxiv.org/abs/2612.01299"
+      },
+      {
+        "id": "2612.14777",
+        "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+        "authors": "Liujia Ma、Yiming Hao 等",
+        "topics": [
+          "视频生成",
+          "实例一致性"
+        ],
+        "explainer": "为物体实例设置固定的世界坐标锚点，让生成渲染在镜头移动、跨视角和重访时能对齐同一物体。",
+        "why": null,
+        "priority": null,
+        "project": "https://genuxtech.com/research/object-anchor/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14777",
+        "arxiv": "https://arxiv.org/abs/2612.14777"
+      },
+      {
+        "id": "2612.15683",
+        "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+        "authors": "Daniel Zou、Shalin Jain 等",
+        "topics": [
+          "人机交互数据",
+          "具身学习"
+        ],
+        "explainer": "发布 43.6 小时多视角视频数据，包含 50 人与 96 种物体的互动，并用无标记流程标注全身运动与物体轨迹。",
+        "why": null,
+        "priority": null,
+        "project": "https://nvidia-isaac.github.io/FORM-HOI/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15683",
+        "arxiv": "https://arxiv.org/abs/2612.15683"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "12 月 10 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 65 篇。重点看电脑操作的动作偏好、带证据的空间记忆更新、视频评测的不读帧对照，以及视觉压缩和 Agent 效率。当天榜单仍可能新增论文。",
+    "summary": "本期收录 Hugging Face 12 月 10 日日期归档的全部 68 篇。重点看电脑操作的动作偏好、带证据的空间记忆更新、视频评测的不读帧对照，以及视觉压缩和 Agent 效率。",
     "papers": [
       {
         "id": "2612.11116",
@@ -1039,6 +1158,53 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.04135",
         "arxiv": "https://arxiv.org/abs/2612.04135"
+      },
+      {
+        "id": "2612.15016",
+        "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+        "authors": "Nemo Lv、Rio Yang 等",
+        "topics": [
+          "LoRA",
+          "训练系统"
+        ],
+        "explainer": "MintZero 让共享冻结底座的多路 LoRA 微批异步执行，在保留各会话步序的前提下减少跨卡等待。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15016",
+        "arxiv": "https://arxiv.org/abs/2612.15016"
+      },
+      {
+        "id": "2611.36977",
+        "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models",
+        "authors": "Tianle Chen、Yuwen Tan 等",
+        "topics": [
+          "生成模型溯源"
+        ],
+        "explainer": "LineagePrint 从一组生成输出估计来源指纹，用于识别已登记生成器或未知来源；实验证明轻度和重度微调的归属表现不同。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2611.36977",
+        "arxiv": "https://arxiv.org/abs/2611.36977"
+      },
+      {
+        "id": "2612.11580",
+        "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+        "authors": "Shigui Li、Jian Xu 等",
+        "topics": [
+          "流匹配",
+          "生成采样"
+        ],
+        "explainer": "Self-Aligned Drift 把历史速度校正与随机细化加入少步采样，无需重训或增加网络调用，在所测图像与视频配置中改善生成指标。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11580",
+        "arxiv": "https://arxiv.org/abs/2612.11580"
       }
     ]
   },
