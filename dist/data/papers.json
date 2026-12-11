@@ -2,7 +2,7 @@
   {
     "date": "2026-12-11",
     "title": "12 月 11 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 44 篇。重点看冻结模型后的搜索 Agent 框架演化、技能是否适配当前状态、代码评审与长期记忆评测，以及局部编辑的效率和保真。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时榜单可见的全部 46 篇。重点看冻结模型后的搜索 Agent 框架演化、技能是否适配当前状态、代码评审与长期记忆评测，以及局部编辑的效率和保真。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.15230",
@@ -197,6 +197,22 @@
         "arxiv": "https://arxiv.org/abs/2612.17336"
       },
       {
+        "id": "2611.38678",
+        "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+        "authors": "Jingyang Ou、Ziheng Chen 等",
+        "topics": [
+          "视频世界模型",
+          "教师蒸馏"
+        ],
+        "explainer": "让因果教师在加噪历史的条件下给学生自己的生成轨迹评分，减轻历史偏差对评分的影响。Wan2.2-5B 的匹配实验中，WBench 得分为 75.7；双向教师和另一因果教师基线分别为 72.8 和 72.3。",
+        "why": "教师能生成好轨迹，与它能可靠评价学生已经生成的轨迹，是两项不同能力。",
+        "priority": 13,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2611.38678",
+        "arxiv": "https://arxiv.org/abs/2611.38678"
+      },
+      {
         "id": "2612.15631",
         "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
         "authors": "Zekai Zhang、Yanran Zhang 等",
@@ -206,7 +222,7 @@
         ],
         "explainer": "Qwen-SVG 把文字、图像、动画和声音统一成可执行代码生成；可用字符或轮廓表达文字、路径表达图形，另用可渲染的频域表示编码音频。论文在九类任务上验证这一共用表示。",
         "why": "适合作为可编辑伴随产物的参考，但代码可修改不等于导入 PowerPoint 后文字仍可编辑。",
-        "priority": 13,
+        "priority": 14,
         "project": null,
         "github": "https://github.com/QwenLM/Qwen-SVG",
         "huggingface": "https://huggingface.co/papers/2612.15631",
@@ -222,7 +238,7 @@
         ],
         "explainer": "逐块缓存视频上下文，把退出现有窗口的注意力 KV 移到磁盘，回溯时可取回而不用重编码画面。GPU 上 0.8B 版本相对反复重建上下文的同方案快 2.6 倍；输出时机另行训练和评估。",
         "why": "把历史可找回、答得对和及时开口分开测，并记录缓存成本。",
-        "priority": 14,
+        "priority": 15,
         "project": null,
         "github": "https://github.com/ahmedheakl/EfficientStream",
         "huggingface": "https://huggingface.co/papers/2612.17232",
@@ -238,7 +254,7 @@
         ],
         "explainer": "综述把潜在知识定义为在指定任务与获取条件下不能稳定表达或使用的信息，并比较行为对照、探针和因果干预各自能提供什么证据。",
         "why": "能从内部表示读出信息，与模型作答时确实使用了它，是两道不同的验证题。",
-        "priority": 15,
+        "priority": 16,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.17246",
@@ -254,7 +270,7 @@
         ],
         "explainer": "将低级动作、任务级调用和必要的语义注释统一到代码。论文在五个仿真基准上报告，相比同规模显式推理 Agent，词元消耗约为其 1/18 至 1/45；额外语义注释和真实机器人演示是不同证据。",
         "why": "可在相同底座与控制接口下，分开比较动作表示、推理成本和实际完成。",
-        "priority": 16,
+        "priority": 17,
         "project": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.17172",
@@ -270,7 +286,7 @@
         ],
         "explainer": "在 13 个多模态检查点上缩小视觉输入，测试语言解码器中不同门控的梯度响应。作者发现 SiLU 或线性门可能阻隔历史上下文并放大梯度，sigmoid 门则表现不同。",
         "why": "这属于单输入衰减的机制诊断，不能直接推断删掉空间词元会有同样效果。",
-        "priority": 17,
+        "priority": 18,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15170",
@@ -286,7 +302,7 @@
         ],
         "explainer": "梳理从参数化 CAD、着色器到交互场景和动画的三维代码表示，整理 50 个数据集和 71 个基准，并讨论如何用反事实修改测试设计意图是否保持。",
         "why": "渲染正确只能验收当前画面；改参数后行为是否仍正确才检验可编辑性。",
-        "priority": 18,
+        "priority": 19,
         "project": "https://halley-lab.github.io/3d-coding/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.17181",
@@ -302,7 +318,7 @@
         ],
         "explainer": "把机械臂可达区域投到第一视角，结合在线地图和分层动作，把跨房间找物和高频操控分开处理。在 100 个 BEHAVIOR-1K 任务上，MobileRUA 的成功率为 42%，对比 RoboHarness V2 的 26%；这是该基准结果，不是家庭实机表现。",
         "why": "可用来设计「看见目标、到得了目标、操作成功」三个独立指标。",
-        "priority": 19,
+        "priority": 20,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.14377",
@@ -318,7 +334,7 @@
         ],
         "explainer": "用共享三维锚点让不同观察者交换同一空间位置的视觉信息。SharedScene-Bench 上，静态和动态场景的跨视角一致性均优于对比方法；视觉质量的优势仅在静态场景中明确报告。",
         "why": "把不同视角是否指向同一实体与单帧画质分开验收。",
-        "priority": 20,
+        "priority": 21,
         "project": "https://kowoonho.github.io/Worlds-at-Anchor/",
         "github": "https://github.com/kowoonho/Worlds-at-Anchor",
         "huggingface": "https://huggingface.co/papers/2612.09618",
@@ -334,7 +350,7 @@
         ],
         "explainer": "DONK 在同一网络里生成不同玩家的画面和共享实体状态；在所测四玩家游戏中修改状态后，四个视角都反映了更新。实验覆盖两个游戏，但不是通用交互规则保证。",
         "why": "把状态转移是否正确与各视角渲染是否一致分开评测。",
-        "priority": 21,
+        "priority": 22,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.17162",
@@ -350,7 +366,7 @@
         ],
         "explainer": "EditAnimate 用指令对比训练减少模型照抄参考视频的倾向，让它改指定的运动属性，同时保留其余动作。论文在实拍视频等样例上分别比较指令修改与原动作保留。",
         "why": "验证编辑时把目标修改和非目标内容保留分开，而不是只看整体相似度。",
-        "priority": 22,
+        "priority": 23,
         "project": "https://editanimate.github.io/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15464",
@@ -366,7 +382,7 @@
         ],
         "explainer": "把预训练自回归模型转换为按块生成的半连续扩散模型：未确定位置继续去噪，高置信度位置提交为离散词元。7B 版本约用 11 亿额外训练词元；相对 Fast-dLLM v2，HumanEval Plus 与 MBPP Plus 上分别达到 1.27× 和 1.14× 吞吐，并提高基准得分。",
         "why": "比较生成效率时可同时看吞吐和正确率，不把单项结果推广成全任务提速。",
-        "priority": 23,
+        "priority": 24,
         "project": null,
         "github": "https://github.com/xyangzhou/SC-dLLM",
         "huggingface": "https://huggingface.co/papers/2612.16310",
@@ -704,6 +720,21 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.16508",
         "arxiv": "https://arxiv.org/abs/2612.16508"
+      },
+      {
+        "id": "2612.15931",
+        "title": "How to Train a Frontier LLM-based ASR Model",
+        "authors": "Shiladitya Dutta、Zakaria Aldeneh 等",
+        "topics": [
+          "语音识别"
+        ],
+        "explainer": "搭建约十亿参数级的英语语音识别系统，分阶段消融声学编码器预训练、解码器监督微调和强化学习对词错误率的影响。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15931",
+        "arxiv": "https://arxiv.org/abs/2612.15931"
       }
     ]
   },
