@@ -2,7 +2,7 @@
   {
     "date": "2026-12-11",
     "title": "12 月 11 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 49 篇。重点看 Agent 框架演化、递归自博弈如何保留约束、视觉记忆的保真与缓存成本，以及视频时序评测中的编码偏差。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时榜单可见的全部 50 篇。重点看 Agent 框架演化、递归自博弈如何保留约束、视觉记忆的保真与缓存成本，以及视频时序评测中的编码偏差。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.15230",
@@ -783,6 +783,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15931",
         "arxiv": "https://arxiv.org/abs/2612.15931"
+      },
+      {
+        "id": "2612.09231",
+        "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+        "authors": "Jason Toskov、Oriol Barbany 等",
+        "topics": [
+          "多模态建模",
+          "三维表示"
+        ],
+        "explainer": "把文本、图像及多种三维表示编码为词元来联合训练，支持从图像生成三维内容，也能在 NeRF 权重和无符号距离场等表示间转换。",
+        "why": null,
+        "priority": null,
+        "project": "https://omnidimm.epfl.ch/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.09231",
+        "arxiv": "https://arxiv.org/abs/2612.09231"
       }
     ]
   },
