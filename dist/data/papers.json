@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "12 月 14 日 Hugging Face 论文全榜",
+    "summary": "本期收录核对时榜单可见的全部 6 篇。重点看陌生 API 上如何验证 Agent 的调用过程、流式视频如何提前准备通知，以及长程多模态 Agent 的解码成本。当天榜单仍可能新增论文。",
+    "papers": [
+      {
+        "id": "2612.12533",
+        "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+        "authors": "Haowen Gao、Shasha Guo 等",
+        "topics": [
+          "Agent 工具调用",
+          "执行验证"
+        ],
+        "explainer": "AnyTool-Agent 从 API 规格和沙盒中的现有对象出发合成任务，先验证专家轨迹的语义结果，再在新沙盒重放核心调用。训练时，它把参考调用和确定性执行反馈用于区分必要、冗余与错误动作，同时保留轨迹级奖励。AppWorld 中，两种方法各保留 800 个任务时，其 API 覆盖为随机探索的 2.4 倍；在示范条数和监督微调预算相同时，相对移植的 APIGen-MT 基线，avg@4 提高 10.26 个百分点。",
+        "why": "可将调用契约、单步执行和最终状态分开验证；用参考轨迹打分时，也应接受不同但正确的调用路径。",
+        "priority": 1,
+        "project": "https://siaaaaaa1.github.io/anytool-agent/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12533",
+        "arxiv": "https://arxiv.org/abs/2612.12533"
+      },
+      {
+        "id": "2612.15490",
+        "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+        "authors": "Xuyi Yang、Xiaohan Wang 等",
+        "topics": [
+          "流式视频",
+          "主动通知"
+        ],
+        "explainer": "StreamJIT 持续读入视频，同时利用共享视觉特征提前生成候选答复，再由单独模块决定何时通知。JIT-Respond 按整项请求评估事件覆盖、通知时间和次数，包括无事件时不打扰。作者报告请求完成率为 38.96%，Qwen3-VL-4B-Instruct 底座基线为 15.58%；相对触发后才异步生成，决定通知后的中位等待时间从 0.89 秒降至 0.37 秒。",
+        "why": "适合对比提前准备与触发后计算：事件检测、误报、完整请求完成率和等待时间应分别衡量。",
+        "priority": 2,
+        "project": "https://yxy0807.github.io/StreamJIT/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15490",
+        "arxiv": "https://arxiv.org/abs/2612.15490"
+      },
+      {
+        "id": "2612.14598",
+        "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+        "authors": "Hengjie Zhu、Bo Wang 等",
+        "topics": [
+          "多模态 Agent",
+          "推测解码"
+        ],
+        "explainer": "VistaSpec 针对长交互中推测解码逐轮变慢的问题，把旧轮次从草稿模型缓存中移除并消除位置空隙，同时按历史图像注意力校正输入草稿模型的目标模型特征。作者在三种目标架构、七种草稿模型和四项长程基准上测试，报告保持贪心输出一致，相对自回归解码最高达 5.79 倍解码加速。",
+        "why": "这里压缩的是草稿缓存；验证仍由目标模型负责。最高解码加速不代表整条 GUI 任务的耗时按同一比例下降。",
+        "priority": 3,
+        "project": null,
+        "github": "https://github.com/Senmo996/VistaSpec-official-code",
+        "huggingface": "https://huggingface.co/papers/2612.14598",
+        "arxiv": "https://arxiv.org/abs/2612.14598"
+      },
+      {
+        "id": "2612.12662",
+        "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+        "authors": "Haowen Gao、Haoran Chen 等",
+        "topics": [
+          "视频生成",
+          "分阶段评测"
+        ],
+        "explainer": "Vibrics 在查看候选前，按原始请求和参考素材固定评分规则，再分别检查改写提示、可用过程记录和成片。它能区分需求在改写时丢失和需求写进提示却没有生成两类失败。作者报告，在 120 项请求上与专家排序的平均一致率为 74.7%；规则引导将重复评分的标准差从 0.48 降到 0.13。",
+        "why": "可把需求保留、最终实现和不应改变的元素拆开验收，而不是只看成片的总体观感。",
+        "priority": 4,
+        "project": "https://siaaaaaa1.github.io/vibrics-project/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12662",
+        "arxiv": "https://arxiv.org/abs/2612.12662"
+      },
+      {
+        "id": "2612.18324",
+        "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+        "authors": "Tianle Liang、Chong Deng 等",
+        "topics": [
+          "语音生成",
+          "蒸馏"
+        ],
+        "explainer": "WaveRL 让学生生成的语音先还原为波形，再交给冻结的语音合成教师评分，绕开师生语音词表与编码不一致的问题。训练同时约束语义和音质，在两种音频语言模型上改善了表达力指标。",
+        "why": "",
+        "priority": null,
+        "project": "https://mm-speech.github.io/WaveRL/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.18324",
+        "arxiv": "https://arxiv.org/abs/2612.18324"
+      },
+      {
+        "id": "2612.03282",
+        "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+        "authors": "Yueming Pan、Xiaolong Sun 等",
+        "topics": [
+          "离散扩散",
+          "视觉表征"
+        ],
+        "explainer": "IRD 联合生成语义表示和重建图像所需的潜变量，并用上一去噪步尚未确定的预测补全语义条件。在 ImageNet 256×256 类别条件生成实验中，作者报告 FID 为 1.17。",
+        "why": "",
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/yuemingPAN/IRD",
+        "huggingface": "https://huggingface.co/papers/2612.03282",
+        "arxiv": "https://arxiv.org/abs/2612.03282"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "12 月 11 日 Hugging Face 论文全榜",
     "summary": "本期收录核对时榜单可见的全部 50 篇。重点看 Agent 框架演化、递归自博弈如何保留约束、视觉记忆的保真与缓存成本，以及视频时序评测中的编码偏差。当天榜单仍可能新增论文。",
