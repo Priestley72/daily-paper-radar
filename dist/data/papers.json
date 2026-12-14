@@ -2,8 +2,88 @@
   {
     "date": "2026-12-14",
     "title": "12 月 14 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 17 篇。重点看机器人 Agent 的核心接口、技能跨设备迁移、协作时机与装配恢复；也收录工具调用验证、主动视频通知和多图编辑加速。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时榜单可见的全部 27 篇。重点看 Agent 自演化能否迁移、视觉 token 压缩如何处理被删证据，以及世界模型和多 Agent 通信如何影响决策。当天榜单仍可能新增论文。",
     "papers": [
+      {
+        "id": "2612.18769",
+        "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+        "authors": "Lucian Gu、Hugo Liu 等",
+        "topics": [
+          "Agent 自演化",
+          "评测"
+        ],
+        "explainer": "RSI-Compass 把自主研究、外循环自改进和递归自改进拆成不同评测：既看 Agent 做完一次任务的结果，也看修改后的系统能否在留出环境继续获益。作者比较六个研究系统和三种自演化方案，发现外循环改进能提高所测长程研究表现，但激进更新在更大目标模型上可能负迁移，框架收益跨环境也会衰减。",
+        "why": "应分别报告同环境增益、留出环境迁移和多轮累积收益，避免把单轮提升当成递归改进。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/hypervolve-ai/rsi-compass",
+        "huggingface": "https://huggingface.co/papers/2612.18769",
+        "arxiv": "https://arxiv.org/abs/2612.18769"
+      },
+      {
+        "id": "2612.16368",
+        "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+        "authors": "Jiatong Si、Zhengyang Liang 等",
+        "topics": [
+          "视觉 token 压缩",
+          "自蒸馏"
+        ],
+        "explainer": "ResiSight 在同一个学生生成前缀上，让同一教师分别看完整视觉 token 和保留子集，再用两者的分歧调低可能依赖被删证据的监督权重。在 Qwen3.5-9B、保留 11.1% token 的设置中，作者报告它在四项基准上超过直接压缩和六种训练基线，并测试了训练中未见的 FastV 与 PyramidDrop 排序。",
+        "why": "可把证据是否保留、教师监督是否适用，以及答案是否正确分开测；两个视图的分歧是诊断信号，不是证据丢失的直接证明。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.16368",
+        "arxiv": "https://arxiv.org/abs/2612.16368"
+      },
+      {
+        "id": "2612.13193",
+        "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+        "authors": "Yunze Liu、Jing Wang 等",
+        "topics": [
+          "机器人 Agent",
+          "框架自演化"
+        ],
+        "explainer": "Robota-RSI 冻结模型权重，让编码 Agent 根据执行反馈修改指令与工具：先跨源任务训练共享策略，再把工具组合、检查和恢复流程封装成技能，最后为每个目标任务调整独立副本。RoboDojo 的 34 种配置上，Opus 5.5 成功率从 9.1% 提到 49.4%。相对预训练框架的 1.49 倍速度和 45.5% 模型成本降幅只统计双方都成功的布局。",
+        "why": "适合对比技能继承、目标任务适配和跨底座复用；全任务成功率与共同成功样本上的成本应分开报告。",
+        "priority": 3,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13193",
+        "arxiv": "https://arxiv.org/abs/2612.13193"
+      },
+      {
+        "id": "2612.18226",
+        "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+        "authors": "Qing Zong、Yue Guo 等",
+        "topics": [
+          "Agent 世界模型",
+          "联合训练"
+        ],
+        "explainer": "CoWISE 让共用底座的世界模型和 Agent 联合训练。世界模型不必逐字复原下一条观测，而是输出可帮助 Agent 保留或修改动作的信息；最终任务结果反过来塑造预测内容和形式。作者在四项基准上测试了 7B 和 9B 底座，并单测了只用 Agent 以及输入带噪的情况。",
+        "why": "可把预测逼真度、对当前选择是否有帮助，以及实际执行的结果分开验收。",
+        "priority": 4,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.18226",
+        "arxiv": "https://arxiv.org/abs/2612.18226"
+      },
+      {
+        "id": "2612.03355",
+        "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+        "authors": "Yicheng Tao、Yitian Wang 等",
+        "topics": [
+          "多 Agent",
+          "通信评测"
+        ],
+        "explainer": "LatentCommBench 分别测试共享输入协作和私有证据传递，并用任务分数、端到端延迟和通信载荷对比七种隐空间通信方法。两种设定中都没有隐空间方法在平均分上超过单模型或文本基线；表现最好的学习式接口较同一组 Agent 的文本通信低 11.81 分，传输量约为后者的 12,700 倍。",
+        "why": "先用同 Agent 的文本通信作基线，再用替换或打乱消息检查接收方是否真的用了证据。",
+        "priority": 5,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.03355",
+        "arxiv": "https://arxiv.org/abs/2612.03355"
+      },
       {
         "id": "2612.18627",
         "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
@@ -14,7 +94,7 @@
         ],
         "explainer": "Lento 1.0 把视觉语言模型与机器人之间的接口限制在一组足以表达任务的核心动作，并保留执行后的反馈供模型纠错。作者用 6,600 条纯仿真闭环轨迹做监督微调，未用强化学习或真机训练数据；其真机实验报告的端到端延迟为 0.89 秒，不含网络耗时。",
         "why": "比较 Agent 接口时，可分别测动作是否够用、反馈能否纠错，以及包含网络和执行的真实延迟。",
-        "priority": 1,
+        "priority": 6,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.18627",
@@ -30,7 +110,7 @@
         ],
         "explainer": "OpenSauce 把可复用的任务技能与设备专属的 MCP 接口分开，让编码 Agent 在不重新训练模型的情况下，把一台机器人的调试经验迁移到另一台。相对从零开发，作者报告配置所测技能的适配时间减少 33.5%–46.5%；其真机到真机实验的平均测试成功率从 30.0% 到 94.4%。",
         "why": "技能可复用不代表动作可原样执行；可以分别验证技能描述、目标环境接口映射和实际结果。",
-        "priority": 2,
+        "priority": 7,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.17072",
@@ -46,11 +126,59 @@
         ],
         "explainer": "AnyTool-Agent 从 API 规格和沙盒中的现有对象出发合成任务，先验证专家轨迹的语义结果，再在新沙盒重放核心调用。训练时，它把参考调用和确定性执行反馈用于区分必要、冗余与错误动作，同时保留轨迹级奖励。AppWorld 中，两种方法各保留 800 个任务时，其 API 覆盖为随机探索的 2.4 倍；在示范条数和监督微调预算相同时，相对移植的 APIGen-MT 基线，avg@4 提高 10.26 个百分点。",
         "why": "可将调用契约、单步执行和最终状态分开验证；用参考轨迹打分时，也应接受不同但正确的调用路径。",
-        "priority": 3,
+        "priority": 8,
         "project": "https://siaaaaaa1.github.io/anytool-agent/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.12533",
         "arxiv": "https://arxiv.org/abs/2612.12533"
+      },
+      {
+        "id": "2612.14829",
+        "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+        "authors": "Hengtao Wu、Zhanxun Liu 等",
+        "topics": [
+          "实时语音 Agent",
+          "异步工具调用"
+        ],
+        "explainer": "X-Live 把说话与工具控制分为并行分支，让前端在后台执行长任务时仍能持续对话。AsyncVoiceBench 专测流式语音下的并发任务和多轮交互，作者报告 Pass@1 为 0.470，最强外部基线为 0.230。",
+        "why": "语音自然度、用户能否及时打断或跟进、后台任务是否真的完成，应分别计分。",
+        "priority": 9,
+        "project": "https://hengtaowu.github.io/xlive",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14829",
+        "arxiv": "https://arxiv.org/abs/2612.14829"
+      },
+      {
+        "id": "2612.17741",
+        "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+        "authors": "William Watson、Nicole Cho 等",
+        "topics": [
+          "研究 Agent",
+          "停止决策"
+        ],
+        "explainer": "SwingState 记录模型在 506 场美国中期选举竞赛上的搜索、信息读取和概率修订，并重放特定决策点。在作者的干预实验中，要求 Agent 再搜一次使 Brier 损失降低 0.92 分；总体上，所测预测市场价格的平均损失仍低于所有 Agent。",
+        "why": "可把是否应该继续查证和最终判断质量分开测，并把额外搜索的耗时计入预算。",
+        "priority": 10,
+        "project": "https://www.swingstatebench.com/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.17741",
+        "arxiv": "https://arxiv.org/abs/2612.17741"
+      },
+      {
+        "id": "2612.17323",
+        "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+        "authors": "Deheng Zhang、Letian Shi 等",
+        "topics": [
+          "视频理解",
+          "三维证据"
+        ],
+        "explainer": "该方法先预测与问题相关的逐帧三维框，用估计的相机姿态把它们对齐到同一坐标系，再结合视频和框回答空间问题。相对只监督答案的基线，作者在 ReVSI 上报告提升 13.1 分。",
+        "why": "可分别记录关键目标证据是否找对、跨帧几何是否一致，以及最终答案是否正确。",
+        "priority": 11,
+        "project": "https://insait-institute.github.io/EvidenceThinker/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.17323",
+        "arxiv": "https://arxiv.org/abs/2612.17323"
       },
       {
         "id": "2612.17541",
@@ -62,7 +190,7 @@
         ],
         "explainer": "CollaParte 固定协作方轨迹，仅改变暂停和速度，观察策略是否根据对方状态行动。长暂停时，π₀.₅ 的成功率从 46% 降到 10%；给该策略加上等到对方就绪的外部控制，可恢复到 46%。Fermata 则针对动作块在等待阶段已经包含后续动作的问题，降低提前行动的频率。",
         "why": "同样的动作顺序也可能因执行太早而失败。可把就绪判断和动作选择拆开，并单测等待与完全停止。",
-        "priority": 4,
+        "priority": 12,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.17541",
@@ -78,7 +206,7 @@
         ],
         "explainer": "StreamJIT 持续读入视频，同时利用共享视觉特征提前生成候选答复，再由单独模块决定何时通知。JIT-Respond 按整项请求评估事件覆盖、通知时间和次数，包括无事件时不打扰。作者报告请求完成率为 38.96%，Qwen3-VL-4B-Instruct 底座基线为 15.58%；相对触发后才异步生成，决定通知后的中位等待时间从 0.89 秒降至 0.37 秒。",
         "why": "适合对比提前准备与触发后计算：事件检测、误报、完整请求完成率和等待时间应分别衡量。",
-        "priority": 5,
+        "priority": 13,
         "project": "https://yxy0807.github.io/StreamJIT/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15490",
@@ -94,7 +222,7 @@
         ],
         "explainer": "VistaSpec 针对长交互中推测解码逐轮变慢的问题，把旧轮次从草稿模型缓存中移除并消除位置空隙，同时按历史图像注意力校正输入草稿模型的目标模型特征。作者在三种目标架构、七种草稿模型和四项长程基准上测试，报告保持贪心输出一致，相对自回归解码最高达 5.79 倍解码加速。",
         "why": "这里压缩的是草稿缓存；验证仍由目标模型负责。最高解码加速不代表整条 GUI 任务的耗时按同一比例下降。",
-        "priority": 6,
+        "priority": 14,
         "project": null,
         "github": "https://github.com/Senmo996/VistaSpec-official-code",
         "huggingface": "https://huggingface.co/papers/2612.14598",
@@ -110,7 +238,7 @@
         ],
         "explainer": "RePract 保留原装配程序，用真机激光检查捕捉外观上不明显的装配偏差，再把同类失败复现在仿真中。编码 Agent 改写恢复程序，留出的仿真状态用于筛选；部署结果再影响下一轮练习分配。六项装配任务的跨仿真成功率为 71.7%，最强基线为 52.3%。",
         "why": "区分恢复程序是否变好、练习数据是否更有效，以及增益是否迁移到真实设备。",
-        "priority": 7,
+        "priority": 15,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.18043",
@@ -126,7 +254,7 @@
         ],
         "explainer": "Qwen-Image-2.1 把文生图、单图与多图编辑、透明图像生成放进同一模型。其因果注意力设计允许参考图和编辑指令的缓存跨去噪步复用。作者报告，在生成 1024×1024 图像、输入八张同分辨率参考图时，相对全注意力基线端到端加速 6.70 倍。",
         "why": "这个加速值对应多参考图条件；测试实际工作流时，宜同时检验透明度、编辑遵循和未要求区域的保留。",
-        "priority": 8,
+        "priority": 16,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.18943",
@@ -142,7 +270,7 @@
         ],
         "explainer": "Vibrics 在查看候选前，按原始请求和参考素材固定评分规则，再分别检查改写提示、可用过程记录和成片。它能区分需求在改写时丢失和需求写进提示却没有生成两类失败。作者报告，在 120 项请求上与专家排序的平均一致率为 74.7%；规则引导将重复评分的标准差从 0.48 降到 0.13。",
         "why": "可把需求保留、最终实现和不应改变的元素拆开验收，而不是只看成片的总体观感。",
-        "priority": 9,
+        "priority": 17,
         "project": "https://siaaaaaa1.github.io/vibrics-project/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.12662",
@@ -158,7 +286,7 @@
         ],
         "explainer": "Frame Attention 对选中的块做精确注意力，对其余部分用按注意力头校准的空间模板近似，而不是直接丢弃。作者报告在约 10% 精确注意力的配置下，相对 FlashAttention 的注意力计算提速 5.3 倍，端到端提速 1.7 倍。",
         "why": "对照时应同时报告注意力近似质量、算子耗时和端到端耗时。",
-        "priority": 10,
+        "priority": 18,
         "project": null,
         "github": "https://github.com/JusenD/FrameAttention",
         "huggingface": "https://huggingface.co/papers/2612.16349",
@@ -174,7 +302,7 @@
         ],
         "explainer": "Echo-RoboWorld 用给定动作生成第一视角机器人视频，并把视频、原始动作指令和来源记录一同保存。作者通过固定首帧、更换轨迹来检查动作响应；这些合成数据包不附带任务成功标签。",
         "why": "生成画面符合动作指令，与真实设备确实完成任务，是两种不同的验证。",
-        "priority": 11,
+        "priority": 19,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.18985",
@@ -190,7 +318,7 @@
         ],
         "explainer": "CheckmateRTL 让模型同时学习生成 SystemVerilog 测试输入和检查功能结果。评估用正确设计与故障变体区分只会提高覆盖率的测试和真正能发现错误的测试；27B 模型在 CVDP 非 Agent 的 cid013 子任务上报告 36.2% pass@1。",
         "why": "覆盖过一条路径不等于验证了执行结果；应把覆盖和判错能力分开看。",
-        "priority": 12,
+        "priority": 20,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.17179",
@@ -206,7 +334,7 @@
         ],
         "explainer": "MolParser-2-Evolving 尝试把论文里的复杂分子结构图转成机器可读表示，并用模型在文献中遇到的难例迭代表示和识别模型，无需新增人工标注。",
         "why": "考察结构图识别时，可以分别验证表示能否表达目标，以及识别结果是否忠于原图。",
-        "priority": 13,
+        "priority": 21,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.18167",
@@ -275,6 +403,38 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.10413",
         "arxiv": "https://arxiv.org/abs/2612.10413"
+      },
+      {
+        "id": "2612.09384",
+        "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+        "authors": "Hongcheng Gao、Yipeng Wei 等",
+        "topics": [
+          "半导体",
+          "代码模型"
+        ],
+        "explainer": "SiliconCoder 按半导体工作流和软件功能建立知识树，用留出任务找出薄弱环节，再收集可自动验证的训练样本。训练先蒸馏通过检查的教师答案，再使用模型自身通过检查的答案与修复轨迹。",
+        "why": "",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.09384",
+        "arxiv": "https://arxiv.org/abs/2612.09384"
+      },
+      {
+        "id": "2612.16318",
+        "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+        "authors": "LingSante Team",
+        "topics": [
+          "医疗 AI",
+          "专用模型"
+        ],
+        "explainer": "LingSante-3.1-flash 是一款开放权重的混合专家模型，通过分阶段训练和多教师蒸馏整合医学推理、一般能力与工具调用。论文报告的是基准结果，不是临床有效性验证。",
+        "why": "",
+        "priority": null,
+        "project": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.16318",
+        "arxiv": "https://arxiv.org/abs/2612.16318"
       }
     ]
   },
