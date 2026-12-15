@@ -2,7 +2,7 @@
   {
     "date": "2026-12-15",
     "title": "12 月 15 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 17 篇。重点看开放科学研究的结果如何核验、长程 Agent 如何改进规划和执行、OCR 如何同时读字与定位，以及视频模型如何保留时空证据。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 30 篇。重点看开放科学研究如何验收、Agent 如何在线改写训练任务、代码改动的预测收益能否抵消验证成本，以及多模态模型如何分别评估定位和执行。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.18501",
@@ -21,6 +21,70 @@
         "arxiv": "https://arxiv.org/abs/2612.18501"
       },
       {
+        "id": "2612.21970",
+        "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+        "authors": "Yichuan Wang、Zhifei Li 等",
+        "topics": [
+          "Agent 强化学习",
+          "任务生成"
+        ],
+        "explainer": "ArtRL 从执行轨迹判断训练任务是否太容易或太难，在线改写指令、环境和参考解，并由另一个看不到参考解的 Agent 编写验证器。仅用强化学习从 1,235 道种子题起步，Qwen3.5-9B 在 Terminal-Bench 2.1 上由 22.2% 到 40.2%，固定任务强化学习对照为 31.0%。",
+        "why": "训练题可以变，但外部验收应固定；要单独核验改写后的测试是否仍检查原本要求的能力。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21970",
+        "arxiv": "https://arxiv.org/abs/2612.21970"
+      },
+      {
+        "id": "2612.21234",
+        "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+        "authors": "Yang Li、Jiayu Wang 等",
+        "topics": [
+          "研究 Agent",
+          "代码评测"
+        ],
+        "explainer": "PreMortem 收录 62 项任务中的 448 个修改，考察评审模型能否在执行前预测收益。看到实现计划后，11 个评审在任务内的预测高于随机；但计入实际执行耗时，先生成并排序五个方案或差异文件，并未降低每项成功改进的用时。",
+        "why": "筛选分数更准不等于闭环更省。应比较同信息条件，并把生成候选与执行验证的开销一起计入。",
+        "priority": 3,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21234",
+        "arxiv": "https://arxiv.org/abs/2612.21234"
+      },
+      {
+        "id": "2612.20551",
+        "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+        "authors": "Yanfei Zhang、Xu Lin 等",
+        "topics": [
+          "自演化",
+          "数学推理"
+        ],
+        "explainer": "SENS 先用 1,024 道外部数学题冷启动，再用教师与学生分歧生成针对当前短板的可验证题，并交替做在策略蒸馏和强化学习。Qwen3-4B 九轮后，六项数学测试均分为 68.05%，比冷启动教师高 24.28 个百分点。",
+        "why": "后续不再用外部题库，不等于无外部依赖；固定解释器和冷启动题应纳入实验说明。",
+        "priority": 4,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20551",
+        "arxiv": "https://arxiv.org/abs/2612.20551"
+      },
+      {
+        "id": "2612.18082",
+        "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+        "authors": "CAMEL-AI. org、Guohao Li 等",
+        "topics": [
+          "多 Agent",
+          "运行框架"
+        ],
+        "explainer": "CAMEL 把 Agent、环境和迭代机制拆成可替换模块，支持开发者及编码 Agent 组合任务流程。作者在 30 多个基准和应用上展示覆盖面，并提出从 Agent 数量、环境和演化三个维度研究扩展规律。",
+        "why": "覆盖面不等于已证明扩展定律；比较协作策略时可固定总调用量和时间，再独立核验结果。",
+        "priority": 5,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.18082",
+        "arxiv": "https://arxiv.org/abs/2612.18082"
+      },
+      {
         "id": "2612.18192",
         "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
         "authors": "Kaichen He、Siyuan Cao 等",
@@ -30,7 +94,7 @@
         ],
         "explainer": "CoGrow 同时改进负责拆任务的规划器和执行技能的控制器：先用执行反馈定位瓶颈，针对受影响的控制器做在线强化学习；局部学习停滞且失败持续时，再修改规划框架并重训相关技能。作者在 Minecraft、Craftax 和 RoboCasa 上报告相对最强基线的增益分别为 9.3%、76.9% 和 21.4%。",
         "why": "适合对比只更新规划器、只更新控制器和联合更新；把训练与重试计入成本，在留出任务上单独核验迁移。",
-        "priority": 2,
+        "priority": 6,
         "project": null,
         "github": "https://github.com/PKU-VaLuE-Lab/CoGrow",
         "huggingface": "https://huggingface.co/papers/2612.18192",
@@ -46,7 +110,7 @@
         ],
         "explainer": "Self-Shot 从未完成的执行轨迹里找出已完成的局部步骤，把动作和前后图像整理成示范，随后更新或淘汰。用 GPT-6.2 Astra（medium）跑 RoboDojo 的 42 项任务时，平均进度分从 40.9 升到 53.8，统计包含尚未积累示范的早期轮次。",
         "why": "进度分不是完工率。可分别评估示范中保存的真实进展、后续复用是否有效，以及从冷启动算起的累计成本。",
-        "priority": 3,
+        "priority": 7,
         "project": "https://ai-nuts.github.io/self-shot/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.20074",
@@ -62,11 +126,43 @@
         ],
         "explainer": "OpenOCRv2 以三类标注模型在文字实例级对齐预测，生成检测和识别数据，再用小型轮廓检测器搭配自回归或 CTC 识别器。作者与八套专用 OCR 系统比较，自回归流水线在 35 个任务中有 29 个进入前三；任务覆盖多语言、整页、定位与计数。",
         "why": "做 OCR 基线时可同时记录定位、转录错误与端到端开销。29/35 指专用 OCR 对照内的排名，不是所有模型的总排名。",
-        "priority": 4,
+        "priority": 8,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.19433",
         "arxiv": "https://arxiv.org/abs/2612.19433"
+      },
+      {
+        "id": "2612.19911",
+        "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
+        "authors": "Sghir Abderrahman、Fuad Al-Yarimi 等",
+        "topics": [
+          "模型路由",
+          "端侧推理"
+        ],
+        "explainer": "CG-DIS 先让小模型作答，再按校准过的回答置信度决定是否升级到大模型。所测 RTX 5060 笔记本上，小模型独立处理 60.3% 的测试请求；相对一律使用 7B，GPU 板卡实测能耗低 40.8%，4,000 题准确率低约 2.9 个百分点。",
+        "why": "置信度来自第一次作答，不能当作免费路由信号；板卡功耗也不等于整机电量。",
+        "priority": 9,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19911",
+        "arxiv": "https://arxiv.org/abs/2612.19911"
+      },
+      {
+        "id": "2612.21728",
+        "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+        "authors": "ZhiYuan Feng、Zhenhua Liu 等",
+        "topics": [
+          "具身 Agent",
+          "几何监督"
+        ],
+        "explainer": "AuxGeoWAM 在训练中以真实深度导出的三维点图监督视觉骨干，但策略不读取辅助分支的 token，推理可去掉分支。作者在仿真及四项真机抓放任务中报告改善。",
+        "why": "适合区分训练时额外证据的收益和部署时新增传感器的收益。",
+        "priority": 10,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21728",
+        "arxiv": "https://arxiv.org/abs/2612.21728"
       },
       {
         "id": "2612.20721",
@@ -78,7 +174,7 @@
         ],
         "explainer": "BiSeek 让语言问题和视频位置进行双向交互，再从保留时空索引的视频表示直接读出时间区间、框或掩码。所有输出时间共用一次视频与问题编码，无需先生成文本答案。作者报告在 Charades-TimeLens 上取得较强结果，并领先所列 ReVOS 和 GroundMoRe 对照。",
         "why": "能对照区域证据、时间定位与最终答案分别评分，检查压缩后是证据没保住，还是保住了但没有读对。",
-        "priority": 5,
+        "priority": 11,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.20721",
@@ -94,7 +190,7 @@
         ],
         "explainer": "FLEx 在解码时对比独立采样与读过失败尝试后的 token 分数，试图既保留分支多样性，又利用失败信息。作者在六个数学、编程和指令遵循基准、八个模型上报告，solve@8 较独立采样平均高 3.3 个百分点，较顺序修订高 11.5 个百分点。",
         "why": "比较失败轨迹复用与重新采样时，除尝试次数外也需固定或报告实际推理开销。",
-        "priority": 6,
+        "priority": 12,
         "project": "https://zwcolin.github.io/flex/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.21487",
@@ -110,7 +206,7 @@
         ],
         "explainer": "NexTron 将持久模型状态放在主机内存，显存保留当前计算所需数据，并重叠传输、更新和计算。报告在 14 个稠密或 MoE 模型上评估了这一方案。",
         "why": "吞吐对比应统一精度、上下文及硬件规模。",
-        "priority": 7,
+        "priority": 13,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.20313",
@@ -126,7 +222,7 @@
         ],
         "explainer": "PhysHow 把文字操作指南转成可交互的仿真环境。编码 Agent 生成场景、子目标和交互规则，再用仿真反馈修订；验收要求机器人不动时不能达标，而闭环专家能在采样场景里完成任务。作者构建了 500 个环境；两种模型在仿真中练习后，未见任务的平均成功率由 25.0% 提升到 37.5%。",
         "why": "不动就不该得分，有效动作又必须能达标。这对正反控制也适合检查软件 Agent 的任务验证器；仿真增益不等于普遍的真机迁移。",
-        "priority": 8,
+        "priority": 14,
         "project": "https://physhow.github.io/",
         "github": "https://github.com/PhysHow/PhysHow",
         "huggingface": "https://huggingface.co/papers/2612.17324",
@@ -181,6 +277,22 @@
         "arxiv": "https://arxiv.org/abs/2612.20507"
       },
       {
+        "id": "2612.20776",
+        "title": "EraseAnything: A Unified Video Eraser for Objects and Overlays",
+        "authors": "Deshui Miao、Yun Pei 等",
+        "topics": [
+          "视频编辑",
+          "内容保留"
+        ],
+        "explainer": "把选定物体删除和语义指定的叠加层清除统一进一个视频模型。EraseKeep-Bench 用配对样本把目标擦除与背景保留分开评分。",
+        "why": "适合检查删对目标之外，是否误改其他像素或帧。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20776",
+        "arxiv": "https://arxiv.org/abs/2612.20776"
+      },
+      {
         "id": "2612.06439",
         "title": "Flux Learns to Write",
         "authors": "Onkar Susladkar、Tushar Prakash 等",
@@ -213,20 +325,36 @@
         "arxiv": "https://arxiv.org/abs/2612.20174"
       },
       {
-        "id": "2612.20776",
-        "title": "EraseAnything: A Unified Video Eraser for Objects and Overlays",
-        "authors": "Deshui Miao、Yun Pei 等",
+        "id": "2612.22658",
+        "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+        "authors": "Shouwang Huang、Zihui Zhang 等",
         "topics": [
-          "视频编辑",
-          "内容保留"
+          "机器人",
+          "对象运动"
         ],
-        "explainer": "把选定物体删除和语义指定的叠加层清除统一进一个视频模型。EraseKeep-Bench 用配对样本把目标擦除与背景保留分开评分。",
-        "why": "适合检查删对目标之外，是否误改其他像素或帧。",
+        "explainer": "ScaleMore 让世界动作模型预测物体随时间的三维运动，而非重建整幅画面；先用多源视频预训练，再把运动和动作联合训练。",
+        "why": "可单独检验物体运动预测和实际操作是否都改善。",
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.20776",
-        "arxiv": "https://arxiv.org/abs/2612.20776"
+        "huggingface": "https://huggingface.co/papers/2612.22658",
+        "arxiv": "https://arxiv.org/abs/2612.22658"
+      },
+      {
+        "id": "2612.19976",
+        "title": "Valen-Decision-1.5 Technical Report",
+        "authors": "Valen-Team",
+        "topics": [
+          "多模态决策",
+          "置信度"
+        ],
+        "explainer": "Valen-Decision-1.5 在一次前向计算中返回结构化决策概率与指代目标的位置，不生成文字。作者的 13 张图像定位实验中有三个漏判，三个都被赋予高置信度。",
+        "why": "判断置信度是否可用于拒答，应同时报告覆盖率和接受样本的错误率。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19976",
+        "arxiv": "https://arxiv.org/abs/2612.19976"
       },
       {
         "id": "2612.20156",
@@ -245,6 +373,70 @@
         "arxiv": "https://arxiv.org/abs/2612.20156"
       },
       {
+        "id": "2612.22746",
+        "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+        "authors": "Dongxu Wei、Minqing Huang 等",
+        "topics": [
+          "自动驾驶",
+          "世界动作模型"
+        ],
+        "explainer": "ReWAM 在统一架构中比较九类世界表征，分别检查动作恢复、世界与动作的一致性、以及路径规划；一种训练变体可在推理时只生成动作。",
+        "why": "离线规划分数不能代替真实驾驶验证。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.22746",
+        "arxiv": "https://arxiv.org/abs/2612.22746"
+      },
+      {
+        "id": "2612.22772",
+        "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+        "authors": "Zeyu Han、Huaizu Jiang 等",
+        "topics": [
+          "具身控制",
+          "动作生成"
+        ],
+        "explainer": "DIRECT 把文字到人形机器人动作的生成和闭环执行放入同一个动作扩散模型，不再单独训练跟踪策略。",
+        "why": "文字对齐、动作质量和真机稳定性是不同指标。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.22772",
+        "arxiv": "https://arxiv.org/abs/2612.22772"
+      },
+      {
+        "id": "2612.19892",
+        "title": "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data",
+        "authors": "Renming Huang、Junxi Lai 等",
+        "topics": [
+          "机器人",
+          "模仿学习"
+        ],
+        "explainer": "Ego-MINT 把第一视角人类视频和不同机器人的动作映射到共享行为 token，再生成可执行动作。作者在多项仿真和真机设置中评估数据混训。",
+        "why": "可用未见场景或动作检验迁移，而不仅看训练任务。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19892",
+        "arxiv": "https://arxiv.org/abs/2612.19892"
+      },
+      {
+        "id": "2612.20787",
+        "title": "Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison",
+        "authors": "Quy-Anh Dang、Chris Ngo 等",
+        "topics": [
+          "时序",
+          "异常检测"
+        ],
+        "explainer": "ICAD 将待测窗口与同一序列的正常参考窗口比较。作者报告它在五个公开评测轨道中的四个取得最高平均 VUS-PR，正常窗口来自独立录制时仍有退化。",
+        "why": "参考窗口的来源与采集条件应作为独立变量。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20787",
+        "arxiv": "https://arxiv.org/abs/2612.20787"
+      },
+      {
         "id": "2612.20272",
         "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
         "authors": "Dan Haramati、Chandradithya S Jonnalagadda 等",
@@ -259,6 +451,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.20272",
         "arxiv": "https://arxiv.org/abs/2612.20272"
+      },
+      {
+        "id": "2612.19103",
+        "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+        "authors": "Ruqiya Bin Safi",
+        "topics": [
+          "语言模型",
+          "阿拉伯语"
+        ],
+        "explainer": "RuqLM 在固定的合成阿拉伯语数据预算下对比五种小模型规模。规则评测中，本地拼写和词汇多样性变化有限，较大的模型更能在故事中持续追踪同一人物。",
+        "why": "合成短故事下的趋势不能直接外推到真实语料。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19103",
+        "arxiv": "https://arxiv.org/abs/2612.19103"
       },
       {
         "id": "2612.20369",
