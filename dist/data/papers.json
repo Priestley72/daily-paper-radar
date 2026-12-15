@@ -2,7 +2,7 @@
   {
     "date": "2026-12-15",
     "title": "12 月 15 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 3 篇。重点看自主研究 Agent 如何验证超出文献参照的进展，以及机器人如何把文字指南变成可检验的仿真任务。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 17 篇。重点看开放科学研究的结果如何核验、长程 Agent 如何改进规划和执行、OCR 如何同时读字与定位，以及视频模型如何保留时空证据。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.18501",
@@ -21,6 +21,102 @@
         "arxiv": "https://arxiv.org/abs/2612.18501"
       },
       {
+        "id": "2612.18192",
+        "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+        "authors": "Kaichen He、Siyuan Cao 等",
+        "topics": [
+          "Agent 自演化",
+          "长程任务"
+        ],
+        "explainer": "CoGrow 同时改进负责拆任务的规划器和执行技能的控制器：先用执行反馈定位瓶颈，针对受影响的控制器做在线强化学习；局部学习停滞且失败持续时，再修改规划框架并重训相关技能。作者在 Minecraft、Craftax 和 RoboCasa 上报告相对最强基线的增益分别为 9.3%、76.9% 和 21.4%。",
+        "why": "适合对比只更新规划器、只更新控制器和联合更新；把训练与重试计入成本，在留出任务上单独核验迁移。",
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/PKU-VaLuE-Lab/CoGrow",
+        "huggingface": "https://huggingface.co/papers/2612.18192",
+        "arxiv": "https://arxiv.org/abs/2612.18192"
+      },
+      {
+        "id": "2612.20074",
+        "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+        "authors": "Qihao Zhao、Zeyang Guan 等",
+        "topics": [
+          "具身 Agent",
+          "示范记忆"
+        ],
+        "explainer": "Self-Shot 从未完成的执行轨迹里找出已完成的局部步骤，把动作和前后图像整理成示范，随后更新或淘汰。用 GPT-6.2 Astra（medium）跑 RoboDojo 的 42 项任务时，平均进度分从 40.9 升到 53.8，统计包含尚未积累示范的早期轮次。",
+        "why": "进度分不是完工率。可分别评估示范中保存的真实进展、后续复用是否有效，以及从冷启动算起的累计成本。",
+        "priority": 3,
+        "project": "https://ai-nuts.github.io/self-shot/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20074",
+        "arxiv": "https://arxiv.org/abs/2612.20074"
+      },
+      {
+        "id": "2612.19433",
+        "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+        "authors": "Xingsong Ye、Yongkun Du 等",
+        "topics": [
+          "OCR",
+          "文本定位"
+        ],
+        "explainer": "OpenOCRv2 以三类标注模型在文字实例级对齐预测，生成检测和识别数据，再用小型轮廓检测器搭配自回归或 CTC 识别器。作者与八套专用 OCR 系统比较，自回归流水线在 35 个任务中有 29 个进入前三；任务覆盖多语言、整页、定位与计数。",
+        "why": "做 OCR 基线时可同时记录定位、转录错误与端到端开销。29/35 指专用 OCR 对照内的排名，不是所有模型的总排名。",
+        "priority": 4,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19433",
+        "arxiv": "https://arxiv.org/abs/2612.19433"
+      },
+      {
+        "id": "2612.20721",
+        "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+        "authors": "Deshui Miao、Wenzhao Gao 等",
+        "topics": [
+          "视频理解",
+          "证据定位"
+        ],
+        "explainer": "BiSeek 让语言问题和视频位置进行双向交互，再从保留时空索引的视频表示直接读出时间区间、框或掩码。所有输出时间共用一次视频与问题编码，无需先生成文本答案。作者报告在 Charades-TimeLens 上取得较强结果，并领先所列 ReVOS 和 GroundMoRe 对照。",
+        "why": "能对照区域证据、时间定位与最终答案分别评分，检查压缩后是证据没保住，还是保住了但没有读对。",
+        "priority": 5,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20721",
+        "arxiv": "https://arxiv.org/abs/2612.20721"
+      },
+      {
+        "id": "2612.21487",
+        "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+        "authors": "Zirui Wang、Shishir G. Patil 等",
+        "topics": [
+          "推理搜索",
+          "失败复用"
+        ],
+        "explainer": "FLEx 在解码时对比独立采样与读过失败尝试后的 token 分数，试图既保留分支多样性，又利用失败信息。作者在六个数学、编程和指令遵循基准、八个模型上报告，solve@8 较独立采样平均高 3.3 个百分点，较顺序修订高 11.5 个百分点。",
+        "why": "比较失败轨迹复用与重新采样时，除尝试次数外也需固定或报告实际推理开销。",
+        "priority": 6,
+        "project": "https://zwcolin.github.io/flex/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21487",
+        "arxiv": "https://arxiv.org/abs/2612.21487"
+      },
+      {
+        "id": "2612.20313",
+        "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+        "authors": "Zhengqing Yuan、Jiahao Li 等",
+        "topics": [
+          "训练系统",
+          "算力效率"
+        ],
+        "explainer": "NexTron 将持久模型状态放在主机内存，显存保留当前计算所需数据，并重叠传输、更新和计算。报告在 14 个稠密或 MoE 模型上评估了这一方案。",
+        "why": "吞吐对比应统一精度、上下文及硬件规模。",
+        "priority": 7,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20313",
+        "arxiv": "https://arxiv.org/abs/2612.20313"
+      },
+      {
         "id": "2612.17324",
         "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
         "authors": "Jieneng Chen、Chengxin Qian 等",
@@ -30,7 +126,7 @@
         ],
         "explainer": "PhysHow 把文字操作指南转成可交互的仿真环境。编码 Agent 生成场景、子目标和交互规则，再用仿真反馈修订；验收要求机器人不动时不能达标，而闭环专家能在采样场景里完成任务。作者构建了 500 个环境；两种模型在仿真中练习后，未见任务的平均成功率由 25.0% 提升到 37.5%。",
         "why": "不动就不该得分，有效动作又必须能达标。这对正反控制也适合检查软件 Agent 的任务验证器；仿真增益不等于普遍的真机迁移。",
-        "priority": 2,
+        "priority": 8,
         "project": "https://physhow.github.io/",
         "github": "https://github.com/PhysHow/PhysHow",
         "huggingface": "https://huggingface.co/papers/2612.17324",
@@ -51,6 +147,134 @@
         "github": "https://github.com/ArcheOne-AI/ArcheOne-3D",
         "huggingface": "https://huggingface.co/papers/2612.19038",
         "arxiv": "https://arxiv.org/abs/2612.19038"
+      },
+      {
+        "id": "2612.16507",
+        "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+        "authors": "Tao Han、Haiyan Yin 等",
+        "topics": [
+          "模型安全",
+          "稳健性"
+        ],
+        "explainer": "作者在受控稳健性测试中发现，同源的下游决策模型可能共享薄弱点；一种防护在训练域内有缓解效果，但跨域效果较不稳定。",
+        "why": "重要决策系统应单独验证跨域稳健性，不能把同源模型当作独立证据。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.16507",
+        "arxiv": "https://arxiv.org/abs/2612.16507"
+      },
+      {
+        "id": "2612.20507",
+        "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+        "authors": "Sukmin Cho、Jihoon Kim 等",
+        "topics": [
+          "推理服务",
+          "循环语言模型"
+        ],
+        "explainer": "LoopServe 在 token 内部按循环步调度，让不同请求可采用不同深度。作者报告，在按请求选择深度的设置中，相对未修改的固定深度 vLLM，容量几何平均约为 1.69 倍。",
+        "why": "比较不同自适应策略时要同时控制准确率或延迟。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20507",
+        "arxiv": "https://arxiv.org/abs/2612.20507"
+      },
+      {
+        "id": "2612.06439",
+        "title": "Flux Learns to Write",
+        "authors": "Onkar Susladkar、Tushar Prakash 等",
+        "topics": [
+          "图像生成",
+          "多模态推理"
+        ],
+        "explainer": "UniFlux 将预训练图文扩散模型改造成支持分块文本推理的统一模型，并联合优化文字推理和图像重建。",
+        "why": "理解和生成应看各自的指标，不能用一项替代另一项。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.06439",
+        "arxiv": "https://arxiv.org/abs/2612.06439"
+      },
+      {
+        "id": "2612.20174",
+        "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
+        "authors": "Lovart Research、Haofan Wang 等",
+        "topics": [
+          "视频编辑",
+          "多轮评测"
+        ],
+        "explainer": "MTVEdit-Bench 用 350 条五轮或十轮链测试多轮编辑，分别看目标编辑是否达成和画面、音质是否累积退化。即便每轮通过，质量仍可漂移，新方法也有质量与编辑成功率的取舍。",
+        "why": "验收多轮编辑时要读最终文件，还要检查未要求更改的内容。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20174",
+        "arxiv": "https://arxiv.org/abs/2612.20174"
+      },
+      {
+        "id": "2612.20776",
+        "title": "EraseAnything: A Unified Video Eraser for Objects and Overlays",
+        "authors": "Deshui Miao、Yun Pei 等",
+        "topics": [
+          "视频编辑",
+          "内容保留"
+        ],
+        "explainer": "把选定物体删除和语义指定的叠加层清除统一进一个视频模型。EraseKeep-Bench 用配对样本把目标擦除与背景保留分开评分。",
+        "why": "适合检查删对目标之外，是否误改其他像素或帧。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20776",
+        "arxiv": "https://arxiv.org/abs/2612.20776"
+      },
+      {
+        "id": "2612.20156",
+        "title": "Irodori-TTS v5 Technical Report",
+        "authors": "Chihiro Arata",
+        "topics": [
+          "语音生成",
+          "日语"
+        ],
+        "explainer": "Irodori-TTS v5 是支持描述式音色和风格控制的日语语音模型；另有四步蒸馏版，作者报告其读音准确率接近四十步版。",
+        "why": "日语常用汉字读音准确率与整体语音质量应分开看。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20156",
+        "arxiv": "https://arxiv.org/abs/2612.20156"
+      },
+      {
+        "id": "2612.20272",
+        "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
+        "authors": "Dan Haramati、Chandradithya S Jonnalagadda 等",
+        "topics": [
+          "世界模型",
+          "分层强化学习"
+        ],
+        "explainer": "Te-LAWM 学习跨多步的潜在动作，由世界模型提出子目标，再由低层策略执行。作者在需要拼接不同轨迹经验的长程任务中报告较明显收益。",
+        "why": "用短任务与需跨轨迹的长任务分别检验分层规划。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20272",
+        "arxiv": "https://arxiv.org/abs/2612.20272"
+      },
+      {
+        "id": "2612.20369",
+        "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+        "authors": "Dengzhe Hou、Kazunori D Yamada 等",
+        "topics": [
+          "模型修复",
+          "评测"
+        ],
+        "explainer": "MSP 让修复方案在不做梯度训练的情况下同时改权重和结构，也允许证据不足时放弃修改。23 项任务的基准区分仅改权重能解决的问题和需要结构修改的问题。",
+        "why": "修复验收既要测原缺陷，也要检查未要求改变的正常行为。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20369",
+        "arxiv": "https://arxiv.org/abs/2612.20369"
       }
     ]
   },
