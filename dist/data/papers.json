@@ -1,8 +1,63 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "12 月 15 日 Hugging Face 论文全榜",
+    "summary": "本期收录核对时榜单可见的全部 3 篇。重点看自主研究 Agent 如何验证超出文献参照的进展，以及机器人如何把文字指南变成可检验的仿真任务。当天榜单仍可能新增论文。",
+    "papers": [
+      {
+        "id": "2612.18501",
+        "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+        "authors": "Yixiong Chen、Yue Ma 等",
+        "topics": [
+          "自主研究 Agent",
+          "科学评测"
+        ],
+        "explainer": "OpenPhysics-Bench 收录七个物理子领域的 50 项可检验研究任务，其中 41 项是开放问题。每题用文献或已核验结果作参照，再用程序化验证器衡量进展。作者对 20 种模型与运行框架组合共做了 1,200 次实验，每次每题预算 6 小时。汇总各组合，41 个开放问题中有 30 个取得超出参照的进展，其中 12 个达到预设研究目标；作者另报告 35 项经独立复核和文献比对识别的新结果。",
+        "why": "适合对比研究型 Agent 的运行框架，但要分开统计超过参照、达到目标和经复核的新结果。30/41 是跨组合汇总，不是单个 Agent 的成功率。",
+        "priority": 1,
+        "project": "https://openrsi.foundation/openrsi-physics/",
+        "github": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+        "huggingface": "https://huggingface.co/papers/2612.18501",
+        "arxiv": "https://arxiv.org/abs/2612.18501"
+      },
+      {
+        "id": "2612.17324",
+        "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+        "authors": "Jieneng Chen、Chengxin Qian 等",
+        "topics": [
+          "具身 Agent",
+          "仿真评测"
+        ],
+        "explainer": "PhysHow 把文字操作指南转成可交互的仿真环境。编码 Agent 生成场景、子目标和交互规则，再用仿真反馈修订；验收要求机器人不动时不能达标，而闭环专家能在采样场景里完成任务。作者构建了 500 个环境；两种模型在仿真中练习后，未见任务的平均成功率由 25.0% 提升到 37.5%。",
+        "why": "不动就不该得分，有效动作又必须能达标。这对正反控制也适合检查软件 Agent 的任务验证器；仿真增益不等于普遍的真机迁移。",
+        "priority": 2,
+        "project": "https://physhow.github.io/",
+        "github": "https://github.com/PhysHow/PhysHow",
+        "huggingface": "https://huggingface.co/papers/2612.17324",
+        "arxiv": "https://arxiv.org/abs/2612.17324"
+      },
+      {
+        "id": "2612.19038",
+        "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+        "authors": "Dingkang Liang、Sifan Tu 等",
+        "topics": [
+          "多模态",
+          "3D 定位"
+        ],
+        "explainer": "模型根据图像和自然语言指令输出结构化 3D 边界框，也可利用深度输入。作者在四个定位基准上比较了专用模型，并以 RoboTwin 2.0 检查下游机器人策略。",
+        "why": "可把指令对象是否选对、三维位置是否准确和机器人是否完成动作分开评测。",
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/ArcheOne-AI/ArcheOne-3D",
+        "huggingface": "https://huggingface.co/papers/2612.19038",
+        "arxiv": "https://arxiv.org/abs/2612.19038"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "title": "12 月 14 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时榜单可见的全部 46 篇。重点看 Agent 自演化能否迁移、视觉压缩如何保留证据、Web Agent 如何复跑，以及 Lean 工具反馈与最终证明为何要分开核验。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时榜单可见的全部 48 篇。重点看 Agent 自演化能否迁移、视觉压缩如何保留证据、Web Agent 如何复跑，以及 Lean 工具反馈与最终证明为何要分开核验。已与 Hugging Face 的 12 月 14 日归档核对。",
     "papers": [
       {
         "id": "2612.18769",
@@ -565,6 +620,22 @@
         "arxiv": "https://arxiv.org/abs/2612.18167"
       },
       {
+        "id": "2612.15898",
+        "title": "Agentic Skill Attribution via Causal Graph Discovery",
+        "authors": "Yuzhu Mao、Liang Zhao",
+        "topics": [
+          "Agent Skills",
+          "因果归因"
+        ],
+        "explainer": "SACD 用任务、技能片段、行为和结果组成因果图，并收集技能及行为层面的干预数据，区分有益、有害和近中性的技能片段。作者报告，删除判为近中性的片段平均减少 31.5% 的技能文本 token，所测任务表现变化很小。",
+        "why": "技能与任务相关，不等于其中每一步都值得执行。可在同一批任务上对照原技能、定向删减与等长度随机删减，并独立验收最终结果。",
+        "priority": 36,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15898",
+        "arxiv": "https://arxiv.org/abs/2612.15898"
+      },
+      {
         "id": "2612.18324",
         "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
         "authors": "Tianle Liang、Chong Deng 等",
@@ -739,6 +810,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.18685",
         "arxiv": "https://arxiv.org/abs/2612.18685"
+      },
+      {
+        "id": "2612.09104",
+        "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+        "authors": "Weitao Ma、Chenxu Zhang 等",
+        "topics": [
+          "机器人",
+          "模仿学习"
+        ],
+        "explainer": "用共享动作表征把徒手示范和机器人轨迹对齐；视觉语言模型选择要模仿的下一段，世界动作模型负责执行。作者在 RoboTwin 2.0 的未见场景和留出任务上分别报告 63.1% 和 36.4% 的成功率。",
+        "why": "把示范片段选择与动作执行分别评测，能区分语义错误和控制错误。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.09104",
+        "arxiv": "https://arxiv.org/abs/2612.09104"
       }
     ]
   },
