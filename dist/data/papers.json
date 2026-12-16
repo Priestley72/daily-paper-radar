@@ -1,5 +1,268 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "12 月 16 日 Hugging Face 论文全榜",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 16 篇。重点看自演化训练如何隔离评测、交互世界如何保存看不见的状态、教学视频 Agent 如何回查证据，以及多视角动作模型如何控制推理成本。当天榜单仍可能新增论文。",
+    "papers": [
+      {
+        "id": "2612.24800",
+        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+        "authors": "Guangran Cheng、Youqing Fang 等",
+        "topics": [
+          "Agent 自演化",
+          "评测"
+        ],
+        "explainer": "Sage Evolve 把模型训练和能力评测分成两个循环。评测侧 Sage Atlas 使用独立更新的题库、固定锚点和版本归档；训练侧根据诊断选择实验、筛选数据并跨轮蒸馏。作者在 35B 总参数、3B 激活参数的 MoE 上展示了公开基准的增益。",
+        "why": "固定锚点用来比跨轮进步，变化题库用来抓新短板。两者应分别汇报，避免把适应同一批题当成持续提升。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24800",
+        "arxiv": "https://arxiv.org/abs/2612.24800"
+      },
+      {
+        "id": "2612.22951",
+        "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+        "authors": "Canyu Zhao、Xunzhi Xiang 等",
+        "topics": [
+          "Agent",
+          "交互世界模型"
+        ],
+        "explainer": "JiT-World 让编码 Agent 按需创建场景对象和行为，由世界引擎保持离开视野后仍继续变化的状态。引擎把三维框投到相机画面，视频模型再结合按视角检索的旧片段生成下一段。",
+        "why": "可分别验收对象状态是否真的更新、回看时外观是否一致，以及按需扩展能否赶上用户移动。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.22951",
+        "arxiv": "https://arxiv.org/abs/2612.22951"
+      },
+      {
+        "id": "2612.21700",
+        "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+        "authors": "Zhengyang Liang、Ming Li 等",
+        "topics": [
+          "研究 Agent",
+          "教学视频"
+        ],
+        "explainer": "EVA 用一个 Agent 把多段教学视频整理为带出处的概念和例题索引，另一个 Agent 写报告并按需回看原帧。在 49 个两种设置都成功发布的合集上，同样可访问原视频时，作者报告记忆使知识覆盖率由 20.49% 到 26.67%，更严格的综合指标由 3.49% 到 5.26%。",
+        "why": "检索到片段不等于准确保留知识。应分别检查板书证据、最终讲义覆盖与跨视频综合。",
+        "priority": 3,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21700",
+        "arxiv": "https://arxiv.org/abs/2612.21700"
+      },
+      {
+        "id": "2612.11004",
+        "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+        "authors": "Yijing Chen、Shaojie Zhang 等",
+        "topics": [
+          "音视频 Agent",
+          "交互评测"
+        ],
+        "explainer": "AV-DuplexBench 用 845 个片段构成九项任务，交叉考察助手正在说话或静默、线索来自音频或视觉，以及是否应改变行为。现有系统在说话时尤其难依据视觉线索行动。",
+        "why": "应同时测该打断时能否打断，以及不该打断时能否继续，避免把一味抢答评成进步。",
+        "priority": 4,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11004",
+        "arxiv": "https://arxiv.org/abs/2612.11004"
+      },
+      {
+        "id": "2612.15996",
+        "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+        "authors": "Sohyun An、Jieyu Lin 等",
+        "topics": [
+          "视觉压缩",
+          "具身 Agent"
+        ],
+        "explainer": "EE-VLA 让额外相机各用轻量视觉模块产生一个 token，直接供动作模块使用。RoboCasa 桌面任务中，GR00T N1.7 的五相机设置成功率为 66.3%，常规五视角为 66.1%，单相机为 51.2%。从一到五相机，推理 FLOPs 分别增加 25.0% 和 214.5%。",
+        "why": "这里的推理 FLOPs 与真实延迟是不同指标；还可按遮挡类型分别验证额外视角保留了什么证据。",
+        "priority": 5,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15996",
+        "arxiv": "https://arxiv.org/abs/2612.15996"
+      },
+      {
+        "id": "2612.22573",
+        "title": "360°-JEPA: Latent Prediction Is All You Need",
+        "authors": "Shijie Lian、Bin Yu 等",
+        "topics": [
+          "视觉表征",
+          "全景"
+        ],
+        "explainer": "360°-JEPA 利用球面旋转前后的同一物理射线，训练编码器在旋转后预测对应的教师特征，不改推理架构。作者在 16 个预训练骨干中报告 15 个的旋转全景分割得到改善。",
+        "why": "适合用同一场景的多角度对照，把投影造成的表征漂移与真实场景变化分开。",
+        "priority": 6,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.22573",
+        "arxiv": "https://arxiv.org/abs/2612.22573"
+      },
+      {
+        "id": "2612.24780",
+        "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+        "authors": "Fanfan Liu、Youyang Yin 等",
+        "topics": [
+          "视觉理解",
+          "SVG"
+        ],
+        "explainer": "Unlimited SVG 把画面元素表示成带层次和属性的 SVG 图元，用重新渲染和反馈改进生成。论文用 500 张图上的细粒度问答评估结构化输出。",
+        "why": "外观像不等于能编辑；可分别核对文字、图元边界、层级关系，以及重新打开时的可编辑性。",
+        "priority": 7,
+        "project": "https://unlimited-svg.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24780",
+        "arxiv": "https://arxiv.org/abs/2612.24780"
+      },
+      {
+        "id": "2612.21257",
+        "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+        "authors": "Tianle Niu、Junjie Chen 等",
+        "topics": [
+          "科学多模态",
+          "模型训练"
+        ],
+        "explainer": "InnovatorVL-v2 在 Qwen3.5-9B-Base 上结合数据筛选、错误引导的样本合成与视觉证据相关的训练信号。作者报告 22 项基准中有 21 项优于 Qwen3.5-9B。",
+        "why": "整体增益不能单独归因给视觉训练信号，需看匹配数据与预算的对照。",
+        "priority": 8,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21257",
+        "arxiv": "https://arxiv.org/abs/2612.21257"
+      },
+      {
+        "id": "2612.24999",
+        "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+        "authors": "Yunsong Zhou、Kailin Li 等",
+        "topics": [
+          "机器人",
+          "综述"
+        ],
+        "explainer": "综述将灵巧操作划分为任务决策、运动生成和接触执行，梳理层间反馈及各类数据的用途。",
+        "why": "分层是分析视角，不代表一种架构已被证明普遍最好。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24999",
+        "arxiv": "https://arxiv.org/abs/2612.24999"
+      },
+      {
+        "id": "2612.13532",
+        "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+        "authors": "Chen Gao、Yuhang Zheng 等",
+        "topics": [
+          "具身 Agent",
+          "触觉"
+        ],
+        "explainer": "TouchCompass 用较慢模块预测视觉、触觉和动作，以快速模块根据实时触觉纠正执行，并整理了覆盖 105 项任务的 TouchAtlas。",
+        "why": "可分别看触觉对预测和即时纠错的贡献。",
+        "priority": null,
+        "project": "https://bl9cksheep.github.io/touch-in-the-loop/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13532",
+        "arxiv": "https://arxiv.org/abs/2612.13532"
+      },
+      {
+        "id": "2612.20844",
+        "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+        "authors": "Ping Guo、Tiantian Zhang 等",
+        "topics": [
+          "注意力",
+          "记忆更新"
+        ],
+        "explainer": "Delta-Softmax Attention 尝试按键删除被覆写的旧状态，而不是统一衰减整个历史。作者在覆写和长上下文任务中评估性能与缓存成本。",
+        "why": "可用旧值和新值共存的样例检查是否删对；不要把特定负载的内存结果理解为所有上下文常量内存。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20844",
+        "arxiv": "https://arxiv.org/abs/2612.20844"
+      },
+      {
+        "id": "2612.24835",
+        "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+        "authors": "Pingxin Ku、Runze Lv 等",
+        "topics": [
+          "第一视角视频",
+          "动作标注"
+        ],
+        "explainer": "Anneal 用同一个世界模型为第一视角视频输出双手三维姿态、相机轨迹和动作描述，减少分开的模型之间对不齐的问题。",
+        "why": "应分别量化遮挡、姿态精度与时间同步。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24835",
+        "arxiv": "https://arxiv.org/abs/2612.24835"
+      },
+      {
+        "id": "2612.24370",
+        "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+        "authors": "Jingyi Liu、Ge-Peng Ji 等",
+        "topics": [
+          "天文",
+          "世界模型"
+        ],
+        "explainer": "AstroWM 以有界记忆储存近期和长期观测，递归预测天文暂现源，并约束一步和多步预测的一致性。",
+        "why": "预测间隔和观测条件不同时，应分层报告误差。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24370",
+        "arxiv": "https://arxiv.org/abs/2612.24370"
+      },
+      {
+        "id": "2612.24932",
+        "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+        "authors": "Hao Wu",
+        "topics": [
+          "语言模型",
+          "外部记忆"
+        ],
+        "explainer": "方法把事实写入稀疏 N-gram 表，测试时用生成的词序列寻址再回答。冻结 Qwen3-8B 的记忆问答好于闭卷，但自然文本和另一骨干上的收益较不稳定。",
+        "why": "同时验证读回事实、保留未写事实和多轮覆写。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24932",
+        "arxiv": "https://arxiv.org/abs/2612.24932"
+      },
+      {
+        "id": "2612.21000",
+        "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+        "authors": "Haojian Huang、Chenxu Zhang 等",
+        "topics": [
+          "机器人",
+          "上下文模仿"
+        ],
+        "explainer": "I-WAM 从单段人类视频提取手与物体位置、手部开合和相对运动等结构化表示，驱动机器人模仿。部署不更新权重，但训练仍用了配对视频和平台后训练。",
+        "why": "应区分测试时不更新和训练时不需要配对数据。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21000",
+        "arxiv": "https://arxiv.org/abs/2612.21000"
+      },
+      {
+        "id": "2612.12933",
+        "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+        "authors": "Jiang Wu、Yutong Song 等",
+        "topics": [
+          "MoE",
+          "预训练"
+        ],
+        "explainer": "方法用 Poisson 核初始化不同注意力头的回看尺度，以减轻高稀疏度 MoE 浅层专家过早停止更新。作者用验证损失比较达到同一目标所需 token。",
+        "why": "同损失所需 token 与硬件时间并不等价。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12933",
+        "arxiv": "https://arxiv.org/abs/2612.12933"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "title": "12 月 15 日 Hugging Face 论文全榜",
     "summary": "本期收录核对时 Hugging Face 日榜可见的全部 48 篇。重点看自主研究如何验收、Agent 如何改写训练任务、流式视频如何保留证据，以及视觉缓存删除与低精度存储为什么需要分开评估。当天榜单仍可能新增论文。",
