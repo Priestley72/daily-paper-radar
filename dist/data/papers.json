@@ -2,7 +2,7 @@
   {
     "date": "2026-12-16",
     "title": "12 月 16 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 28 篇。重点看自演化评测如何保持独立、多 Agent 如何交换独有证据、长期记忆如何处理冲突，以及视频压缩和空间推理如何验证证据仍被使用。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 29 篇。重点看自演化评测如何保持独立、多 Agent 如何交换独有证据、长期记忆如何处理冲突，以及视频压缩和空间推理如何验证证据仍被使用。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.24800",
@@ -149,6 +149,22 @@
         "arxiv": "https://arxiv.org/abs/2612.23625"
       },
       {
+        "id": "2612.21921",
+        "title": "Fish Audio Automatic Turn Detection Technical Report",
+        "authors": "Yifan Cheng、Shijia Liao 等",
+        "topics": [
+          "语音 Agent",
+          "轮次检测"
+        ],
+        "explainer": "Fish Audio ATD 按 320 毫秒分块读取音频和助手是否正在播放的状态，区分句中停顿、简短附和和真正的插话，从而决定何时准备回答或让出话轮。在单张 H200 的内部引擎测试中，640 路并发的分块处理延迟 p99 为 53.3 毫秒。",
+        "why": "分块处理延迟不等于从用户停顿到助手开口的时间。可与 AV-DuplexBench 一起看误打断、漏打断和响应时间。",
+        "priority": 10,
+        "project": "https://huggingface.co/fishaudio/realtime1-mini-atd",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21921",
+        "arxiv": "https://arxiv.org/abs/2612.21921"
+      },
+      {
         "id": "2612.11004",
         "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
         "authors": "Yijing Chen、Shaojie Zhang 等",
@@ -158,7 +174,7 @@
         ],
         "explainer": "AV-DuplexBench 用 845 个片段构成九项任务，交叉考察助手正在说话或静默、线索来自音频或视觉，以及是否应改变行为。现有系统在说话时尤其难依据视觉线索行动。",
         "why": "应同时测该打断时能否打断，以及不该打断时能否继续，避免把一味抢答评成进步。",
-        "priority": 10,
+        "priority": 11,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11004",
@@ -174,7 +190,7 @@
         ],
         "explainer": "EE-VLA 让额外相机各用轻量视觉模块产生一个 token，直接供动作模块使用。RoboCasa 桌面任务中，GR00T N1.7 的五相机设置成功率为 66.3%，常规五视角为 66.1%，单相机为 51.2%。从一到五相机，推理 FLOPs 分别增加 25.0% 和 214.5%。",
         "why": "这里的推理 FLOPs 与真实延迟是不同指标；还可按遮挡类型分别验证额外视角保留了什么证据。",
-        "priority": 11,
+        "priority": 12,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15996",
@@ -190,7 +206,7 @@
         ],
         "explainer": "360°-JEPA 利用球面旋转前后的同一物理射线，训练编码器在旋转后预测对应的教师特征，不改推理架构。作者在 16 个预训练骨干中报告 15 个的旋转全景分割得到改善。",
         "why": "适合用同一场景的多角度对照，把投影造成的表征漂移与真实场景变化分开。",
-        "priority": 12,
+        "priority": 13,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.22573",
@@ -206,7 +222,7 @@
         ],
         "explainer": "Unlimited SVG 把画面元素表示成带层次和属性的 SVG 图元，用重新渲染和反馈改进生成。论文用 500 张图上的细粒度问答评估结构化输出。",
         "why": "外观像不等于能编辑；可分别核对文字、图元边界、层级关系，以及重新打开时的可编辑性。",
-        "priority": 13,
+        "priority": 14,
         "project": "https://unlimited-svg.github.io/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.24780",
@@ -222,7 +238,7 @@
         ],
         "explainer": "InnovatorVL-v2 在 Qwen3.5-9B-Base 上结合数据筛选、错误引导的样本合成与视觉证据相关的训练信号。作者报告 22 项基准中有 21 项优于 Qwen3.5-9B。",
         "why": "整体增益不能单独归因给视觉训练信号，需看匹配数据与预算的对照。",
-        "priority": 14,
+        "priority": 15,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.21257",
@@ -293,6 +309,38 @@
         "arxiv": "https://arxiv.org/abs/2612.24835"
       },
       {
+        "id": "2612.12933",
+        "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+        "authors": "Jiang Wu、Yutong Song 等",
+        "topics": [
+          "MoE",
+          "预训练"
+        ],
+        "explainer": "方法用 Poisson 核初始化不同注意力头的回看尺度，以减轻高稀疏度 MoE 浅层专家过早停止更新。作者用验证损失比较达到同一目标所需 token。",
+        "why": "同损失所需 token 与硬件时间并不等价。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12933",
+        "arxiv": "https://arxiv.org/abs/2612.12933"
+      },
+      {
+        "id": "2612.15111",
+        "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+        "authors": "Karam Daaboul、Erik Wallin 等",
+        "topics": [
+          "机器人仿真",
+          "重型机械"
+        ],
+        "explainer": "AGX Cave 将重型机械、移动机器人和可变形地面的物理模型接入可配置的学习任务；论文以挖掘装载和行走仿真举例。",
+        "why": "仿真中的接触适应不能代替现场安全与可靠性验证。",
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/Algoryx/agxcave",
+        "huggingface": "https://huggingface.co/papers/2612.15111",
+        "arxiv": "https://arxiv.org/abs/2612.15111"
+      },
+      {
         "id": "2612.24271",
         "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
         "authors": "Zhihao Xie、Yuanhao Wang 等",
@@ -323,22 +371,6 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.24370",
         "arxiv": "https://arxiv.org/abs/2612.24370"
-      },
-      {
-        "id": "2612.12933",
-        "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-        "authors": "Jiang Wu、Yutong Song 等",
-        "topics": [
-          "MoE",
-          "预训练"
-        ],
-        "explainer": "方法用 Poisson 核初始化不同注意力头的回看尺度，以减轻高稀疏度 MoE 浅层专家过早停止更新。作者用验证损失比较达到同一目标所需 token。",
-        "why": "同损失所需 token 与硬件时间并不等价。",
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.12933",
-        "arxiv": "https://arxiv.org/abs/2612.12933"
       },
       {
         "id": "2612.24932",
@@ -389,6 +421,22 @@
         "arxiv": "https://arxiv.org/abs/2612.24195"
       },
       {
+        "id": "2612.07945",
+        "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+        "authors": "Heyuan Li、Xiaoning Huang 等",
+        "topics": [
+          "图形学",
+          "纹理重建"
+        ],
+        "explainer": "CutTex 给表面热核加入可学习的截线和叠放关系，以减少清晰边界的颜色外溢，在锐利纹理和一般纹理上评估重建。",
+        "why": "可用文字、条码和普通材质分别检查边界保真度。",
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/lhyfst/CutTex",
+        "huggingface": "https://huggingface.co/papers/2612.07945",
+        "arxiv": "https://arxiv.org/abs/2612.07945"
+      },
+      {
         "id": "2612.18018",
         "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
         "authors": "Yixuan Qiu、Yanru Li 等",
@@ -419,38 +467,6 @@
         "github": "https://github.com/wolfilip/FMRefineSeg",
         "huggingface": "https://huggingface.co/papers/2612.24482",
         "arxiv": "https://arxiv.org/abs/2612.24482"
-      },
-      {
-        "id": "2612.15111",
-        "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
-        "authors": "Karam Daaboul、Erik Wallin 等",
-        "topics": [
-          "机器人仿真",
-          "重型机械"
-        ],
-        "explainer": "AGX Cave 将重型机械、移动机器人和可变形地面的物理模型接入可配置的学习任务；论文以挖掘装载和行走仿真举例。",
-        "why": "仿真中的接触适应不能代替现场安全与可靠性验证。",
-        "priority": null,
-        "project": null,
-        "github": "https://github.com/Algoryx/agxcave",
-        "huggingface": "https://huggingface.co/papers/2612.15111",
-        "arxiv": "https://arxiv.org/abs/2612.15111"
-      },
-      {
-        "id": "2612.07945",
-        "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
-        "authors": "Heyuan Li、Xiaoning Huang 等",
-        "topics": [
-          "图形学",
-          "纹理重建"
-        ],
-        "explainer": "CutTex 给表面热核加入可学习的截线和叠放关系，以减少清晰边界的颜色外溢，在锐利纹理和一般纹理上评估重建。",
-        "why": "可用文字、条码和普通材质分别检查边界保真度。",
-        "priority": null,
-        "project": null,
-        "github": "https://github.com/lhyfst/CutTex",
-        "huggingface": "https://huggingface.co/papers/2612.07945",
-        "arxiv": "https://arxiv.org/abs/2612.07945"
       }
     ]
   },
