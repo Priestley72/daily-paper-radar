@@ -2,7 +2,7 @@
   {
     "date": "2026-12-17",
     "title": "12 月 17 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 31 篇。重点看视觉 Agent 如何主动取证、运行框架如何在多目标下自演化、快速 GUI 决策如何验收，以及流式视频的历史与实时证据如何配合。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 33 篇。重点看视觉 Agent 如何主动取证、自演化运行框架如何权衡多目标、搜索 Agent 如何选择站点，以及流式视频如何结合历史与实时证据。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.26079",
@@ -67,6 +67,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.26255",
         "arxiv": "https://arxiv.org/abs/2612.26255"
+      },
+      {
+        "id": "2612.26861",
+        "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+        "authors": "Michael Dinzinger、Saber Zerhoudi、Michael Granitzer",
+        "topics": [
+          "Web Agent",
+          "联邦检索",
+          "工具路由"
+        ],
+        "explainer": "从网站公开的 schema.org SearchAction 标记发现站内搜索入口，验证出 130,484 个站点。站点选择基准共有 586 条查询，表 3 对其中可评分的 583 条报告 nDCG@10：LLM 重排 0.669，密集检索 0.503，BM25 0.276。这测的是选站，不是最终答案质量。",
+        "why": "适合把搜索 Agent 的评测拆成三步：选对站点、找回有效证据、用证据回答问题。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26861",
+        "arxiv": "https://arxiv.org/abs/2612.26861"
       },
       {
         "id": "2612.19947",
@@ -499,6 +516,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.25095",
         "arxiv": "https://arxiv.org/abs/2612.25095"
+      },
+      {
+        "id": "2612.27220",
+        "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+        "authors": "Or Tal、Yossi Adi",
+        "topics": [
+          "音频",
+          "音乐源分离"
+        ],
+        "explainer": "将立体声混音拆成 12 类音轨；在作者留出的测试集上，12 个目标的平均 cSDR 为 6.59 dB，比同为 12 轨的最强重训基线高 1.06 dB。",
+        "why": null,
+        "priority": null,
+        "project": "https://facebookresearch.github.io/DeFormer/",
+        "github": "https://github.com/facebookresearch/DeFormer",
+        "huggingface": "https://huggingface.co/papers/2612.27220",
+        "arxiv": "https://arxiv.org/abs/2612.27220"
       }
     ]
   },
