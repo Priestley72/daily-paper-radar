@@ -2,7 +2,7 @@
   {
     "date": "2026-12-17",
     "title": "12 月 17 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 33 篇。重点看视觉 Agent 如何主动取证、自演化运行框架如何权衡多目标、搜索 Agent 如何选择站点，以及流式视频如何结合历史与实时证据。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 36 篇。重点看视觉 Agent 如何主动取证、企业 Agent 如何用可验证任务做后训练、长上下文记忆如何找回已移出窗口的信息，以及搜索 Agent 如何选择站点。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.26079",
@@ -84,6 +84,57 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.26861",
         "arxiv": "https://arxiv.org/abs/2612.26861"
+      },
+      {
+        "id": "2612.25636",
+        "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+        "authors": "Shruthan Radhakrishna、Esakkivel Esakkiraja 等",
+        "topics": [
+          "Agent 后训练",
+          "企业工作流",
+          "评测"
+        ],
+        "explainer": "在 Gemma 4 26B-A4B-it 上做后训练：按能力缺口生成可验证任务，校准难度，再用专门模型蒸馏与合并。表 9 的三次运行均值：AutomationBench 公共任务严格通过率 38.83%，EnterpriseOps Gym v1.1 为 58.63%，τ³-Banking 为 40.55%。",
+        "why": "适合对照可判分训练任务和跨应用验收；AutomationBench 走 API，不能把这个分数当成 GUI 操作能力。",
+        "priority": 1,
+        "project": "https://huggingface.co/spaces/ServiceNow-AI/apriel-agent-preview",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25636",
+        "arxiv": "https://arxiv.org/abs/2612.25636"
+      },
+      {
+        "id": "2612.27029",
+        "title": "Fast Weight External Memory",
+        "authors": "Samuel Yuan、Hongning Wang、Kaku Benti",
+        "topics": [
+          "Agent 记忆",
+          "长上下文",
+          "快速权重"
+        ],
+        "explainer": "把滑出上下文窗口的片段写入外部小型网络，推理时按需读取，不用反向传播。在 Qwen3.5-4B 的 512K BABILong QA1 测试上，8K 窗口加记忆为 14%，纯 8K 窗口为 3%，YaRN 全上下文也是 14%。作者报告峰值显存基本不随测试长度增加，但写入时间仍随长度增长。",
+        "why": "评估长期记忆时，除了显存，要单独记写入开销和被淘汰证据的找回率。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/sdkyuanpanda/FWEM",
+        "huggingface": "https://huggingface.co/papers/2612.27029",
+        "arxiv": "https://arxiv.org/abs/2612.27029"
+      },
+      {
+        "id": "2612.26372",
+        "title": "Online Context Distillation: Learning from a Single Forward Pass",
+        "authors": "Jesper Derehag",
+        "topics": [
+          "在线蒸馏",
+          "LoRA",
+          "推理成本"
+        ],
+        "explainer": "在服务请求时把同一份文档的作用逐步蒸馏到 LoRA。Mistral-7B 的三个分类任务中，约 10% 请求使用无文档前向，运行到各任务 450–550 条请求时平均准确率为 81.6%，直接保留文档为 81.9%。",
+        "why": "适合评估同一文档被频繁复用时的成本；分类结果不说明任意文档事实也能准确回忆。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/MidbrainAI/online-context-distillation",
+        "huggingface": "https://huggingface.co/papers/2612.26372",
+        "arxiv": "https://arxiv.org/abs/2612.26372"
       },
       {
         "id": "2612.19947",
