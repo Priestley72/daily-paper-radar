@@ -2,7 +2,7 @@
   {
     "date": "2026-12-17",
     "title": "12 月 17 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 36 篇。重点看视觉 Agent 如何主动取证、企业 Agent 如何用可验证任务做后训练、长上下文记忆如何找回已移出窗口的信息，以及搜索 Agent 如何选择站点。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 41 篇。重点看 Agent 如何在噪声反馈下验证自演化修改、视觉 Agent 如何从特权求解器学习多步预判，以及如何用更强基线验收开放式设计。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.26079",
@@ -19,6 +19,40 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.26079",
         "arxiv": "https://arxiv.org/abs/2612.26079"
+      },
+      {
+        "id": "2612.25282",
+        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+        "authors": "Hui Liu、Ziwei Wu 等",
+        "topics": [
+          "Agent 自演化",
+          "噪声反馈",
+          "滚动验证"
+        ],
+        "explainer": "用带噪反馈提出配置修改，在没参与提案或筛选的后续任务上验证，并继续检查已合并的修改。在使用带噪反馈演化的 ServeLearnBench 实验中，完整方法在干净测试集得 92.70 分；仅去掉合并前验证则为 85.96 分。",
+        "why": "能把候选修改的短期好看与后续收益区分开；论文中不同方法的搜索预算并不相同。",
+        "priority": 1,
+        "project": "https://roversi-paper.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25282",
+        "arxiv": "https://arxiv.org/abs/2612.25282"
+      },
+      {
+        "id": "2612.15943",
+        "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+        "authors": "Amirhossein Abaskohi、Yuhang He 等",
+        "topics": [
+          "视觉 Agent",
+          "特权教师",
+          "潜空间推理"
+        ],
+        "explainer": "训练时用精确求解器的计划监督隐向量预测未来棋盘，推理时不再调用求解器。表 2 的七组较难谜题上，Qwen3-VL-4B 的动作微调为 49.1%，完整 PLAR 第二阶段为 60.1%，再从自身轨迹做强化学习后为 66.7%。",
+        "why": "适合对照教师知道的未来状态与学生从画面能推断出的状态；谜题上的增益尚不能外推到真实 GUI。",
+        "priority": 1,
+        "project": "https://amirabaskohi.github.io/PLAR/",
+        "github": "https://github.com/AmirAbaskohi/PLAR",
+        "huggingface": "https://huggingface.co/papers/2612.15943",
+        "arxiv": "https://arxiv.org/abs/2612.15943"
       },
       {
         "id": "2612.25663",
@@ -84,6 +118,40 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.26861",
         "arxiv": "https://arxiv.org/abs/2612.26861"
+      },
+      {
+        "id": "2612.21142",
+        "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+        "authors": "Zishen Wan、Andrew Cheng 等",
+        "topics": [
+          "Agent 评测",
+          "计算机体系结构",
+          "基线设计"
+        ],
+        "explainer": "ArchEval-Bench 在十个计算机体系结构领域设置 15 项开放式设计任务，比较六种代码 Agent。最佳 Agent 在约三分之二的尝试中超过发表基线，但没有 Agent 在超过一半的尝试中打败改进后的基线。",
+        "why": "适合把设计是否正确和是否超越更强的独立基线分别验收。",
+        "priority": 1,
+        "project": "https://comp-archeval.org/",
+        "github": "https://github.com/billwang485/ArchEval-Bench",
+        "huggingface": "https://huggingface.co/papers/2612.21142",
+        "arxiv": "https://arxiv.org/abs/2612.21142"
+      },
+      {
+        "id": "2612.24873",
+        "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+        "authors": "Kexin Xu、Hossein A. Rahmani 等",
+        "topics": [
+          "Agent 记忆",
+          "持续改进",
+          "科研评测"
+        ],
+        "explainer": "DiME 把分析经验提炼为人可读的原则，保存在外部记忆中，不更新基础模型，也不把正确答案交给反馈模型。在 BioMysteryBench v11 的 90 道开放题上，DeepSeek V4.1 Flash 从 67.8% 到 76.7%；该配置由更强的 Opus 5.5 写入原则。",
+        "why": "可分别测记忆写入者和使用者的贡献；这是基准表现，不是临床有效性证明。",
+        "priority": 1,
+        "project": "https://astrazeneca.github.io/dime-web/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24873",
+        "arxiv": "https://arxiv.org/abs/2612.24873"
       },
       {
         "id": "2612.25636",
@@ -583,6 +651,22 @@
         "github": "https://github.com/facebookresearch/DeFormer",
         "huggingface": "https://huggingface.co/papers/2612.27220",
         "arxiv": "https://arxiv.org/abs/2612.27220"
+      },
+      {
+        "id": "2612.25388",
+        "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+        "authors": "Nick Yiwen Huang、Jackson Woodleigh 等",
+        "topics": [
+          "图像生成",
+          "GAN"
+        ],
+        "explainer": "研究把 R3GAN 在 ImageNet-256 上的训练瓶颈与判别器激活幅值增长联系起来。重做判别器后，R3GAN2 在一次前向生成的条件下改善了 FID 与参数效率。",
+        "why": null,
+        "priority": null,
+        "project": "https://visual.cs.brown.edu/r3gan2/",
+        "github": "https://github.com/brownvc/R3GAN2",
+        "huggingface": "https://huggingface.co/papers/2612.25388",
+        "arxiv": "https://arxiv.org/abs/2612.25388"
       }
     ]
   },
