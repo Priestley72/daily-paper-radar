@@ -1,8 +1,127 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "12 月 17 日 Hugging Face 论文全榜",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 7 篇。重点看视觉 Agent 能否主动获取证据、达到目标后能否保持成果，以及循环计算与生成更长推理文本的区别。当天榜单仍可能新增论文。",
+    "papers": [
+      {
+        "id": "2612.26079",
+        "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+        "authors": "Tongxu Luo、Jiaxi Bi 等",
+        "topics": [
+          "视觉 Agent",
+          "交互评测"
+        ],
+        "explainer": "Toy Challenge 用 107 个只能通过视觉反馈完成的交互任务，分别测静态感知、精确控制、探索隐藏状态和归纳规则。GPT-6.2 Astra 的高推理配置在静态感知为 100.0%，规则归纳为 60.5%；十个模型中有六个的归纳成绩低于 15%。",
+        "why": "可分别评估看懂已有画面和采取行动获取新证据；同题复跑还能检验归纳规则是否稳定。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26079",
+        "arxiv": "https://arxiv.org/abs/2612.26079"
+      },
+      {
+        "id": "2612.19947",
+        "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+        "authors": "Quan Xue、Weikang Guo 等",
+        "topics": [
+          "具身 Agent",
+          "停止与验收"
+        ],
+        "explainer": "论文关闭模拟器一达到目标就自动结束的机制。在 Meta-World MT50 的标准时限内，SmolVLA 有 52.6% 的回合曾达标，但到结尾仍达标的只有 26.8%。作者用冻结策略的隐藏状态预判短时保持后能否维持目标，再校准何时停止。",
+        "why": "首次达标、停止后仍达标和提前停错是三项不同指标。对 GUI 也可分别看点击后提示与独立读取的最终保存状态。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19947",
+        "arxiv": "https://arxiv.org/abs/2612.19947"
+      },
+      {
+        "id": "2612.25599",
+        "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+        "authors": "Siqi Zhu、Zhanyang Jin 等",
+        "topics": [
+          "推理模型",
+          "循环计算"
+        ],
+        "explainer": "作者逐轮分析共享 Transformer 块的输出。较晚的循环更多是提高已有首选 token 的概率，而非更换首选。在匹配计算的实验中，延长思考文本比增加循环取得更高准确率；当输出长度受限时，循环仍有帮助。",
+        "why": "不能把一个循环当成一个推理步骤；应在同预算下分别比较循环深度、输出长度和准确率。",
+        "priority": 3,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25599",
+        "arxiv": "https://arxiv.org/abs/2612.25599"
+      },
+      {
+        "id": "2612.24998",
+        "title": "Grounding Dexterous World Action Models in Physical Representations",
+        "authors": "Chaojian Shi、Xulan Qiu 等",
+        "topics": [
+          "具身 Agent",
+          "灵巧操作"
+        ],
+        "explainer": "Sage-DexMan 在视频与机器人动作之间加入手物三维点运动和手部结构，让中间预测受相机投影与运动学约束。作者分别用 22 项仿真与六项真机操作任务评估。",
+        "why": "可分别核验动作导致的手物运动和任务是否完成，而不是只评分视频像不像。",
+        "priority": 4,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24998",
+        "arxiv": "https://arxiv.org/abs/2612.24998"
+      },
+      {
+        "id": "2612.21936",
+        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+        "authors": "Chaozhuo Li、Xin Yao 等",
+        "topics": [
+          "具身安全",
+          "评测"
+        ],
+        "explainer": "Embodied-SafeWorld 用成对的安全与风险情境评估具身模型，分别考察行为建议与模拟执行。研究发现，满足运动约束并不等同于对场景中人员安全。",
+        "why": "安全评估既要看是否避开风险，也要看对安全任务是否仍能正常完成。",
+        "priority": 5,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21936",
+        "arxiv": "https://arxiv.org/abs/2612.21936"
+      },
+      {
+        "id": "2612.00919",
+        "title": "Residual Ordered Action Tokenization",
+        "authors": "Kai Zhao、Qihua Wu 等",
+        "topics": [
+          "动作表示",
+          "机器人"
+        ],
+        "explainer": "ROAT 用残差量化补充动作细节，不扩大离散词表，仍可从生成序列的前缀解码动作。作者在仿真及两项实体操作任务中比较重建和执行。",
+        "why": "较小的重建误差不自动等于更可靠的闭环操作。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.00919",
+        "arxiv": "https://arxiv.org/abs/2612.00919"
+      },
+      {
+        "id": "2612.25095",
+        "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+        "authors": "Petr Shipitsin",
+        "topics": [
+          "语言模型",
+          "事实核验"
+        ],
+        "explainer": "作者发现，怀疑型角色有时能在内部表征中区分真假，却在回复里不肯承认真命题。明确要求核查能改善立场判断，但立场正确不表示解释中的事实都对。",
+        "why": "可分别评分判断是否正确、解释有无事实错误。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25095",
+        "arxiv": "https://arxiv.org/abs/2612.25095"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "title": "12 月 16 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 38 篇。重点看自演化评测如何保持独立、多 Agent 如何交换独有证据、长期记忆如何处理冲突，以及视频压缩和空间推理如何验证证据仍被使用。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 39 篇。重点看自演化评测如何保持独立、多 Agent 如何交换独有证据、长期记忆如何处理冲突，以及视频压缩和空间推理如何验证证据仍被使用。已与 Hugging Face 日期归档核对。",
     "papers": [
       {
         "id": "2612.24800",
@@ -339,6 +458,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.21257",
         "arxiv": "https://arxiv.org/abs/2612.21257"
+      },
+      {
+        "id": "2612.14252",
+        "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+        "authors": "Daniel Wang、Lan Wang 等",
+        "topics": [
+          "空间感知",
+          "主动探索"
+        ],
+        "explainer": "BEEP 从 RGB 视图预测物体的位置、尺寸等三维属性分布，包含部分遮挡或未见的对象。冻结视觉语言 Agent 用这些分布决定接下来观察哪里、何时停止。",
+        "why": "未见物体的预测是带不确定性的推断，应另检验后续观察能否证实。",
+        "priority": 22,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14252",
+        "arxiv": "https://arxiv.org/abs/2612.14252"
       },
       {
         "id": "2612.13532",
