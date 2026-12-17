@@ -2,7 +2,7 @@
   {
     "date": "2026-12-17",
     "title": "12 月 17 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 29 篇。重点看视觉 Agent 如何主动取证、运行框架如何在多目标下自演化、快速 GUI 决策如何验收，以及流式视频的历史与实时证据如何配合。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 31 篇。重点看视觉 Agent 如何主动取证、运行框架如何在多目标下自演化、快速 GUI 决策如何验收，以及流式视频的历史与实时证据如何配合。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.26079",
@@ -197,6 +197,22 @@
         "arxiv": "https://arxiv.org/abs/2612.27229"
       },
       {
+        "id": "2612.27224",
+        "title": "NanoRelive: Interactive Video Replay in Real Time",
+        "authors": "Yue Chen、Xingyu Chen 等",
+        "topics": [
+          "交互视频",
+          "场景重建"
+        ],
+        "explainer": "NanoRelive 先把场景保存为可编辑的高斯代理和紧凑 token。用户换视角、回到旧时间点或编辑对象时，再用代理引导一步画面细化。论文在静态与动态场景的新视角合成中报告 43 FPS。",
+        "why": "应把首次建场成本与交互渲染速度分开，也要检查对象编辑后未选区域是否保持。",
+        "priority": 13,
+        "project": "https://fanegg.github.io/nanorelive-page",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27224",
+        "arxiv": "https://arxiv.org/abs/2612.27224"
+      },
+      {
         "id": "2612.26709",
         "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
         "authors": "Yaqi Zhao、Zeyue Tian 等",
@@ -206,7 +222,7 @@
         ],
         "explainer": "AuraWorld 用可执行程序描述场景，Agent 检查渲染结果并修正训练对，再迭代适配该世界的渲染器。",
         "why": "控制指令是否执行和画面外观是否连贯应分别验证。",
-        "priority": 13,
+        "priority": 14,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.26709",
@@ -222,7 +238,7 @@
         ],
         "explainer": "PixVerse-Omni 在单一模型中接受文字、图像和其他媒体参考，支持生成及编辑，技术报告展示长视频和音画控制，并提交物理与因果评测。",
         "why": "按镜头分别检查指令、角色一致性及音画同步。",
-        "priority": 14,
+        "priority": 15,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.25958",
@@ -238,7 +254,7 @@
         ],
         "explainer": "Mathes 让子 Agent 组合三维工具、检查中间结果，再将证据交给主 Agent；过去的修复经验被整理成可复用建议。",
         "why": "可以检查并行分工是否减少冗余调用，以及证据是否真正保留在最终重建里。",
-        "priority": 15,
+        "priority": 16,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.10899",
@@ -254,7 +270,7 @@
         ],
         "explainer": "作者逐轮分析共享 Transformer 块的输出。较晚的循环更多是提高已有首选 token 的概率，而非更换首选。在匹配计算的实验中，延长思考文本比增加循环取得更高准确率；当输出长度受限时，循环仍有帮助。",
         "why": "不能把一个循环当成一个推理步骤；应在同预算下分别比较循环深度、输出长度和准确率。",
-        "priority": 16,
+        "priority": 17,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.25599",
@@ -270,7 +286,7 @@
         ],
         "explainer": "Sage-DexMan 在视频与机器人动作之间加入手物三维点运动和手部结构，让中间预测受相机投影与运动学约束。作者分别用 22 项仿真与六项真机操作任务评估。",
         "why": "可分别核验动作导致的手物运动和任务是否完成，而不是只评分视频像不像。",
-        "priority": 17,
+        "priority": 18,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.24998",
@@ -286,7 +302,7 @@
         ],
         "explainer": "Embodied-SafeWorld 用成对的安全与风险情境评估具身模型，分别考察行为建议与模拟执行。研究发现，满足运动约束并不等同于对场景中人员安全。",
         "why": "安全评估既要看是否避开风险，也要看对安全任务是否仍能正常完成。",
-        "priority": 18,
+        "priority": 19,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.21936",
@@ -389,6 +405,54 @@
         "arxiv": "https://arxiv.org/abs/2612.22300"
       },
       {
+        "id": "2612.26213",
+        "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+        "authors": "Annah Augier、Arthur Chevalier 等",
+        "topics": [
+          "云运维",
+          "时序预测"
+        ],
+        "explainer": "研究把云端遥测与工作负载建模为动态系统，分别训练事件预测模型和场景模拟器，并在未见环境或会话中比较预测表现。",
+        "why": "能预测异常不等于干预能防止事故，应分别验证。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26213",
+        "arxiv": "https://arxiv.org/abs/2612.26213"
+      },
+      {
+        "id": "2612.26601",
+        "title": "Implicit Neural Tokenizers",
+        "authors": "Benjamin Minixhofer、Clara Meister 等",
+        "topics": [
+          "语言模型",
+          "分词"
+        ],
+        "explainer": "隐式神经分词器可替换现有子词模型的分词器，不必改骨干架构。作者用语言建模损失和压缩奖励训练分词，并在原分词不适合目标领域的设置中比较字符理解、长上下文、数学与编程。",
+        "why": "应分别统计同一文本的 token 数、分词开销与任务准确率。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26601",
+        "arxiv": "https://arxiv.org/abs/2612.26601"
+      },
+      {
+        "id": "2612.09835",
+        "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+        "authors": "Kaixiang Shu",
+        "topics": [
+          "可解释性",
+          "模型表征"
+        ],
+        "explainer": "论文用自然文本中替换一个词所引起的隐藏状态变化，构造带词名的稀疏表示，并在重建和干预测试中与稀疏自编码器比较。",
+        "why": "坐标能命名不等于含义唯一；应区分表征重建和干预效果。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.09835",
+        "arxiv": "https://arxiv.org/abs/2612.09835"
+      },
+      {
         "id": "2612.25838",
         "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
         "authors": "Arjhun Swaminathan、Alex Kreischer 等",
@@ -435,38 +499,6 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.25095",
         "arxiv": "https://arxiv.org/abs/2612.25095"
-      },
-      {
-        "id": "2612.09835",
-        "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
-        "authors": "Kaixiang Shu",
-        "topics": [
-          "可解释性",
-          "模型表征"
-        ],
-        "explainer": "论文用自然文本中替换一个词所引起的隐藏状态变化，构造带词名的稀疏表示，并在重建和干预测试中与稀疏自编码器比较。",
-        "why": "坐标能命名不等于含义唯一；应区分表征重建和干预效果。",
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.09835",
-        "arxiv": "https://arxiv.org/abs/2612.09835"
-      },
-      {
-        "id": "2612.26213",
-        "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-        "authors": "Annah Augier、Arthur Chevalier 等",
-        "topics": [
-          "云运维",
-          "时序预测"
-        ],
-        "explainer": "研究把云端遥测与工作负载建模为动态系统，分别训练事件预测模型和场景模拟器，并在未见环境或会话中比较预测表现。",
-        "why": "能预测异常不等于干预能防止事故，应分别验证。",
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.26213",
-        "arxiv": "https://arxiv.org/abs/2612.26213"
       }
     ]
   },
