@@ -2,7 +2,7 @@
   {
     "date": "2026-12-16",
     "title": "12 月 16 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 35 篇。重点看自演化评测如何保持独立、多 Agent 如何交换独有证据、长期记忆如何处理冲突，以及视频压缩和空间推理如何验证证据仍被使用。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 38 篇。重点看自演化评测如何保持独立、多 Agent 如何交换独有证据、长期记忆如何处理冲突，以及视频压缩和空间推理如何验证证据仍被使用。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.24800",
@@ -117,6 +117,22 @@
         "arxiv": "https://arxiv.org/abs/2612.20218"
       },
       {
+        "id": "2612.22634",
+        "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+        "authors": "Zifei Shan、Haolin Yan 等",
+        "topics": [
+          "Agent 评测",
+          "执行验证"
+        ],
+        "explainer": "AS1Bench 用 15,696 道文本题覆盖技能选择、记忆相关性和执行验收等 80 项任务。18 个模型中有 17 个在源自 Agent 轨迹的题上低于改编题；移除占该子集约三分之二的三项长轨迹完成验证任务后，只剩四个模型仍低于改编题。",
+        "why": "应单列长轨迹验收，才能看出总分差异来自哪一步；文本判断准确率不是实机完成率。",
+        "priority": 8,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.22634",
+        "arxiv": "https://arxiv.org/abs/2612.22634"
+      },
+      {
         "id": "2612.20089",
         "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
         "authors": "Xu Lin、Zhifeng Shen 等",
@@ -126,7 +142,7 @@
         ],
         "explainer": "综述把视觉推理视为预算有限的主动感知，拆成看什么、留什么和何时回答。作者在 20 个基准上区分仅用文本的对照与固定问题、改变视觉证据的对照，并提出匹配计算预算的评估方向。",
         "why": "相关证据缺失时，多推理几步未必有用。可比较付费重看、追加推理和固定资源分配。",
-        "priority": 8,
+        "priority": 9,
         "project": null,
         "github": "https://github.com/isLinXu/awesome-visual-reasoning",
         "huggingface": "https://huggingface.co/papers/2612.20089",
@@ -142,11 +158,27 @@
         ],
         "explainer": "STAMP 交替更新出题器和规划器：出题器优先生成接近当前能力边界、且难点在于理解世界状态的任务；规划器再用显式的动作与状态转换学习。作者在视频目标规划、视觉谜题和机器人操作的五个数据集上测试，报告优于不针对短板的任务合成；未直接用带标注的基准视频训练规划器。",
         "why": "可用固定留出题检查状态理解是否真的改善，并把预测的下一状态与实际执行结果分别打分。",
-        "priority": 9,
+        "priority": 10,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.12715",
         "arxiv": "https://arxiv.org/abs/2612.12715"
+      },
+      {
+        "id": "2612.24939",
+        "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+        "authors": "Simon Sinong Zhan、Yiyan Peng 等",
+        "topics": [
+          "具身 Agent",
+          "仿真验收"
+        ],
+        "explainer": "RehearseBot 先把观察到的场景重建成可重置的物理沙盒，用同一份任务规格检查演练结果，再结合后续观察评估实际进展。八项长程仿真任务上成功率为 75%，最强对照为 40%；与不演练的变体相比，每完成一个子任务所需执行次数少 27%。",
+        "why": "分开记录演练通过、真实环境动作和最终结果；这些数据来自仿真，并不证明实机安全。",
+        "priority": 11,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24939",
+        "arxiv": "https://arxiv.org/abs/2612.24939"
       },
       {
         "id": "2612.21700",
@@ -158,7 +190,7 @@
         ],
         "explainer": "EVA 用一个 Agent 把多段教学视频整理为带出处的概念和例题索引，另一个 Agent 写报告并按需回看原帧。在 49 个两种设置都成功发布的合集上，同样可访问原视频时，作者报告记忆使知识覆盖率由 20.49% 到 26.67%，更严格的综合指标由 3.49% 到 5.26%。",
         "why": "检索到片段不等于准确保留知识。应分别检查板书证据、最终讲义覆盖与跨视频综合。",
-        "priority": 10,
+        "priority": 12,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.21700",
@@ -174,7 +206,7 @@
         ],
         "explainer": "AI Science Navigator 从文献中寻找适合 AI 介入的研究问题，分析了 24 个领域的 24,349 条问题记录。作者报告，文献证据改善了模型研究方案的评分，并在四个选出的案例中得到可测的改进。",
         "why": "四例展示可行性，不代表整个候选清单的成功率。",
-        "priority": 11,
+        "priority": 13,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.23625",
@@ -190,7 +222,7 @@
         ],
         "explainer": "IDEdit 用区域掩码、深度和光流分开度量外观与时空结构保留，并用该指标过滤训练样本。在同为 20 万对样本的设置下，过滤后的 Kiwi-Edit 在 FiVE-Bench 的编辑准确率为 58.2%，未过滤对照为 42.4%，原模型为 53.5%。",
         "why": "编辑验收应分别记录目标修改、未编辑区域和跨帧结构，而不是只看画面是否好看。",
-        "priority": 12,
+        "priority": 14,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.25016",
@@ -206,7 +238,7 @@
         ],
         "explainer": "Fish Audio ATD 按 320 毫秒分块读取音频和助手是否正在播放的状态，区分句中停顿、简短附和和真正的插话，从而决定何时准备回答或让出话轮。在单张 H200 的内部引擎测试中，640 路并发的分块处理延迟 p99 为 53.3 毫秒。",
         "why": "分块处理延迟不等于从用户停顿到助手开口的时间。可与 AV-DuplexBench 一起看误打断、漏打断和响应时间。",
-        "priority": 13,
+        "priority": 15,
         "project": "https://huggingface.co/fishaudio/realtime1-mini-atd",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.21921",
@@ -222,7 +254,7 @@
         ],
         "explainer": "WildTrack3D 将可提示的视频跟踪器、以深度为参照的三维预测和对象记忆结合，用历史观测维持同一对象的身份及边界框。在四个未用于视频训练的数据集上，有深度输入时，平均三维 AUC 为 49.0，逐帧将二维掩码抬升成三维框的对照为 30.5。",
         "why": "可分别衡量对象身份是否保持、三维位置是否准确，以及历史记忆能否应对遮挡。",
-        "priority": 14,
+        "priority": 16,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.12963",
@@ -238,7 +270,7 @@
         ],
         "explainer": "AV-DuplexBench 用 845 个片段构成九项任务，交叉考察助手正在说话或静默、线索来自音频或视觉，以及是否应改变行为。现有系统在说话时尤其难依据视觉线索行动。",
         "why": "应同时测该打断时能否打断，以及不该打断时能否继续，避免把一味抢答评成进步。",
-        "priority": 15,
+        "priority": 17,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11004",
@@ -254,7 +286,7 @@
         ],
         "explainer": "EE-VLA 让额外相机各用轻量视觉模块产生一个 token，直接供动作模块使用。RoboCasa 桌面任务中，GR00T N1.7 的五相机设置成功率为 66.3%，常规五视角为 66.1%，单相机为 51.2%。从一到五相机，推理 FLOPs 分别增加 25.0% 和 214.5%。",
         "why": "这里的推理 FLOPs 与真实延迟是不同指标；还可按遮挡类型分别验证额外视角保留了什么证据。",
-        "priority": 16,
+        "priority": 18,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.15996",
@@ -270,7 +302,7 @@
         ],
         "explainer": "360°-JEPA 利用球面旋转前后的同一物理射线，训练编码器在旋转后预测对应的教师特征，不改推理架构。作者在 16 个预训练骨干中报告 15 个的旋转全景分割得到改善。",
         "why": "适合用同一场景的多角度对照，把投影造成的表征漂移与真实场景变化分开。",
-        "priority": 17,
+        "priority": 19,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.22573",
@@ -286,7 +318,7 @@
         ],
         "explainer": "Unlimited SVG 把画面元素表示成带层次和属性的 SVG 图元，用重新渲染和反馈改进生成。论文用 500 张图上的细粒度问答评估结构化输出。",
         "why": "外观像不等于能编辑；可分别核对文字、图元边界、层级关系，以及重新打开时的可编辑性。",
-        "priority": 18,
+        "priority": 20,
         "project": "https://unlimited-svg.github.io/",
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.24780",
@@ -302,7 +334,7 @@
         ],
         "explainer": "InnovatorVL-v2 在 Qwen3.5-9B-Base 上结合数据筛选、错误引导的样本合成与视觉证据相关的训练信号。作者报告 22 项基准中有 21 项优于 Qwen3.5-9B。",
         "why": "整体增益不能单独归因给视觉训练信号，需看匹配数据与预算的对照。",
-        "priority": 19,
+        "priority": 21,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.21257",
@@ -373,6 +405,22 @@
         "arxiv": "https://arxiv.org/abs/2612.20844"
       },
       {
+        "id": "2612.12933",
+        "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+        "authors": "Jiang Wu、Yutong Song 等",
+        "topics": [
+          "MoE",
+          "预训练"
+        ],
+        "explainer": "方法用 Poisson 核初始化不同注意力头的回看尺度，以减轻高稀疏度 MoE 浅层专家过早停止更新。作者用验证损失比较达到同一目标所需 token。",
+        "why": "同损失所需 token 与硬件时间并不等价。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12933",
+        "arxiv": "https://arxiv.org/abs/2612.12933"
+      },
+      {
         "id": "2612.24271",
         "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
         "authors": "Zhihao Xie、Yuanhao Wang 等",
@@ -403,22 +451,6 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.24370",
         "arxiv": "https://arxiv.org/abs/2612.24370"
-      },
-      {
-        "id": "2612.12933",
-        "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-        "authors": "Jiang Wu、Yutong Song 等",
-        "topics": [
-          "MoE",
-          "预训练"
-        ],
-        "explainer": "方法用 Poisson 核初始化不同注意力头的回看尺度，以减轻高稀疏度 MoE 浅层专家过早停止更新。作者用验证损失比较达到同一目标所需 token。",
-        "why": "同损失所需 token 与硬件时间并不等价。",
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.12933",
-        "arxiv": "https://arxiv.org/abs/2612.12933"
       },
       {
         "id": "2612.15111",
@@ -453,38 +485,6 @@
         "arxiv": "https://arxiv.org/abs/2612.24932"
       },
       {
-        "id": "2612.21000",
-        "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
-        "authors": "Haojian Huang、Chenxu Zhang 等",
-        "topics": [
-          "机器人",
-          "上下文模仿"
-        ],
-        "explainer": "I-WAM 从单段人类视频提取手与物体位置、手部开合和相对运动等结构化表示，驱动机器人模仿。部署不更新权重，但训练仍用了配对视频和平台后训练。",
-        "why": "应区分测试时不更新和训练时不需要配对数据。",
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.21000",
-        "arxiv": "https://arxiv.org/abs/2612.21000"
-      },
-      {
-        "id": "2612.24195",
-        "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
-        "authors": "Taraneh Aminosharieh Najafi、David Atienza 等",
-        "topics": [
-          "视觉压缩",
-          "人体重建"
-        ],
-        "explainer": "UniBody 把躯干和双手的估计并入同一解码器，用低分辨率手部裁剪和无标签图像蒸馏减少视觉 token。作者分别测单人和多人场景的吞吐与精度。",
-        "why": "模型加速应分开报告人数、手部精度和 GPU 能耗。",
-        "priority": null,
-        "project": null,
-        "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.24195",
-        "arxiv": "https://arxiv.org/abs/2612.24195"
-      },
-      {
         "id": "2612.25075",
         "title": "Theta: A Foundation Model of Neural Networks",
         "authors": "Damian Falk、David Jin 等",
@@ -501,20 +501,20 @@
         "arxiv": "https://arxiv.org/abs/2612.25075"
       },
       {
-        "id": "2612.25078",
-        "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-        "authors": "John D. Kelleher",
+        "id": "2612.21000",
+        "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+        "authors": "Haojian Huang、Chenxu Zhang 等",
         "topics": [
-          "推理服务",
-          "延迟估计"
+          "机器人",
+          "上下文模仿"
         ],
-        "explainer": "论文用硬件规格给出每输出 token 耗时的理论界限，再学习修正项。只用公共基准训练时，修正在作者自测数据上常高估延迟；用目标 GPU 上一次短测量重新标定后，所测 NVIDIA 盲测批次的中位误差都低于 7%，AMD MI350X 的结果为 21.7%–23.3%。",
-        "why": "外推到新硬件和配置时，应单独验证；每输出 token 耗时并不等于首 token 或整次请求耗时。",
+        "explainer": "I-WAM 从单段人类视频提取手与物体位置、手部开合和相对运动等结构化表示，驱动机器人模仿。部署不更新权重，但训练仍用了配对视频和平台后训练。",
+        "why": "应区分测试时不更新和训练时不需要配对数据。",
         "priority": null,
         "project": null,
         "github": null,
-        "huggingface": "https://huggingface.co/papers/2612.25078",
-        "arxiv": "https://arxiv.org/abs/2612.25078"
+        "huggingface": "https://huggingface.co/papers/2612.21000",
+        "arxiv": "https://arxiv.org/abs/2612.21000"
       },
       {
         "id": "2612.18018",
@@ -547,6 +547,54 @@
         "github": "https://github.com/lhyfst/CutTex",
         "huggingface": "https://huggingface.co/papers/2612.07945",
         "arxiv": "https://arxiv.org/abs/2612.07945"
+      },
+      {
+        "id": "2612.24195",
+        "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+        "authors": "Taraneh Aminosharieh Najafi、David Atienza 等",
+        "topics": [
+          "视觉压缩",
+          "人体重建"
+        ],
+        "explainer": "UniBody 把躯干和双手的估计并入同一解码器，用低分辨率手部裁剪和无标签图像蒸馏减少视觉 token。作者分别测单人和多人场景的吞吐与精度。",
+        "why": "模型加速应分开报告人数、手部精度和 GPU 能耗。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24195",
+        "arxiv": "https://arxiv.org/abs/2612.24195"
+      },
+      {
+        "id": "2612.25078",
+        "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+        "authors": "John D. Kelleher",
+        "topics": [
+          "推理服务",
+          "延迟估计"
+        ],
+        "explainer": "论文用硬件规格给出每输出 token 耗时的理论界限，再学习修正项。只用公共基准训练时，修正在作者自测数据上常高估延迟；用目标 GPU 上一次短测量重新标定后，所测 NVIDIA 盲测批次的中位误差都低于 7%，AMD MI350X 的结果为 21.7%–23.3%。",
+        "why": "外推到新硬件和配置时，应单独验证；每输出 token 耗时并不等于首 token 或整次请求耗时。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25078",
+        "arxiv": "https://arxiv.org/abs/2612.25078"
+      },
+      {
+        "id": "2612.19799",
+        "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+        "authors": "Denys Iliash、Weikun Peng 等",
+        "topics": [
+          "机器人",
+          "灵巧操作"
+        ],
+        "explainer": "FullDexArt 联合规划全身动作和手部抓取，处理带活动部件的物体，并用仿真生成用于训练的交互轨迹。论文比较了 ParaHome 上的仿真重放，并展示了将抓取方案用于真机规划的例子。",
+        "why": "仿真重放成功率和真机执行成功率不应混用。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19799",
+        "arxiv": "https://arxiv.org/abs/2612.19799"
       },
       {
         "id": "2612.24482",
