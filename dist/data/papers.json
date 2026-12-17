@@ -2,7 +2,7 @@
   {
     "date": "2026-12-17",
     "title": "12 月 17 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 7 篇。重点看视觉 Agent 能否主动获取证据、达到目标后能否保持成果，以及循环计算与生成更长推理文本的区别。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 22 篇。重点看视觉 Agent 如何主动取证、运行框架如何在多目标下自演化、快速 GUI 决策如何验收，以及流式视频的历史与实时证据如何配合。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.26079",
@@ -21,6 +21,38 @@
         "arxiv": "https://arxiv.org/abs/2612.26079"
       },
       {
+        "id": "2612.25663",
+        "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+        "authors": "Chengzhi Liu、Zhuo Liu 等",
+        "topics": [
+          "Agent 自演化",
+          "多目标优化"
+        ],
+        "explainer": "NavRSI 在不改模型权重的条件下搜索 Agent 运行框架，同时比较任务效用、安全性、token 和工具调用。它沿当前帕累托前沿找薄弱项与缺少的折中方案，并复用以往成败中提炼的技能。四个基准、五种骨干在匹配搜索 token 的对照下，作者报告综合评分与前沿覆盖改善。",
+        "why": "同时报告各目标和搜索成本。某个总分变高，不等于所有指标都变好。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25663",
+        "arxiv": "https://arxiv.org/abs/2612.25663"
+      },
+      {
+        "id": "2612.26255",
+        "title": "JevAgent: Bringing Decision Models into Agent Systems",
+        "authors": "Tao Zhang、Ziqi Zhang 等",
+        "topics": [
+          "GUI Agent",
+          "快速决策"
+        ],
+        "explainer": "JevAgent 用线性决策头在一次前向计算中选下一步动作，不先生成思考文本。训练先用专家的单步决定，再用任务级反馈调整长程序列。作者分别在 AndroidControl 测单步准确率、在 AndroidWorld 测任务成功率。",
+        "why": "可对照直接决策、额外推理和低置信度升级，比较动作延迟与独立验收的最终结果。",
+        "priority": 3,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26255",
+        "arxiv": "https://arxiv.org/abs/2612.26255"
+      },
+      {
         "id": "2612.19947",
         "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
         "authors": "Quan Xue、Weikang Guo 等",
@@ -30,11 +62,123 @@
         ],
         "explainer": "论文关闭模拟器一达到目标就自动结束的机制。在 Meta-World MT50 的标准时限内，SmolVLA 有 52.6% 的回合曾达标，但到结尾仍达标的只有 26.8%。作者用冻结策略的隐藏状态预判短时保持后能否维持目标，再校准何时停止。",
         "why": "首次达标、停止后仍达标和提前停错是三项不同指标。对 GUI 也可分别看点击后提示与独立读取的最终保存状态。",
-        "priority": 2,
+        "priority": 4,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.19947",
         "arxiv": "https://arxiv.org/abs/2612.19947"
+      },
+      {
+        "id": "2612.26075",
+        "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+        "authors": "Junwei Chen、Jinrui Zhang 等",
+        "topics": [
+          "流式视频",
+          "在策略蒸馏"
+        ],
+        "explainer": "StreamDuo 用两种教师输入：历史教师读片段摘要，实时教师看近期原始帧；按证据来源将两者蒸馏给同一学生。在固定记忆设置下，作者用 OVO-Bench 和 StreamingBench 比较近帧、记忆与在线 Agent 基线。",
+        "why": "按历史召回与即时感知分题，并计入摘要的生成和维护成本。",
+        "priority": 5,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26075",
+        "arxiv": "https://arxiv.org/abs/2612.26075"
+      },
+      {
+        "id": "2612.23105",
+        "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+        "authors": "Shuai Liu、Jiawei Gu 等",
+        "topics": [
+          "具身 Agent",
+          "上下文交接"
+        ],
+        "explainer": "论文在六类动作模型、三个基准中控制比较规划器传给执行器的信息。结果提示：执行器已能看到的细节通常不带来增益；看不到且训练时学会使用的信息才更有价值。额外文本能被编码，也不保证动作因此更好。",
+        "why": "可分别传目标约束、缺失证据和重复描述，匹配训练与部署的输入，单独核验执行结果。",
+        "priority": 6,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.23105",
+        "arxiv": "https://arxiv.org/abs/2612.23105"
+      },
+      {
+        "id": "2612.11568",
+        "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+        "authors": "Yang Liu、Bo Wang 等",
+        "topics": [
+          "人机协作",
+          "多轮交互"
+        ],
+        "explainer": "作者用 40,375 个真实对话轮次预测用户下一条回复首先关注哪里。对于关注点在原回复中部的轮次，所测模型的首选命中均低于 46%。受控实验中，把准确定位的内容前置可减少交互，但前置并不对所有任务都奏效。",
+        "why": "当用户需要完整草稿或代码时，别用摘要替代交付物；重点前置和内容覆盖可以分别评估。",
+        "priority": 7,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11568",
+        "arxiv": "https://arxiv.org/abs/2612.11568"
+      },
+      {
+        "id": "2612.26190",
+        "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+        "authors": "Seohyun Lee、Dohwan Ko 等",
+        "topics": [
+          "视频理解",
+          "数据 Agent"
+        ],
+        "explainer": "VideoFoundry 让收集与标注 Agent 根据评估反馈调整搜索词和标注策略。作者用两种视频骨干、六个基准对照固定数据池或固定标注策略。",
+        "why": "要用独立留出集确认改进不是对目标基准的适配，并检查视频来源和标注质量。",
+        "priority": 8,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26190",
+        "arxiv": "https://arxiv.org/abs/2612.26190"
+      },
+      {
+        "id": "2612.26709",
+        "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+        "authors": "Yaqi Zhao、Zeyue Tian 等",
+        "topics": [
+          "Agent",
+          "交互世界"
+        ],
+        "explainer": "AuraWorld 用可执行程序描述场景，Agent 检查渲染结果并修正训练对，再迭代适配该世界的渲染器。",
+        "why": "控制指令是否执行和画面外观是否连贯应分别验证。",
+        "priority": 9,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26709",
+        "arxiv": "https://arxiv.org/abs/2612.26709"
+      },
+      {
+        "id": "2612.25958",
+        "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+        "authors": "Lionel Deng、Muyuan Lin 等",
+        "topics": [
+          "视频生成",
+          "多模态编辑"
+        ],
+        "explainer": "PixVerse-Omni 在单一模型中接受文字、图像和其他媒体参考，支持生成及编辑，技术报告展示长视频和音画控制，并提交物理与因果评测。",
+        "why": "按镜头分别检查指令、角色一致性及音画同步。",
+        "priority": 10,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25958",
+        "arxiv": "https://arxiv.org/abs/2612.25958"
+      },
+      {
+        "id": "2612.10899",
+        "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+        "authors": "Yongsen Mao、Zhiyang Dou 等",
+        "topics": [
+          "多 Agent",
+          "三维重建"
+        ],
+        "explainer": "Mathes 让子 Agent 组合三维工具、检查中间结果，再将证据交给主 Agent；过去的修复经验被整理成可复用建议。",
+        "why": "可以检查并行分工是否减少冗余调用，以及证据是否真正保留在最终重建里。",
+        "priority": 11,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.10899",
+        "arxiv": "https://arxiv.org/abs/2612.10899"
       },
       {
         "id": "2612.25599",
@@ -46,7 +190,7 @@
         ],
         "explainer": "作者逐轮分析共享 Transformer 块的输出。较晚的循环更多是提高已有首选 token 的概率，而非更换首选。在匹配计算的实验中，延长思考文本比增加循环取得更高准确率；当输出长度受限时，循环仍有帮助。",
         "why": "不能把一个循环当成一个推理步骤；应在同预算下分别比较循环深度、输出长度和准确率。",
-        "priority": 3,
+        "priority": 12,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.25599",
@@ -62,7 +206,7 @@
         ],
         "explainer": "Sage-DexMan 在视频与机器人动作之间加入手物三维点运动和手部结构，让中间预测受相机投影与运动学约束。作者分别用 22 项仿真与六项真机操作任务评估。",
         "why": "可分别核验动作导致的手物运动和任务是否完成，而不是只评分视频像不像。",
-        "priority": 4,
+        "priority": 13,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.24998",
@@ -78,11 +222,107 @@
         ],
         "explainer": "Embodied-SafeWorld 用成对的安全与风险情境评估具身模型，分别考察行为建议与模拟执行。研究发现，满足运动约束并不等同于对场景中人员安全。",
         "why": "安全评估既要看是否避开风险，也要看对安全任务是否仍能正常完成。",
-        "priority": 5,
+        "priority": 14,
         "project": null,
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.21936",
         "arxiv": "https://arxiv.org/abs/2612.21936"
+      },
+      {
+        "id": "2612.21769",
+        "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+        "authors": "Joowon Kim、Jung Hyun Lee 等",
+        "topics": [
+          "图像生成",
+          "向量量化"
+        ],
+        "explainer": "PPVQ 用重建损失向全部量化码传递学习信号，替代传统辅助损失，在图像重建及自回归生成上比较。",
+        "why": "重建指标与下游生成质量要分别报告。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21769",
+        "arxiv": "https://arxiv.org/abs/2612.21769"
+      },
+      {
+        "id": "2612.23913",
+        "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+        "authors": "Ziyu Shan、Xiao Ma 等",
+        "topics": [
+          "机器人",
+          "潜空间控制"
+        ],
+        "explainer": "Cosmos-Latent-Policy 从冻结视频模型取得语义和运动表征，动作模块直接读这些表征，运行时不生成未来视频。论文比较仿真及所测实体操作任务。",
+        "why": "按相同任务成功率比较动作生成成本，而非仅比较解码速度。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.23913",
+        "arxiv": "https://arxiv.org/abs/2612.23913"
+      },
+      {
+        "id": "2612.22300",
+        "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+        "authors": "Tao Cheng、Xingxuan Li 等",
+        "topics": [
+          "三维重建",
+          "多传感器"
+        ],
+        "explainer": "PoseSpecGS 用共享的高斯表征和模态响应算子生成不同传感器视图，并联合校正相机位姿。",
+        "why": "宜把位姿误差与渲染误差单独评估。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.22300",
+        "arxiv": "https://arxiv.org/abs/2612.22300"
+      },
+      {
+        "id": "2612.27231",
+        "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+        "authors": "Shilong Zhang、Shoufa Chen 等",
+        "topics": [
+          "生成模型",
+          "潜变量"
+        ],
+        "explainer": "NoLA 用语义去噪模块将带噪 VAE 潜变量对齐到预训练特征，测试图像、视频与语音。",
+        "why": "是否更易生成和是否保留原始细节是两个问题。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27231",
+        "arxiv": "https://arxiv.org/abs/2612.27231"
+      },
+      {
+        "id": "2612.27215",
+        "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+        "authors": "Chao Liu、Ying Shen 等",
+        "topics": [
+          "视频生成",
+          "蒸馏"
+        ],
+        "explainer": "Causal PDD 结合因果与双向教师指导少步视频生成，学习压缩并检索较旧的缓存。",
+        "why": "可分别测生成吞吐和回到旧视角时的细节一致性。",
+        "priority": null,
+        "project": "https://research.nvidia.com/labs/genair/causal-pdd",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27215",
+        "arxiv": "https://arxiv.org/abs/2612.27215"
+      },
+      {
+        "id": "2612.25838",
+        "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+        "authors": "Arjhun Swaminathan、Alex Kreischer 等",
+        "topics": [
+          "AI 治理",
+          "审计"
+        ],
+        "explainer": "论文以理论模型分析训练算力与风险评估都不完整时，许可证制度如何设计审计。",
+        "why": "结果依赖建模假设，不是对现行法规的合规指南。",
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25838",
+        "arxiv": "https://arxiv.org/abs/2612.25838"
       },
       {
         "id": "2612.00919",
