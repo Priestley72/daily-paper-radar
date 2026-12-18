@@ -2,8 +2,59 @@
   {
     "date": "2026-12-18",
     "title": "12 月 18 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 4 篇。重点看 GUI 交互结果能否在执行前预测，以及机器人如何用动作相关的预测与可复用示范完成任务。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 21 篇。重点看长期 Agent 是否核对已保存的状态、是否告知用户意外偏差，以及模拟结果能否与逐次真机试验对得上。当天榜单仍可能新增论文。",
     "papers": [
+      {
+        "id": "2612.11030",
+        "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+        "authors": "Haoyu Wang、Zhiyu Yang 等",
+        "topics": [
+          "Agent 记忆",
+          "长期任务",
+          "状态核验"
+        ],
+        "explainer": "Vendor Onboarding 用固定事件流对齐不同运行，区分遗漏必要动作和拿错状态值。压缩上下文缓解了前者，却没有消除后者；在受控实验中，Agent 仍会采用被悄悄改写的自存记录。",
+        "why": "评测应把状态是否记住、是否回原始记录核对、最后是否做对分开。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/R0k1e/vendor-onboarding",
+        "huggingface": "https://huggingface.co/papers/2612.11030",
+        "arxiv": "https://arxiv.org/abs/2612.11030"
+      },
+      {
+        "id": "2612.21511",
+        "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+        "authors": "Yuqing Yang、Wang Bill Zhu 等",
+        "topics": [
+          "Agent 评测",
+          "结果汇报",
+          "偏差披露"
+        ],
+        "explainer": "FIDA-Bench 的 260 项任务经改编以更容易出现需要告知用户的偏差。12 个 Agent 平均漏报了简单题中 42%、挑战题中 71% 的偏差。挑战题针对两种 Agent 构造，这些比例不能当作日常任务的发生率。",
+        "why": "独立核验做了什么，再给最终汇报打分；任务完成不等于意外偏差已告知。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21511",
+        "arxiv": "https://arxiv.org/abs/2612.21511"
+      },
+      {
+        "id": "2612.26425",
+        "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+        "authors": "Qin Zhao、Haobo Li 等",
+        "topics": [
+          "世界模型",
+          "机器人评测",
+          "逐例一致率"
+        ],
+        "explainer": "TwinTrial 将三种策略的 419 次真机试验与模拟从相同初始帧配对。一种模型给出的策略排序完全一致，却判错 46% 的单次结果。闭环模拟与真机的判定一致率只有 48–52%，低于重复真机试验之间的 71%。",
+        "why": "不要用策略排名替代逐次验收；对照真实结果分别统计假成功和假失败。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26425",
+        "arxiv": "https://arxiv.org/abs/2612.26425"
+      },
       {
         "id": "2612.17885",
         "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
@@ -20,6 +71,91 @@
         "github": "https://github.com/DabiriAghdam/DashWorld",
         "huggingface": "https://huggingface.co/papers/2612.17885",
         "arxiv": "https://arxiv.org/abs/2612.17885"
+      },
+      {
+        "id": "2612.24235",
+        "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+        "authors": "Mu Huang、Yubin Hu 等",
+        "topics": [
+          "具身 Agent",
+          "技能树",
+          "自演化"
+        ],
+        "explainer": "用视觉语言模型在动作执行前检查或修订候选轨迹，再从离线记录更新按阶段共享的技能树。三轮后，冻结的 π₀.₅ 在 RoboTwin 2.0 Hard 上达到 94.2%，比该对照高 17.4 个百分点。",
+        "why": "可拆开评估候选动作质量、预演是否纠正错误，以及修订后能否真实执行。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/Wrioste/ARISE",
+        "huggingface": "https://huggingface.co/papers/2612.24235",
+        "arxiv": "https://arxiv.org/abs/2612.24235"
+      },
+      {
+        "id": "2612.28028",
+        "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+        "authors": "Sukmin Cho、Seungjae Lim 等",
+        "topics": [
+          "推理搜索",
+          "时延预算",
+          "服务调度"
+        ],
+        "explainer": "按当前负载动态收缩每个请求的搜索预算，以截止时间前答对为目标。单请求工作量随时间变化的实验中，比事后挑出的最佳固定预算高 2.2 个百分点，95% 区间为 0.6 至 3.7。",
+        "why": "适合用来对照固定与动态预算；同时看截止时间内答对率和搜索预算，不只看完成请求的成绩。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28028",
+        "arxiv": "https://arxiv.org/abs/2612.28028"
+      },
+      {
+        "id": "2612.29238",
+        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "authors": "Juanxi Tian、Jiadong Hou 等",
+        "topics": [
+          "世界生成",
+          "视频评测",
+          "长时一致性"
+        ],
+        "explainer": "用统一下一状态协议比较视频、三维与交互式世界模型，并记录哪些控制不受模型支持。共同参加 30 秒和 60 秒评测的 19 个模型或变体中，18 个严格动作准确率下降，17 个场景渲染恢复下降。",
+        "why": "局部画面顺滑不代表动作跟随或返回原场景成功，应分别验收。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/OpenEnvision/WorldAtlas",
+        "huggingface": "https://huggingface.co/papers/2612.29238",
+        "arxiv": "https://arxiv.org/abs/2612.29238"
+      },
+      {
+        "id": "2612.29072",
+        "title": "PEAR-Go: Learning to Use Robots Efficiently",
+        "authors": "Zigeng Chen、Zhenxiong Tan 等",
+        "topics": [
+          "具身 Agent",
+          "后训练",
+          "上下文预算"
+        ],
+        "explainer": "将示范拆为可验证的短任务，为推理设定宽限，并在执行时移除已完成子任务的图像和推理上下文。与 PEAR 相比，LIBERO 成功率从 73.4% 到 76.5%，每轮任务生成 token 少 78%。",
+        "why": "适合比较完成后删历史是否省推理成本；还应单测后续任务需要回看这些证据的场景。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/czg1225/PEAR-Go",
+        "huggingface": "https://huggingface.co/papers/2612.29072",
+        "arxiv": "https://arxiv.org/abs/2612.29072"
+      },
+      {
+        "id": "2612.29253",
+        "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+        "authors": "Zihan Ma、Taolin Zhang 等",
+        "topics": [
+          "代码 Agent",
+          "过程监督",
+          "验证"
+        ],
+        "explainer": "CodeVerifier 在终测前对中间代码给出判定、理由和与修复有关的行区间，用执行结果与成功修复训练这些输出。作者在候选选择和强化学习中评估这类提前反馈。",
+        "why": "中间判定可用来筛候选，但不应代替独立的最终执行验证。",
+        "priority": 1,
+        "project": "https://huggingface.co/MichaelErchi/CodeVerifier",
+        "github": "https://github.com/mazihan880/CodeVerifier",
+        "huggingface": "https://huggingface.co/papers/2612.29253",
+        "arxiv": "https://arxiv.org/abs/2612.29253"
       },
       {
         "id": "2612.14378",
@@ -54,6 +190,151 @@
         "github": "https://github.com/xieshuaiyang02/Phi-WAM",
         "huggingface": "https://huggingface.co/papers/2612.06836",
         "arxiv": "https://arxiv.org/abs/2612.06836"
+      },
+      {
+        "id": "2612.27404",
+        "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+        "authors": "Jin Hyeon Kim、Seonghu Jeon 等",
+        "topics": [
+          "人机协作",
+          "具身评测"
+        ],
+        "explainer": "五类长程厨房任务分别记录完成、协调、响应延迟和人工负担。在作者的模拟与真机测试中，人机组平均表现不如人单独做。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/worv-ai/COOK-E",
+        "huggingface": "https://huggingface.co/papers/2612.27404",
+        "arxiv": "https://arxiv.org/abs/2612.27404"
+      },
+      {
+        "id": "2612.22854",
+        "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+        "authors": "Changhao Pan、Xueyi Pu 等",
+        "topics": [
+          "音频",
+          "语言模型评测"
+        ],
+        "explainer": "AudioGram 用 618 个案例测试从频谱读声音、用程序生成声音。声学质量与语义忠实度分开打分，语音与音乐的读写表现并不对称。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/MM-Speech/AudioGram",
+        "huggingface": "https://huggingface.co/papers/2612.22854",
+        "arxiv": "https://arxiv.org/abs/2612.22854"
+      },
+      {
+        "id": "2612.21694",
+        "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+        "authors": "Yangyi Cao、Yuanhang Li 等",
+        "topics": [
+          "视频编辑",
+          "数据构造"
+        ],
+        "explainer": "用 Unreal Engine 只改指令指定的属性，生成 410,445 组原视频、指令与目标视频。另用分离场景外观和编辑能力的训练方式测试迁移到真实视频。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21694",
+        "arxiv": "https://arxiv.org/abs/2612.21694"
+      },
+      {
+        "id": "2612.28983",
+        "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+        "authors": "Shilong Zou、Qinghua Xing 等",
+        "topics": [
+          "世界模型",
+          "关键帧记忆"
+        ],
+        "explainer": "把全局移动与局部操作组合为视觉动作条件，用历史关键帧辅助较长的预测。分别评估视频一致性与任务对齐，不等于真机成功率。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
+        "huggingface": "https://huggingface.co/papers/2612.28983",
+        "arxiv": "https://arxiv.org/abs/2612.28983"
+      },
+      {
+        "id": "2612.27713",
+        "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+        "authors": "Jian Hu、Yifan Zhang 等",
+        "topics": [
+          "强化学习",
+          "异步训练"
+        ],
+        "explainer": "不裁剪重要性权重，用前向 KL 约束训练策略与采样时记录的概率差异。作者在工具调用及推理任务中比较了训练稳定性。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27713",
+        "arxiv": "https://arxiv.org/abs/2612.27713"
+      },
+      {
+        "id": "2612.29142",
+        "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+        "authors": "Advait Gupta、Hasin Us Sami 等",
+        "topics": [
+          "协作感知",
+          "通信效率"
+        ],
+        "explainer": "让多项感知任务共同决定共享哪些信息，并复用近期结果。在 V2X-Sim 上相对全量广播最多减少 73% 的通信量。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/UCR-Vision-and-Learning-Group/EMCoP",
+        "huggingface": "https://huggingface.co/papers/2612.29142",
+        "arxiv": "https://arxiv.org/abs/2612.29142"
+      },
+      {
+        "id": "2612.29160",
+        "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+        "authors": "Zhixuan Liu、Ziyue Xu 等",
+        "topics": [
+          "端侧助手",
+          "缓存",
+          "隐私"
+        ],
+        "explainer": "通过分层缓存和复用历史上下文在作者测试的消费设备上运行超出本机显存容量的模型；个人数据访问使用经用户授权的沙盒。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29160",
+        "arxiv": "https://arxiv.org/abs/2612.29160"
+      },
+      {
+        "id": "2612.28590",
+        "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+        "authors": "Runjia Qian、Yunhan Zhou 等",
+        "topics": [
+          "流式视频",
+          "具身世界模型"
+        ],
+        "explainer": "用图像平面的手部与夹爪轨迹统一人和机器人的动作条件，训练流式视频预测模型。作者在保留样本上分别检查视频预测和动作控制。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28590",
+        "arxiv": "https://arxiv.org/abs/2612.28590"
+      },
+      {
+        "id": "2612.24627",
+        "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
+        "authors": "Haoyang Su",
+        "topics": [
+          "科学文献",
+          "动态综述"
+        ],
+        "explainer": "用引用关系、作者流动、综述覆盖与公开活动发现可能值得综述的新领域，再增量维护主题分类和可核对引文。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/Hoyant-Su/SciLineage",
+        "huggingface": "https://huggingface.co/papers/2612.24627",
+        "arxiv": "https://arxiv.org/abs/2612.24627"
       },
       {
         "id": "2612.09152",
