@@ -2,7 +2,7 @@
   {
     "date": "2026-12-18",
     "title": "12 月 18 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 41 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 46 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.28044",
@@ -122,6 +122,40 @@
         "github": "https://github.com/DabiriAghdam/DashWorld",
         "huggingface": "https://huggingface.co/papers/2612.17885",
         "arxiv": "https://arxiv.org/abs/2612.17885"
+      },
+      {
+        "id": "2612.28870",
+        "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+        "authors": "Yuqun Wu、Vikram Voleti 等",
+        "topics": [
+          "世界模型",
+          "三维预测",
+          "具身视觉"
+        ],
+        "explainer": "从 RGB 图像预测未来的三维点轨迹、速度和碰撞，而不是生成像素。作者比较五种预训练编码器后发现，当前状态看得准不代表未来预测也准，并在真机绳索操作中评估了预测控制。",
+        "why": "可分别测表征能否读出当前状态、能否预测未来，以及是否真的改善闭环操作。",
+        "priority": 1,
+        "project": "https://phystate.github.io/",
+        "github": "https://github.com/yuqunw/PhyState",
+        "huggingface": "https://huggingface.co/papers/2612.28870",
+        "arxiv": "https://arxiv.org/abs/2612.28870"
+      },
+      {
+        "id": "2612.29449",
+        "title": "AMoMo: The Future as a Query for World Motion Models",
+        "authors": "Xiaoqian Liang、Hongyuan Chen 等",
+        "topics": [
+          "三维运动",
+          "多模态",
+          "具身视觉"
+        ],
+        "explainer": "从单张 RGB 图和指令读取预训练视频模型的特征，不生成未来视频，而是预测接触点和后续三维轨迹。七个测试集的平均绝对位移误差为 13.8 厘米，最强对照为 24.7 厘米。",
+        "why": "可分别测起点是否定位正确和接触后的轨迹是否准确；这不是机器人任务成功率。",
+        "priority": 1,
+        "project": "https://yubel426.github.io/AMoMo/",
+        "github": "https://github.com/Inception3D/aMoMo",
+        "huggingface": "https://huggingface.co/papers/2612.29449",
+        "arxiv": "https://arxiv.org/abs/2612.29449"
       },
       {
         "id": "2612.29408",
@@ -678,6 +712,55 @@
         "github": "https://github.com/YeyingLab/LoopHR",
         "huggingface": "https://huggingface.co/papers/2612.09152",
         "arxiv": "https://arxiv.org/abs/2612.09152"
+      },
+      {
+        "id": "2612.27545",
+        "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+        "authors": "Max Pagels",
+        "topics": [
+          "因果推断",
+          "表格模型"
+        ],
+        "explainer": "在同一个预训练表格模型中处理因果图发现、观测预测、干预和个体反事实。模型来自结构因果模型及公开数据预训练，不说明任意表格都足以识别因果。",
+        "why": null,
+        "priority": null,
+        "project": "https://www.liminalplanes.com/uloc",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27545",
+        "arxiv": "https://arxiv.org/abs/2612.27545"
+      },
+      {
+        "id": "2612.29437",
+        "title": "Joint Discrete Diffusion",
+        "authors": "Andreas Bjerregaard、Ole Winther",
+        "topics": [
+          "语言模型",
+          "离散扩散"
+        ],
+        "explainer": "在冻结的扩散模型上加轻量联合解码头，建模同一步并行生成的词元之间的依赖。作者在四个骨干上比较了缩减步数后的吞吐和质量。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/yhsure/joint-discrete-diffusion",
+        "huggingface": "https://huggingface.co/papers/2612.29437",
+        "arxiv": "https://arxiv.org/abs/2612.29437"
+      },
+      {
+        "id": "2612.23820",
+        "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+        "authors": "Jiuhong Xiao、Ning Zhang 等",
+        "topics": [
+          "遥感",
+          "热成像",
+          "定位评测"
+        ],
+        "explainer": "研究热成像与卫星图像匹配的可靠性，用历史飞行记录做回放评测，并区分被接受的匹配与不可靠结果。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.23820",
+        "arxiv": "https://arxiv.org/abs/2612.23820"
       }
     ]
   },
