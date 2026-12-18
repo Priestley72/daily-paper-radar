@@ -2,7 +2,7 @@
   {
     "date": "2026-12-18",
     "title": "12 月 18 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 48 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 54 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.28044",
@@ -71,6 +71,57 @@
         "github": "https://github.com/R0k1e/vendor-onboarding",
         "huggingface": "https://huggingface.co/papers/2612.11030",
         "arxiv": "https://arxiv.org/abs/2612.11030"
+      },
+      {
+        "id": "2612.25628",
+        "title": "FEAL: The First Exam for Agentic Laboratories",
+        "authors": "Renxiong Wang、Jingxuan Fan 等",
+        "topics": [
+          "科研 Agent",
+          "证据核验",
+          "安全评测"
+        ],
+        "explainer": "FEAL 用记录数据构建虚拟实验，评估 Agent 能否发现读数有问题并决定何时停止。在 90 个实验家族、每模型 2,317 个实例的测试中，GPT-6 Astra 实例通过率 79.7%，但在所有变体上都通过的实验家族只有 15 个。",
+        "why": "把单次成功、换条件后是否仍能成功，以及发现证据不足时是否停下分开评估。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25628",
+        "arxiv": "https://arxiv.org/abs/2612.25628"
+      },
+      {
+        "id": "2612.29393",
+        "title": "Benchmarking Embodied Fluid Intelligence",
+        "authors": "Boyang Deng、Carl Vondrick 等",
+        "topics": [
+          "视觉 Agent",
+          "交互评测",
+          "预算"
+        ],
+        "explainer": "Flint 的 283 个三维谜题只给第一人称视觉，目标需从环境中推断。Gemini 4 Neon 在每环境 500 美元上限下解出 98.1%，上限降到 20 美元时为 93.3%；人类测试者平均 92.9%。",
+        "why": "应连同推理预算报告结果，并区分观察到线索与正确解释线索；这些成绩不能外推到真实机器人。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29393",
+        "arxiv": "https://arxiv.org/abs/2612.29393"
+      },
+      {
+        "id": "2612.28528",
+        "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+        "authors": "Jin Li、Yijun Shen 等",
+        "topics": [
+          "世界模型",
+          "动作后果",
+          "具身规划"
+        ],
+        "explainer": "用带动作变化的数据和逆动力学监督，让表征区分同一状态下不同动作的后果。在相同数据预算、七项 Meta-World 任务的分布外目标上，平均成功率由 23.9% 到 45.4%，再到完整方法的 71.9%。",
+        "why": "可固定初始状态改变动作，检验模型预测的是动作后果，还是仅沿着示范续写。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28528",
+        "arxiv": "https://arxiv.org/abs/2612.28528"
       },
       {
         "id": "2612.28817",
@@ -409,6 +460,23 @@
         "github": "https://github.com/ShawnChenn/FaithProfileBench",
         "huggingface": "https://huggingface.co/papers/2612.28814",
         "arxiv": "https://arxiv.org/abs/2612.28814"
+      },
+      {
+        "id": "2612.28106",
+        "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+        "authors": "Harsh Pare、Naman Jain 等",
+        "topics": [
+          "语音 Agent",
+          "工具路由",
+          "多模态评测"
+        ],
+        "explainer": "从 570 通实际 AI 与人对话中构建 4,867 道基于音频片段的题目，涵盖意图、工具选择和何时接话。它测片段上的决策，不是整通电话的任务完成率。",
+        "why": "可用同一通话片段对比只看转写和同时听音频，分别测工具选择与接话时机。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28106",
+        "arxiv": "https://arxiv.org/abs/2612.28106"
       },
       {
         "id": "2612.29130",
@@ -795,6 +863,39 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.23820",
         "arxiv": "https://arxiv.org/abs/2612.23820"
+      },
+      {
+        "id": "2612.29445",
+        "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+        "authors": "Tahira Kazimi、Connor Dunlop 等",
+        "topics": [
+          "视频生成",
+          "物理一致性"
+        ],
+        "explainer": "将同一画面里并发的独立事件分别建模，减少把一个事件的效果错画到另一个物体上的情况。作者在单事件和多事件基准上评估物理合理性。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29445",
+        "arxiv": "https://arxiv.org/abs/2612.29445"
+      },
+      {
+        "id": "2612.29367",
+        "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+        "authors": "Shuhong Zheng、Sushant Veer 等",
+        "topics": [
+          "自动驾驶",
+          "世界模型",
+          "安全评测"
+        ],
+        "explainer": "用可控视频世界模型补充安全关键情景，再对驾驶策略做训练和评估。论文同时测离线与闭环基准，不代表已验证量产道路安全。",
+        "why": null,
+        "priority": null,
+        "project": "https://zsh2000.github.io/dangerworld/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29367",
+        "arxiv": "https://arxiv.org/abs/2612.29367"
       }
     ]
   },
