@@ -1,8 +1,82 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "12 月 18 日 Hugging Face 论文全榜",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 4 篇。重点看 GUI 交互结果能否在执行前预测，以及机器人如何用动作相关的预测与可复用示范完成任务。当天榜单仍可能新增论文。",
+    "papers": [
+      {
+        "id": "2612.17885",
+        "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+        "authors": "Amirhossein Dabiriaghdam、Amirhossein Abaskohi 等",
+        "topics": [
+          "GUI Agent",
+          "世界模型",
+          "交互评测"
+        ],
+        "explainer": "DashWorld 收录 188 个实际仪表盘实例，覆盖 6 类场景、12 种语言。五项任务考查识别、描述或生成交互结果，以及从状态变化反推操作。实验发现，给出候选结果时的识别，比只凭交互前状态预测更容易。",
+        "why": "可用同一条真实交互轨迹分别测下一状态预测、结果识别和实际执行；这项基准本身并未测 Agent 的端到端执行成功率。",
+        "priority": 1,
+        "project": "https://dashworldbench.github.io/",
+        "github": "https://github.com/DabiriAghdam/DashWorld",
+        "huggingface": "https://huggingface.co/papers/2612.17885",
+        "arxiv": "https://arxiv.org/abs/2612.17885"
+      },
+      {
+        "id": "2612.14378",
+        "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+        "authors": "Daoyuan Zhu、Jindou Jia 等",
+        "topics": [
+          "具身 Agent",
+          "技能复用",
+          "灵巧操作"
+        ],
+        "explainer": "将已有示范切成可组合的接触动作片段，由代码 Agent 检索、组合并补足缺失动作。作者在 50 次真机试验中报告 80% 成功率，对照为不使用这些片段的代码 Agent 18%、在同一数据上微调的 VLA 0%。",
+        "why": "可分别测片段是否找对、拼接后能否执行，以及真实任务是否完成；结果只适用于所测设置。",
+        "priority": 1,
+        "project": "https://jingliangli.com/DaP/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.14378",
+        "arxiv": "https://arxiv.org/abs/2612.14378"
+      },
+      {
+        "id": "2612.06836",
+        "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+        "authors": "Shuaiyang Xie、Jingyi Zhang 等",
+        "topics": [
+          "世界动作模型",
+          "具身 Agent",
+          "视觉语言操作"
+        ],
+        "explainer": "预测与下一段动作有关的潜在状态，不重建整张未来画面。控制仍以当前观测为主，只在预测与观测证据一致时引入预测。作者分别在 LIBERO、LIBERO-Plus Long 和真机操作上评估。",
+        "why": "适合比较只用当前观测、直接用预测、按证据选择预测三种方式；重点看遮挡或环境变化时的执行结果。",
+        "priority": 1,
+        "project": "https://phi-wam.netlify.app/",
+        "github": "https://github.com/xieshuaiyang02/Phi-WAM",
+        "huggingface": "https://huggingface.co/papers/2612.06836",
+        "arxiv": "https://arxiv.org/abs/2612.06836"
+      },
+      {
+        "id": "2612.09152",
+        "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+        "authors": "Yinhan Zhang、Yi He 等",
+        "topics": [
+          "图像生成",
+          "高分辨率"
+        ],
+        "explainer": "用低分辨率结果约束全局布局，把更多迭代留给纹理复杂的窗口。作者报告在 Aesthetic-4K 上用冻结的小模型得到更低的 Patch-FID，同时降低耗时和显存。",
+        "why": null,
+        "priority": null,
+        "project": "https://loophr.github.io/",
+        "github": "https://github.com/YeyingLab/LoopHR",
+        "huggingface": "https://huggingface.co/papers/2612.09152",
+        "arxiv": "https://arxiv.org/abs/2612.09152"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "title": "12 月 17 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 42 篇。重点看 Agent 如何在噪声反馈下验证自演化修改、视觉 Agent 如何从特权求解器学习多步预判，以及如何用更强基线验收开放式设计。当天榜单仍可能新增论文。",
+    "summary": "本期收录 Hugging Face 12 月 17 日归档页面的全部 46 篇。重点看 Agent 如何在噪声反馈下验证自演化修改、视觉 Agent 如何从特权求解器学习多步预判，以及如何用更强基线验收开放式设计。",
     "papers": [
       {
         "id": "2612.26079",
@@ -267,6 +341,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.23105",
         "arxiv": "https://arxiv.org/abs/2612.23105"
+      },
+      {
+        "id": "2612.06925",
+        "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
+        "authors": "Zhimin Chen、Rui Zhao 等",
+        "topics": [
+          "可控视频生成",
+          "多模态",
+          "三维几何"
+        ],
+        "explainer": "用粗略三维几何和实例身份，把未预对齐的外观参考分配给指定前景主体；背景参考和相机轨迹单独输入。同一个视频扩散模型联合学习参考分配与合成，无需先做中间关键帧。",
+        "why": "可分别验收主体外观绑定、运动轨迹、相机控制与背景一致性。",
+        "priority": 1,
+        "project": "https://jiayi-wu-leo.github.io/omnistage/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.06925",
+        "arxiv": "https://arxiv.org/abs/2612.06925"
       },
       {
         "id": "2612.07094",
@@ -684,6 +775,55 @@
         "github": "https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry",
         "huggingface": "https://huggingface.co/papers/2612.25854",
         "arxiv": "https://arxiv.org/abs/2612.25854"
+      },
+      {
+        "id": "2612.25719",
+        "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+        "authors": "Zeyu Zhang、Jia Li、Hao Tang",
+        "topics": [
+          "机器人",
+          "超声",
+          "主动感知"
+        ],
+        "explainer": "按下一次采集预期能降低多少定位误差来选视图，而不是只看图像对比度。与解剖图谱基线相比，优势随仿真评测协议而变；未做临床验证。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25719",
+        "arxiv": "https://arxiv.org/abs/2612.25719"
+      },
+      {
+        "id": "2612.26110",
+        "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
+        "authors": "Danshu Yan、Zhiguo Zhao",
+        "topics": [
+          "激光雷达",
+          "惯性里程计"
+        ],
+        "explainer": "用局部隧道轴区分约束方向，并过滤运动交通。在两个数据集的 17 条实际道路隧道序列上评估定位漂移。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/yandanshu/AA-LIO",
+        "huggingface": "https://huggingface.co/papers/2612.26110",
+        "arxiv": "https://arxiv.org/abs/2612.26110"
+      },
+      {
+        "id": "2612.26671",
+        "title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking",
+        "authors": "Mingyi Shi、Taku Komura",
+        "topics": [
+          "动作生成",
+          "物理仿真"
+        ],
+        "explainer": "把模拟身体的执行反馈传回动作生成器，与跟踪策略一起训练。作者报告在平地及测试的粗糙地形上均比先生成再跟踪的基线更少摔倒。",
+        "why": null,
+        "priority": null,
+        "project": "https://physicalizing.github.io/",
+        "github": "https://github.com/physicalizing/PMM",
+        "huggingface": "https://huggingface.co/papers/2612.26671",
+        "arxiv": "https://arxiv.org/abs/2612.26671"
       }
     ]
   },
