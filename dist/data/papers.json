@@ -2,8 +2,59 @@
   {
     "date": "2026-12-18",
     "title": "12 月 18 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 21 篇。重点看长期 Agent 是否核对已保存的状态、是否告知用户意外偏差，以及模拟结果能否与逐次真机试验对得上。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 41 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
     "papers": [
+      {
+        "id": "2612.28044",
+        "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+        "authors": "Yuchen Yan、Luhao Zhu 等",
+        "topics": [
+          "Agent 评测",
+          "断点恢复",
+          "轨迹"
+        ],
+        "explainer": "把任务、运行框架、环境和模型分开配置，并同步保存操作日志与文件快照，以便从同一进度分支或恢复。自建长程故障测试中，每请求注入 10% 故障时，恢复组完成率 75.6%，两种从头跑的基线是 33.3% 和 37.8%。",
+        "why": "可对比同一故障点下恢复和重跑的完成率与重复成本；最后还需独立验证文件状态。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28044",
+        "arxiv": "https://arxiv.org/abs/2612.28044"
+      },
+      {
+        "id": "2612.26210",
+        "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+        "authors": "Yiming Zhang、Yixiang Hu 等",
+        "topics": [
+          "视频空间理解",
+          "证据选择",
+          "视觉 token"
+        ],
+        "explainer": "先按问题选取少量视频帧，再重建相关的简化场景，渲染能看清空间关系的视角。在 ReVSI 与 MMSI-Video-Bench 上，作者报告比直接视频问答更准，端到端推理成本约为最佳直接问答帧率设置的三分之一。",
+        "why": "可控实验应分别测漏选证据、重建失真与读图失败，并把新视角渲染开销计入。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26210",
+        "arxiv": "https://arxiv.org/abs/2612.26210"
+      },
+      {
+        "id": "2612.29132",
+        "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+        "authors": "Yilong Xu、Zilin Wang 等",
+        "topics": [
+          "Agent 自演化",
+          "嵌套评测",
+          "留出验证"
+        ],
+        "explainer": "把修改 Agent 的内循环和修改改进方法的外循环分开，区分方法可见的反馈与封存的评测。作者的消融显示，一些修改只拟合了可见反馈，没能推广到留出任务。",
+        "why": "同一预算下把内外层成本分账，并保留从未参与筛选的测评。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29132",
+        "arxiv": "https://arxiv.org/abs/2612.29132"
+      },
       {
         "id": "2612.11030",
         "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
@@ -71,6 +122,106 @@
         "github": "https://github.com/DabiriAghdam/DashWorld",
         "huggingface": "https://huggingface.co/papers/2612.17885",
         "arxiv": "https://arxiv.org/abs/2612.17885"
+      },
+      {
+        "id": "2612.29408",
+        "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+        "authors": "Hanoona Rasheed、Mohammed Irfan Kurpath 等",
+        "topics": [
+          "Agent 协作",
+          "计算机视觉工程",
+          "评测"
+        ],
+        "explainer": "46 项应用级视觉任务对比模型独立完成与指导固定代码 Agent 两种设置，模型排名随角色改变。四个模型的均分从 68.9 到 69.5，论文表中报告平均 token 费用从 16.19 美元降至 6.59 美元。",
+        "why": "这不是同角色路由的纯干预；可补上同一分工串行执行的对照。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29408",
+        "arxiv": "https://arxiv.org/abs/2612.29408"
+      },
+      {
+        "id": "2612.29005",
+        "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+        "authors": "Yanbin Hao、Pengyu Liu 等",
+        "topics": [
+          "多模态 Agent",
+          "视频证据",
+          "运行框架"
+        ],
+        "explainer": "让 Agent 在双人互动长视频中主动寻找细微变化。单纯暴露更多模态信号没改善归因；共同修订观察准则和工具后，冻结框架在留出的模型家族上也有收益。",
+        "why": "先核对事件何时发生，再评估解释；对话录像中的行为不能直接证明内在感受。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29005",
+        "arxiv": "https://arxiv.org/abs/2612.29005"
+      },
+      {
+        "id": "2612.29446",
+        "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+        "authors": "Ritesh Thawkar、Sara Ghaboura 等",
+        "topics": [
+          "多模态自演化",
+          "证据监督"
+        ],
+        "explainer": "用冻结检测器支持问答目标，取代让解答模型以多数票给自己定答案。Qwen3.5-9B 在 11 个基准的均分由 75.58% 到 78.61%；题型不覆盖的 ChartQA 仅升 0.40 个百分点。",
+        "why": "评估自训练时，要分开看出题质量、证据支持和对未见题型的迁移。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29446",
+        "arxiv": "https://arxiv.org/abs/2612.29446"
+      },
+      {
+        "id": "2612.25928",
+        "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+        "authors": "Yangyifei Luo、Zhuoxiao Yang 等",
+        "topics": [
+          "科研 Agent",
+          "可复核性",
+          "多模态评分"
+        ],
+        "explainer": "20 项公开数据研究分别评估分析、图表与来源证据。模型对照的 160 次运行里，120 次得分至少 70，但只有 95 次还满足验证要求、达到严格通过。",
+        "why": "综合分数不能证明确实执行了验证；报告和来源对齐应单独评分。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25928",
+        "arxiv": "https://arxiv.org/abs/2612.25928"
+      },
+      {
+        "id": "2612.29037",
+        "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+        "authors": "Junhao Tan、Hejun Zhang 等",
+        "topics": [
+          "具身 Agent",
+          "动作预测",
+          "延迟"
+        ],
+        "explainer": "直接预测一段动作替代迭代去噪。Fast-WAM 的 RoboTwin 实验中，较十步基线平均成功率少不到 0.25 个百分点；作者报告动作模块加速 7.74–9.47 倍，而整套策略只加速 1.19–1.98 倍。",
+        "why": "模块加速和端到端速度须分开，再看闭环成功率是否保留。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29037",
+        "arxiv": "https://arxiv.org/abs/2612.29037"
+      },
+      {
+        "id": "2612.09051",
+        "title": "WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning",
+        "authors": "Yilin Liu、Niladri Shekhar Dutt 等",
+        "topics": [
+          "Agent 设计",
+          "物理验证"
+        ],
+        "explainer": "让模型提出木架设计，把接头与负载检查交给不可被模型改写的程序。在 150 个模拟承载场景中通过率 86.7%，同模型且 token 预算匹配的模拟器对照是 38.0%。",
+        "why": "开放式设计也可固定验收规则；模拟结果不是结构安全认证。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.09051",
+        "arxiv": "https://arxiv.org/abs/2612.09051"
       },
       {
         "id": "2612.24235",
@@ -190,6 +341,182 @@
         "github": "https://github.com/xieshuaiyang02/Phi-WAM",
         "huggingface": "https://huggingface.co/papers/2612.06836",
         "arxiv": "https://arxiv.org/abs/2612.06836"
+      },
+      {
+        "id": "2612.29130",
+        "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+        "authors": "Israel Ben David、Noam Issachar 等",
+        "topics": [
+          "立体视频",
+          "生成"
+        ],
+        "explainer": "从左眼视频的中间生成状态分出右眼视图，以深度保持共享区域一致，同时再生成新露出的区域。测试覆盖文本到立体视频与单目视频转换。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29130",
+        "arxiv": "https://arxiv.org/abs/2612.29130"
+      },
+      {
+        "id": "2612.21677",
+        "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+        "authors": "Yiyuan Yang、Guodong Long 等",
+        "topics": [
+          "视觉语言动作",
+          "表征"
+        ],
+        "explainer": "用动作嵌入监督视觉语言表征，并在动作生成时复用解码器。用仿真及真机测试初始状态和视角改变下的泛化。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21677",
+        "arxiv": "https://arxiv.org/abs/2612.21677"
+      },
+      {
+        "id": "2612.17766",
+        "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+        "authors": "Zeeshan Khan 等",
+        "topics": [
+          "机器人强化学习",
+          "探索"
+        ],
+        "explainer": "把探索集中在短时间段，并让相邻动作的扰动保持连贯。作者在三项仿真基准和真实机器人上评估。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.17766",
+        "arxiv": "https://arxiv.org/abs/2612.17766"
+      },
+      {
+        "id": "2612.29360",
+        "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+        "authors": "Geewook Kim、Sangdoo Yun",
+        "topics": [
+          "模型剪枝",
+          "上下文学习"
+        ],
+        "explainer": "用少量上下文示范测试删层后的能力，预测修复训练后的质量；视觉语言模型还比较视觉塔和语言塔怎样分配剪枝预算。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29360",
+        "arxiv": "https://arxiv.org/abs/2612.29360"
+      },
+      {
+        "id": "2612.29300",
+        "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+        "authors": "Adilet Metinov",
+        "topics": [
+          "模型安全",
+          "后门防御"
+        ],
+        "explainer": "研究指出，常规评测中看不出后门响应，并不代表模型已清除后门。防御验收应区分症状被压制和风险真正解除。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29300",
+        "arxiv": "https://arxiv.org/abs/2612.29300"
+      },
+      {
+        "id": "2612.23279",
+        "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+        "authors": "Kirill Borodin、Maxim Maslov 等",
+        "topics": [
+          "音频安全",
+          "深伪检测"
+        ],
+        "explainer": "比较语音深伪检测的前端、训练数据与增强，并发布跨语言测试。作者指出，未见过的生成器仍是难点。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.23279",
+        "arxiv": "https://arxiv.org/abs/2612.23279"
+      },
+      {
+        "id": "2612.28819",
+        "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+        "authors": "Ziwen Zhao、Haowei He 等",
+        "topics": [
+          "潜空间推理",
+          "蒸馏"
+        ],
+        "explainer": "把推理表示分解为主方向和正交子空间，用于约束潜空间蒸馏，并在两类模型的数学推理任务上测试。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/Newiz430/Geometric-Decomposition",
+        "huggingface": "https://huggingface.co/papers/2612.28819",
+        "arxiv": "https://arxiv.org/abs/2612.28819"
+      },
+      {
+        "id": "2612.27258",
+        "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+        "authors": "Akio Hayakawa、Masato Ishii 等",
+        "topics": [
+          "图像生成",
+          "版权保护"
+        ],
+        "explainer": "在生成早期用参考图做相似性检查，只重试不合格候选。评测把目标角色的检出率与对无关画面的影响分开。",
+        "why": null,
+        "priority": null,
+        "project": "https://ahykw.github.io/understudy/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27258",
+        "arxiv": "https://arxiv.org/abs/2612.27258"
+      },
+      {
+        "id": "2612.27478",
+        "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+        "authors": "Lehan Yang、Haitian Zheng 等",
+        "topics": [
+          "高分辨率生成",
+          "交互预览"
+        ],
+        "explainer": "先用低分辨率分支生成能看清构图的预览，再由精细分支补细节。作者分别比较预览与成图的一致性及采样速度。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27478",
+        "arxiv": "https://arxiv.org/abs/2612.27478"
+      },
+      {
+        "id": "2612.28238",
+        "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+        "authors": "Runyang You、Zhiyuan Liu 等",
+        "topics": [
+          "多教师蒸馏",
+          "动态深度"
+        ],
+        "explainer": "把多个专家的中间层预测蒸馏到学生，在学生轨迹上动态选择训练层。实验覆盖数学、代码与指令遵循。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28238",
+        "arxiv": "https://arxiv.org/abs/2612.28238"
+      },
+      {
+        "id": "2612.29327",
+        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+        "authors": "Sambal Shikhar、Lee Ming Xiang 等",
+        "topics": [
+          "测井",
+          "领域模型"
+        ],
+        "explainer": "把大型深度序列转成可复算的结构化特征，用专家审阅的测井题对照通用模型与领域后训练模型。",
+        "why": null,
+        "priority": null,
+        "project": "https://welllogbench.com/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29327",
+        "arxiv": "https://arxiv.org/abs/2612.29327"
       },
       {
         "id": "2612.27404",
