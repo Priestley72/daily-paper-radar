@@ -2,7 +2,7 @@
   {
     "date": "2026-12-18",
     "title": "12 月 18 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 54 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 57 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.28044",
@@ -54,6 +54,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.29132",
         "arxiv": "https://arxiv.org/abs/2612.29132"
+      },
+      {
+        "id": "2612.28290",
+        "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+        "authors": "Siqi Miao、Xuehan Xiong 等",
+        "topics": [
+          "搜索 Agent",
+          "自演化",
+          "证据保留"
+        ],
+        "explainer": "用当前搜索策略来判断新题难度，再生成下一轮训练题；奖励既看答案，也看报告和压缩后的上下文是否保留有证据支持的内容。在同一内部评测中，监督微调后为 46.8%，首轮强化学习后为 69.6%，刷新题目再训练后为 73.1%。",
+        "why": "可对照固定题库与策略引导出题；第二轮同时继续训练，不能把全部增益归于换题。",
+        "priority": 1,
+        "project": "https://cirrus-agents.github.io/",
+        "github": "https://github.com/cirrus-agents/cirrus-search",
+        "huggingface": "https://huggingface.co/papers/2612.28290",
+        "arxiv": "https://arxiv.org/abs/2612.28290"
       },
       {
         "id": "2612.11030",
@@ -479,6 +496,23 @@
         "arxiv": "https://arxiv.org/abs/2612.28106"
       },
       {
+        "id": "2612.22924",
+        "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+        "authors": "Khiem Vuong、Nikhil Keetha 等",
+        "topics": [
+          "视频生成",
+          "全景",
+          "三维一致性"
+        ],
+        "explainer": "用几张无序透视图生成相机可控的 360° 视频。点云渲染即使在视角转出原图范围后仍提供部分约束。蒸馏后的版本在单张 B200 上生成 1920×960 视频，论文报告最高 6.8 帧/秒。",
+        "why": "可分别测相机轨迹、看回原方向时的一致性，以及含预处理在内的完整耗时。",
+        "priority": 1,
+        "project": "https://facebookresearch.github.io/surround/",
+        "github": "https://github.com/facebookresearch/surround",
+        "huggingface": "https://huggingface.co/papers/2612.22924",
+        "arxiv": "https://arxiv.org/abs/2612.22924"
+      },
+      {
         "id": "2612.29130",
         "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
         "authors": "Israel Ben David、Noam Issachar 等",
@@ -896,6 +930,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.29367",
         "arxiv": "https://arxiv.org/abs/2612.29367"
+      },
+      {
+        "id": "2612.27739",
+        "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+        "authors": "Davi Bastos Costa、James Evans、Chenhao Tan",
+        "topics": [
+          "粒子物理",
+          "文献抽取"
+        ],
+        "explainer": "用 Agent 从 arXiv 高能物理唯象论文提取规范代数、物质场与文献链接，整理出 11,688 个理论条目。目录展示研究覆盖，不是这些理论的实验验证。",
+        "why": null,
+        "priority": null,
+        "project": "https://bsm-atlas.org/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27739",
+        "arxiv": "https://arxiv.org/abs/2612.27739"
       }
     ]
   },
