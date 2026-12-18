@@ -2,7 +2,7 @@
   {
     "date": "2026-12-18",
     "title": "12 月 18 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 46 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 48 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.28044",
@@ -71,6 +71,23 @@
         "github": "https://github.com/R0k1e/vendor-onboarding",
         "huggingface": "https://huggingface.co/papers/2612.11030",
         "arxiv": "https://arxiv.org/abs/2612.11030"
+      },
+      {
+        "id": "2612.28817",
+        "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "authors": "Haoyuan Chen、Shuo Liang 等",
+        "topics": [
+          "具身 Agent",
+          "任务执行",
+          "评测"
+        ],
+        "explainer": "在相同起点和成功条件下，为 48 项三维任务各配一条具体和一条抽象指令。高层控制轨道上，最佳 Agent 完成 44/96 个独立变体（45.8%），人类首次尝试为 846/960（88.1%）。底层控制轨道的 48/48 来自有特权状态的回放，不是自主 Agent 成绩。",
+        "why": "适合用配对试验区分理解抽象目标、通过探索补足信息和实际完成任务。",
+        "priority": 1,
+        "project": "https://www.cardinal-agi.com/benchmark/arc-agi-3d",
+        "github": "https://github.com/Tulirous/ARC-AGI-3D",
+        "huggingface": "https://huggingface.co/papers/2612.28817",
+        "arxiv": "https://arxiv.org/abs/2612.28817"
       },
       {
         "id": "2612.21511",
@@ -375,6 +392,23 @@
         "github": "https://github.com/xieshuaiyang02/Phi-WAM",
         "huggingface": "https://huggingface.co/papers/2612.06836",
         "arxiv": "https://arxiv.org/abs/2612.06836"
+      },
+      {
+        "id": "2612.28814",
+        "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+        "authors": "Xiao Chen、Xiangmeng Wang 等",
+        "topics": [
+          "Agent 记忆",
+          "用户画像",
+          "时间一致性"
+        ],
+        "explainer": "用 1,021 份画像和逐条证据标注，区分静态描述是否有据与兴趣变化的顺序是否正确。作者将同一用户的交互历史反向排列，检查生成的趋势描述是否随之改变。",
+        "why": "可用同一组事实、不同时间顺序检验记忆；推荐效果好不代表画像每条陈述都有证据。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/ShawnChenn/FaithProfileBench",
+        "huggingface": "https://huggingface.co/papers/2612.28814",
+        "arxiv": "https://arxiv.org/abs/2612.28814"
       },
       {
         "id": "2612.29130",
