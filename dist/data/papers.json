@@ -2,7 +2,7 @@
   {
     "date": "2026-12-17",
     "title": "12 月 17 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 41 篇。重点看 Agent 如何在噪声反馈下验证自演化修改、视觉 Agent 如何从特权求解器学习多步预判，以及如何用更强基线验收开放式设计。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 42 篇。重点看 Agent 如何在噪声反馈下验证自演化修改、视觉 Agent 如何从特权求解器学习多步预判，以及如何用更强基线验收开放式设计。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.26079",
@@ -667,6 +667,23 @@
         "github": "https://github.com/brownvc/R3GAN2",
         "huggingface": "https://huggingface.co/papers/2612.25388",
         "arxiv": "https://arxiv.org/abs/2612.25388"
+      },
+      {
+        "id": "2612.25854",
+        "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+        "authors": "Burc Gokden",
+        "topics": [
+          "注意力机制",
+          "张量几何",
+          "Lean"
+        ],
+        "explainer": "用张量几何分析查询 Gram 矩阵对下一词预测的局部影响。在 128 token 的测试前缀上，沿验证集选出的方向重算导数，在 70 个最终层注意力头上的平方导数能量保留率中位数为 87.21%；这不是生成准确率。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": "https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry",
+        "huggingface": "https://huggingface.co/papers/2612.25854",
+        "arxiv": "https://arxiv.org/abs/2612.25854"
       }
     ]
   },
