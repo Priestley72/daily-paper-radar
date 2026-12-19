@@ -2,7 +2,7 @@
   {
     "date": "2026-12-18",
     "title": "12 月 18 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 57 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 58 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.28044",
@@ -511,6 +511,23 @@
         "github": "https://github.com/facebookresearch/surround",
         "huggingface": "https://huggingface.co/papers/2612.22924",
         "arxiv": "https://arxiv.org/abs/2612.22924"
+      },
+      {
+        "id": "2612.23707",
+        "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+        "authors": "Mickel Liu、Arman Zharmagambetov 等",
+        "topics": [
+          "模型安全",
+          "多轮交互",
+          "评测"
+        ],
+        "explainer": "PARRY 研究如何提高模型在多轮对话中遵守安全边界的稳定性，并同时检查是否误拒正常请求。作者在三种 Qwen 模型上报告，所测多轮基准中的不安全响应减少，正常请求的回答率得以保持。",
+        "why": "适合把整段对话的安全一致性与正常请求的误拒率一起评估；单轮通过不代表多轮也通过。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.23707",
+        "arxiv": "https://arxiv.org/abs/2612.23707"
       },
       {
         "id": "2612.29130",
