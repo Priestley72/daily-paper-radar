@@ -2,8 +2,25 @@
   {
     "date": "2026-12-21",
     "title": "12 月 21 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 14 篇。重点看 Agent 运行框架怎样约束取消后的动作、如何从网页记录构建长程训练轨迹，以及视觉裁剪究竟何时补回有用细节。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 23 篇。重点看版本化记忆如何保留旧线索却使用当前事实、Agent 如何从单项通过走到完整验收，以及视觉裁剪和视频推理在哪些条件下才有效。当天榜单仍可能新增论文。",
     "papers": [
+      {
+        "id": "2612.30884",
+        "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+        "authors": "Ming Xu、Yiding Sun 等",
+        "topics": [
+          "Agent 记忆",
+          "版本追踪",
+          "在线评测"
+        ],
+        "explainer": "写入时区分新增和替换；旧账户仍可检索，但通过后继链接找到当前账户和有日期的证据。两周 A/B 测试每组审查 200 个回访账户，回复误把旧信息当现状的比例由 11.4% 降到 2.3%，满意比例由 64.2% 升到 72.8%。",
+        "why": "这是单个客服部署的结果；评测可分别验收旧线索能否找到、当前值是否正确、证据是否保留。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/shibing624/memhub",
+        "huggingface": "https://huggingface.co/papers/2612.30884",
+        "arxiv": "https://arxiv.org/abs/2612.30884"
+      },
       {
         "id": "2612.20556",
         "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
@@ -37,6 +54,23 @@
         "github": "https://github.com/TraceLite-AI/TwinEnv-Bench",
         "huggingface": "https://huggingface.co/papers/2612.28863",
         "arxiv": "https://arxiv.org/abs/2612.28863"
+      },
+      {
+        "id": "2612.31262",
+        "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+        "authors": "Shangxu Ren、Qiguang Chen 等",
+        "topics": [
+          "Agent 评测",
+          "硬件设计",
+          "独立验收"
+        ],
+        "explainer": "让 Agent 从头完成公开电路板的布局布线，同时验收可制造性、电气行为、三维装配和布局质量。16 个系统的试次总体成功率为 17.2%；通过二维制造规则检查的提交中，44.1% 仍未通过关键物理约束。",
+        "why": "把二维检查、物理约束和 Agent 自报结果分开记录，避免把单项通过当作整板通过。",
+        "priority": 1,
+        "project": "https://evolvent.co/en/blog/primepcb",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31262",
+        "arxiv": "https://arxiv.org/abs/2612.31262"
       },
       {
         "id": "2612.29491",
@@ -73,6 +107,40 @@
         "arxiv": "https://arxiv.org/abs/2612.12272"
       },
       {
+        "id": "2612.19990",
+        "title": "Can Video Generation Models Really Learn to Reason?",
+        "authors": "Jingqi Tong、Hangcheng Li 等",
+        "topics": [
+          "视觉推理",
+          "视频生成",
+          "泛化评测"
+        ],
+        "explainer": "VideoGym 对生成视频逐帧验收，覆盖七种泛化层级。所测模型后训练后能做熟悉任务，但遇到未见任务或组合规则时得分接近零，即使单条规则能各自完成。",
+        "why": "区分画面生成质量与规则执行；这不是所有视频模型在所有训练方式下的能力上限。",
+        "priority": 1,
+        "project": "https://videogym.github.io/VideoGym/",
+        "github": "https://github.com/VideoGym/VideoGym",
+        "huggingface": "https://huggingface.co/papers/2612.19990",
+        "arxiv": "https://arxiv.org/abs/2612.19990"
+      },
+      {
+        "id": "2612.28879",
+        "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+        "authors": "Zidong Wang、Bolun Wang 等",
+        "topics": [
+          "具身 Agent",
+          "状态版本",
+          "动作回执"
+        ],
+        "explainer": "视觉语言模型生成可执行子目标；运行时在子目标结束或出现运动异常后返回新观测和结构化回执。记忆将三维锚点绑定到状态版本，场景变化后标记旧观测待刷新。9B 模型在 RoboDojo 成功率为 51.3%，随机化 RoboTwin 2.0 为 55.6%。",
+        "why": "基准成功率与实体双臂演示分开；可分别验收计划、动作回执和刷新后的状态。",
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28879",
+        "arxiv": "https://arxiv.org/abs/2612.28879"
+      },
+      {
         "id": "2612.10994",
         "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
         "authors": "Derek Li、Chen Zhong 等",
@@ -107,6 +175,23 @@
         "arxiv": "https://arxiv.org/abs/2612.19738"
       },
       {
+        "id": "2612.31059",
+        "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+        "authors": "Zikai Wang、Zhilu Zhang 等",
+        "topics": [
+          "Agent 闭环",
+          "世界模型",
+          "仿真验收"
+        ],
+        "explainer": "从操作视频构建可运行仿真，再执行原示范和额外探测任务，用视觉一致性、物理有效性和任务约束三类反馈修订模型与策略。论文在 Video2World 上报告 V2WScore 为 68.14。",
+        "why": "不仅验收原演示是否重现，还用新操作检查仿真中是否学到了正确的交互关系。",
+        "priority": 1,
+        "project": "https://execworld.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31059",
+        "arxiv": "https://arxiv.org/abs/2612.31059"
+      },
+      {
         "id": "2612.28220",
         "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
         "authors": "Ming Xu、Yiding Sun 等",
@@ -139,6 +224,57 @@
         "github": "https://github.com/ZYT-AIM/WorldWalker",
         "huggingface": "https://huggingface.co/papers/2612.30215",
         "arxiv": "https://arxiv.org/abs/2612.30215"
+      },
+      {
+        "id": "2612.13841",
+        "title": "Cloning Atari Worlds: Learning Games in the Weights",
+        "authors": "Zaishuo Xia、Shawheen Naderi 等",
+        "topics": [
+          "世界模型",
+          "长程验证",
+          "策略迁移"
+        ],
+        "explainer": "从交互数据学习 Atari 游戏模拟器，并在每一步把预测状态离散化。26 款游戏中，未用于世界模型训练的 Agent 产生 17,290 个完整回合；逐帧下一状态准确率为 99.999%，全程无误回合占 93.4%。",
+        "why": "近乎完美的单步分数仍不能代替完整回合验收；结果限于此类离散游戏状态。",
+        "priority": 2,
+        "project": "https://sailab.ai/cloning-atari-worlds/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.13841",
+        "arxiv": "https://arxiv.org/abs/2612.13841"
+      },
+      {
+        "id": "2612.30758",
+        "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+        "authors": "Pengfei Wang、Zhenwei Wang 等",
+        "topics": [
+          "三维重建",
+          "稀疏注意力",
+          "视觉计算"
+        ],
+        "explainer": "分层使用粗粒度、全局和几何感知稀疏注意力，深层根据中间的相机与深度预测选择跨视角三维邻居。论文报告 600 帧条件下比 VGGT 快 4.5 倍，并在其单 GPU 设置中扩展至 2,000 帧以上。",
+        "why": "稀疏的是深层注意力连接，不是对所有层的输入 token 做统一裁剪。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.30758",
+        "arxiv": "https://arxiv.org/abs/2612.30758"
+      },
+      {
+        "id": "2612.30465",
+        "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+        "authors": "Jinhua Zhang、Leheng Zhang 等",
+        "topics": [
+          "视觉 token",
+          "分层生成",
+          "自回归"
+        ],
+        "explainer": "在一维序列中组织全局与分尺度区域 token：先顺序生成全局信息，再并行生成同尺度区域。ImageNet 256×256 上，大模型在引导和后训练设置下用 19 个串行解码步骤取得 1.21 gFID。",
+        "why": "保留全部潜变量 token，减少的是串行解码深度，不能当成 token 裁剪或直接换算成延迟。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.30465",
+        "arxiv": "https://arxiv.org/abs/2612.30465"
       },
       {
         "id": "2612.27680",
@@ -222,6 +358,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.29867",
         "arxiv": "https://arxiv.org/abs/2612.29867"
+      },
+      {
+        "id": "2612.29558",
+        "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+        "authors": "Remy Sabathier、David Novotny 等",
+        "topics": [
+          "四维生成",
+          "三维动画"
+        ],
+        "explainer": "把静态形状与随视频变化的姿态分开建模，让同一个运动模型驱动网格和三维高斯；作者报告在 ActionBench 上端到端比 ActionMesh 快 11 倍。",
+        "why": null,
+        "priority": null,
+        "project": "https://actionmeshv2.rsabathier.com",
+        "github": "https://github.com/facebookresearch/actionmeshv2",
+        "huggingface": "https://huggingface.co/papers/2612.29558",
+        "arxiv": "https://arxiv.org/abs/2612.29558"
       },
       {
         "id": "2612.11317",
