@@ -2,7 +2,7 @@
   {
     "date": "2026-12-21",
     "title": "12 月 21 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 27 篇。重点看版本化记忆如何保留旧线索却使用当前事实、Agent 如何从单项通过走到完整验收，以及视觉裁剪和视频推理在哪些条件下才有效。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 29 篇，当天榜单仍可能新增。新增卡片依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.30884",
@@ -379,6 +379,23 @@
         "arxiv": "https://arxiv.org/abs/2612.30317"
       },
       {
+        "id": "2612.31328",
+        "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+        "authors": "Ethan Mendes、Syrine Belakaria 等",
+        "topics": [
+          "Agent 训练",
+          "离线轨迹",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，SOLO 把已有交互记录变成自监督任务，让 Agent 辨认哪些动作或观测与原交互不符，不必为这一步重建可运行环境。作者报告，它在所测 Agent 基准上优于行为克隆，对更难任务及同一环境的新任务有迁移收益。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31328",
+        "arxiv": "https://arxiv.org/abs/2612.31328"
+      },
+      {
         "id": "2612.31363",
         "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
         "authors": "Yang Liu、Zhenwei Wang 等",
@@ -457,6 +474,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.30467",
         "arxiv": "https://arxiv.org/abs/2612.30467"
+      },
+      {
+        "id": "2612.04365",
+        "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+        "authors": "Filipe Laitenberger、Dawid Jan Kopiczko 等",
+        "topics": [
+          "推理训练",
+          "合成数据"
+        ],
+        "explainer": "据作者摘要，论文用程序编写多步演绎题和解答，把少量这类数据混入指令微调，并比较对演绎与其他推理任务的影响。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.04365",
+        "arxiv": "https://arxiv.org/abs/2612.04365"
       }
     ]
   },
