@@ -1,5 +1,96 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "12 月 21 日 Hugging Face 论文全榜",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 5 篇。重点看 Agent 运行框架如何约束取消后的动作、仅改变一个环境条件会怎样影响可靠性，以及如何从失败轨迹构造训练题。当天榜单仍可能新增论文。",
+    "papers": [
+      {
+        "id": "2612.20556",
+        "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+        "authors": "Hengbin Zhang、Erhu Feng 等",
+        "topics": [
+          "Agent 运行框架",
+          "形式化验证",
+          "异步安全"
+        ],
+        "explainer": "把决定工具调用是否有效、结果如何配对等逻辑放入小型会话内核，用 Verus 验证，并将保证限定在明确的宿主模型下。两个集成通过了 17,719 项上游测试，并挡住 63 个所测故障场景。",
+        "why": "适合把取消后的工具启动、在途结果处理和实际文件状态分别验收；内核证明不覆盖所有插件或宿主行为。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/vharness/veriDSH",
+        "huggingface": "https://huggingface.co/papers/2612.20556",
+        "arxiv": "https://arxiv.org/abs/2612.20556"
+      },
+      {
+        "id": "2612.28863",
+        "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+        "authors": "Hengjie Zhu、Yongxin Wang 等",
+        "topics": [
+          "Agent 评测",
+          "环境适应",
+          "重复可靠性"
+        ],
+        "explainer": "93 项软件任务各配一个只改变单项条件的 Linux 环境，提示和验收规则保持一致。九个模型平均基准首轮通过率 99.0%，变更环境的端到端首轮通过率降到 48.3%，三次全过的严格可靠性为 33.6%。",
+        "why": "用配对环境检查 Agent 是否主动发现约束，以及发现后是否落实到实现；首轮通过和多次全过分开报告。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/TraceLite-AI/TwinEnv-Bench",
+        "huggingface": "https://huggingface.co/papers/2612.28863",
+        "arxiv": "https://arxiv.org/abs/2612.28863"
+      },
+      {
+        "id": "2612.10994",
+        "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+        "authors": "Derek Li、Chen Zhong 等",
+        "topics": [
+          "Agent 自演化",
+          "任务生成",
+          "独立验收"
+        ],
+        "explainer": "从终端 Agent 的失败尝试和中间状态生成训练题，由独立角色编写验收测试。Qwen3.5-27B 微调后，Terminal-Bench 2.1 的 pass@1 从 42.70% 升至 62.64%，pass@4 从 61.80% 升至 76.40%。",
+        "why": "应区分四次中至少一次通过与四次全通过；还可检查验收规则是否真的覆盖了新题。",
+        "priority": 1,
+        "project": "https://recursive-task-evolution.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.10994",
+        "arxiv": "https://arxiv.org/abs/2612.10994"
+      },
+      {
+        "id": "2612.30215",
+        "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+        "authors": "Yang Zhou、Zixuan Huang 等",
+        "topics": [
+          "具身 Agent",
+          "导航",
+          "闭环训练"
+        ],
+        "explainer": "给通用编码 Agent 增加导航能力，结合图文轨迹监督和仿真闭环强化学习。四项导航基准平均成功率从基础模型的 42.7% 到 122B 版的 83.4%；35B 蒸馏版为 81.7%。",
+        "why": "可分别验收找到目标、确认目标身份和正确停止；平均基准分数不说明通用导航都可靠。",
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/ZYT-AIM/WorldWalker",
+        "huggingface": "https://huggingface.co/papers/2612.30215",
+        "arxiv": "https://arxiv.org/abs/2612.30215"
+      },
+      {
+        "id": "2612.11317",
+        "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+        "authors": "Xincheng Zeng、Sihao Yuan 等",
+        "topics": [
+          "分子动力学",
+          "生成模型"
+        ],
+        "explainer": "研究如何用生成模型表示生物分子随时间变化的构象，而不是只预测静态结构。作者从构象分布、时间相关性和局部几何三个方面报告基准表现。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.11317",
+        "arxiv": "https://arxiv.org/abs/2612.11317"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "12 月 18 日 Hugging Face 论文全榜",
     "summary": "本期收录核对时 Hugging Face 日榜可见的全部 58 篇。重点看长程 Agent 如何恢复中断与核对状态、如何判明模拟与真实结果是否一致，以及视频空间推理如何少读帧但保留关键证据。当天榜单仍可能新增论文。",
