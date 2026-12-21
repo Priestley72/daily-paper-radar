@@ -2,7 +2,7 @@
   {
     "date": "2026-12-21",
     "title": "12 月 21 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 23 篇。重点看版本化记忆如何保留旧线索却使用当前事实、Agent 如何从单项通过走到完整验收，以及视觉裁剪和视频推理在哪些条件下才有效。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 27 篇。重点看版本化记忆如何保留旧线索却使用当前事实、Agent 如何从单项通过走到完整验收，以及视觉裁剪和视频推理在哪些条件下才有效。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.30884",
@@ -328,6 +328,57 @@
         "arxiv": "https://arxiv.org/abs/2612.22483"
       },
       {
+        "id": "2612.25872",
+        "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+        "authors": "Kuiye Ding、Zhen Huang 等",
+        "topics": [
+          "后训练",
+          "答案解析",
+          "评测归因"
+        ],
+        "explainer": "在四项推理基准的匹配协议下，将原回答无法解析或被截断的题目，与原回答可正常解析的题目分开。后者的 20 组设置里，权重编辑只改善 1 组，GRPO 改善 12 组；权重编辑的总体收益主要来自格式和停止行为。",
+        "why": "应将答案解析通过率与已经成功解析的答案正确率分开，避免把修好输出格式当成推理提升。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25872",
+        "arxiv": "https://arxiv.org/abs/2612.25872"
+      },
+      {
+        "id": "2612.30946",
+        "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+        "authors": "Danial Namazifard、Peter Schneider-Kamp、Lukas Galke Poech",
+        "topics": [
+          "模型监测",
+          "推理过程",
+          "安全评测"
+        ],
+        "explainer": "CoTWatch 提供七种推理途中监测任务和多语言子集，比较读取内部激活与读取输出文本的监测器。论文中的 MonitorAO 优于只看到对齐位置文本的监测器，但未超过能看到完整推理文本的版本。",
+        "why": "比较监测方法要对齐可见信息；任务标签来自被监测模型的行为，不等同于独立安全认证。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.30946",
+        "arxiv": "https://arxiv.org/abs/2612.30946"
+      },
+      {
+        "id": "2612.30317",
+        "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+        "authors": "Jinyu Tian",
+        "topics": [
+          "多随机种子",
+          "实验设计",
+          "预训练"
+        ],
+        "explainer": "结合四组公开多种子数据和一组交叉实验，检查小模型预训练能否可靠地给配方排序。单条训练轨迹内的检查点波动不能代替独立种子，且数据顺序等单一随机源不能覆盖所有不确定性。",
+        "why": "报告跑次、随机源和配方各自的方差；区分两两排序、可信赢家和仅按均值选第一。",
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.30317",
+        "arxiv": "https://arxiv.org/abs/2612.30317"
+      },
+      {
         "id": "2612.31363",
         "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
         "authors": "Yang Liu、Zhenwei Wang 等",
@@ -390,6 +441,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.11317",
         "arxiv": "https://arxiv.org/abs/2612.11317"
+      },
+      {
+        "id": "2612.30467",
+        "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+        "authors": "Jinyu Tian",
+        "topics": [
+          "模型合并",
+          "事实保留"
+        ],
+        "explainer": "用可追溯事实来源的 MergeWorld 比较模型加权合并，发现总体表现可能掩盖某一分支独有知识的流失。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.30467",
+        "arxiv": "https://arxiv.org/abs/2612.30467"
       }
     ]
   },
