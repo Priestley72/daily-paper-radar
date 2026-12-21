@@ -2,7 +2,7 @@
   {
     "date": "2026-12-21",
     "title": "12 月 21 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 29 篇，当天榜单仍可能新增。新增卡片依据作者公开摘要整理。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 33 篇，当天榜单仍可能新增。新增卡片依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.30884",
@@ -396,6 +396,57 @@
         "arxiv": "https://arxiv.org/abs/2612.31328"
       },
       {
+        "id": "2612.08468",
+        "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+        "authors": "Carlos Hinojosa、Jhon Lopez、Bernard Ghanem",
+        "topics": [
+          "视频理解",
+          "隐私",
+          "端云协同"
+        ],
+        "explainer": "据作者摘要，论文用小型端侧视觉模型将视频转成特征，原视频留在本地，云端只回答获准的动作和物体问题。作者在两套数据上分别评估身份与跨片段关联风险，以及保留了多少问答能力。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.08468",
+        "arxiv": "https://arxiv.org/abs/2612.08468"
+      },
+      {
+        "id": "2612.31221",
+        "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+        "authors": "Florian Hönicke、Saba Sturua 等",
+        "topics": [
+          "多模态检索",
+          "嵌入模型",
+          "文档理解"
+        ],
+        "explainer": "据作者摘要，新版 Jina 嵌入模型同时处理文本、图像、文档、视频和音频。作者报告视频表现提升最明显，同时维持多语文本和视觉文档检索表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31221",
+        "arxiv": "https://arxiv.org/abs/2612.31221"
+      },
+      {
+        "id": "2612.22925",
+        "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+        "authors": "Qi Wu、Tarasha Khurana 等",
+        "topics": [
+          "三维重建",
+          "视频生成",
+          "多视角"
+        ],
+        "explainer": "据作者摘要，GenMap 用预训练的视频扩散模型做骨干，从少量无位姿图像一次预测几何、相机参数和真实尺度。作者在相同训练设置下比较了不同规模的视频骨干和 DINO 初始化模型。",
+        "why": null,
+        "priority": 2,
+        "project": "https://gen-map.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.22925",
+        "arxiv": "https://arxiv.org/abs/2612.22925"
+      },
+      {
         "id": "2612.31363",
         "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
         "authors": "Yang Liu、Zhenwei Wang 等",
@@ -490,6 +541,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.04365",
         "arxiv": "https://arxiv.org/abs/2612.04365"
+      },
+      {
+        "id": "2612.29448",
+        "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+        "authors": "Connor Dunlop、Pinar Yanardag",
+        "topics": [
+          "视频生成",
+          "奖励对齐"
+        ],
+        "explainer": "据作者摘要，RankGPO 用同一提示生成样本的相对排名训练视频流模型，使训练可保留确定性采样。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29448",
+        "arxiv": "https://arxiv.org/abs/2612.29448"
       }
     ]
   },
