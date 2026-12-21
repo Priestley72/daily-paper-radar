@@ -2,7 +2,7 @@
   {
     "date": "2026-12-21",
     "title": "12 月 21 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 5 篇。重点看 Agent 运行框架如何约束取消后的动作、仅改变一个环境条件会怎样影响可靠性，以及如何从失败轨迹构造训练题。当天榜单仍可能新增论文。",
+    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 14 篇。重点看 Agent 运行框架怎样约束取消后的动作、如何从网页记录构建长程训练轨迹，以及视觉裁剪究竟何时补回有用细节。当天榜单仍可能新增论文。",
     "papers": [
       {
         "id": "2612.20556",
@@ -39,6 +39,40 @@
         "arxiv": "https://arxiv.org/abs/2612.28863"
       },
       {
+        "id": "2612.29491",
+        "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+        "authors": "Weize Liu、Yunhao Wang 等",
+        "topics": [
+          "Agent 训练",
+          "长程轨迹",
+          "工具调用"
+        ],
+        "explainer": "从 3.17 亿条网页记录筛出 115 万条经审核的多步轨迹，再通过插入相关片段拉长前后依赖，或把多个任务串成一条轨迹。等预算对比中，Olmo-3-7B 在八项 Agent、记忆及代码基准上平均分别提升 4.7 分（Instruct SFT）和 9.9 分（Think SFT）。",
+        "why": "网页记录约束了动作和结果，但编译出的训练轨迹不等同于在真实环境中重放成功。",
+        "priority": 1,
+        "project": "https://attention-is-all-i-need.github.io/Web2LongTraj/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29491",
+        "arxiv": "https://arxiv.org/abs/2612.29491"
+      },
+      {
+        "id": "2612.12272",
+        "title": "Demystifying Thinking With Images",
+        "authors": "Bingyang Wang、Xinyan Velocity Yu 等",
+        "topics": [
+          "多模态推理",
+          "视觉裁剪",
+          "分辨率"
+        ],
+        "explainer": "在三种视觉裁剪框架与 13 项基准上分别消融定位和裁剪。通用基准平均不依赖裁剪；高分辨率样本上，定位已保留多数收益，而当输入仍足以定位、裁剪能补回更多细节时，裁剪的收益才更明显。",
+        "why": "可用原图、仅定位和真实裁剪的配对对照，区分找对区域与读到新细节。",
+        "priority": 1,
+        "project": "https://irisicy4.github.io/DemystifyingTWI/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.12272",
+        "arxiv": "https://arxiv.org/abs/2612.12272"
+      },
+      {
         "id": "2612.10994",
         "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
         "authors": "Derek Li、Chen Zhong 等",
@@ -56,6 +90,40 @@
         "arxiv": "https://arxiv.org/abs/2612.10994"
       },
       {
+        "id": "2612.19738",
+        "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+        "authors": "Lin Zhang、Zhuoming Liu 等",
+        "topics": [
+          "编码 Agent",
+          "可执行评测",
+          "场景复现"
+        ],
+        "explainer": "把可执行场景复现拆成重建、仿真、控制与诊断，用可运行测试而非 LLM 裁判检查几何、运动和任务结果。论文对 11 个系统做了 1,320 次最长一小时的运行；类别最高均分也不同，例如重建 76.36、仿真 57.52，均为百分制得分。",
+        "why": "画面相似不是功能正确，适合用新输入单独验收行为与物理响应。",
+        "priority": 1,
+        "project": "https://caesr-bench.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19738",
+        "arxiv": "https://arxiv.org/abs/2612.19738"
+      },
+      {
+        "id": "2612.28220",
+        "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+        "authors": "Ming Xu、Yiding Sun 等",
+        "topics": [
+          "推理预算",
+          "评测归因",
+          "强化学习"
+        ],
+        "explainer": "在 MATH-500 的 4,096 token 上限下，用独立基线划分题目：其中 110 题的准确率升 18.64 个百分点，其他 390 题贡献约 72% 的 token 节省，准确率几乎不变。预算提高到 16,384 时，整体 token 少 31.7%，准确率反降 1.8 个百分点。",
+        "why": "预算分组和正确性评分应使用独立基线采样，不能把省 token 等同于更准。",
+        "priority": 1,
+        "project": "https://shibing624.github.io/selfloop-rl",
+        "github": "https://github.com/shibing624/selfloop-rl",
+        "huggingface": "https://huggingface.co/papers/2612.28220",
+        "arxiv": "https://arxiv.org/abs/2612.28220"
+      },
+      {
         "id": "2612.30215",
         "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
         "authors": "Yang Zhou、Zixuan Huang 等",
@@ -71,6 +139,89 @@
         "github": "https://github.com/ZYT-AIM/WorldWalker",
         "huggingface": "https://huggingface.co/papers/2612.30215",
         "arxiv": "https://arxiv.org/abs/2612.30215"
+      },
+      {
+        "id": "2612.27680",
+        "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+        "authors": "Zeyu Zhang、Xinxin Tang、Dong Gong",
+        "topics": [
+          "Agent 推理部署",
+          "KV 缓存",
+          "反思"
+        ],
+        "explainer": "把多阶段反思作为一个执行单元复用共享前缀。四个模型在内部基准离线批处理上，相对 vLLM 报告至多约 3.1 倍的成本改善和 5.2 倍的解码加速，整体任务表现维持。",
+        "why": "解码延迟不是端到端任务时间；峰值改善也不能外推到在线负载。",
+        "priority": 2,
+        "project": "https://artificer-ai-lab.github.io/TurboReflect/",
+        "github": "https://github.com/Artificer-AI-Lab/TurboReflect",
+        "huggingface": "https://huggingface.co/papers/2612.27680",
+        "arxiv": "https://arxiv.org/abs/2612.27680"
+      },
+      {
+        "id": "2612.30448",
+        "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+        "authors": "Yi Zhang、Run Luo 等",
+        "topics": [
+          "多模态",
+          "原始像素",
+          "视觉生成"
+        ],
+        "explainer": "用一个流匹配 Transformer 直接建模像素和文本；几何和语义教师只在训练阶段提供监督，推理不需要外部视觉编解码器。作者报告，在其文生图比较中用约一半的采样评估次数取得相当或更高的表现。",
+        "why": "采样评估次数并非端到端延迟，不能直接推断部署速度。",
+        "priority": 2,
+        "project": "https://yizhangagi.github.io/PITA/",
+        "github": "https://github.com/yizhangagi/PITA",
+        "huggingface": "https://huggingface.co/papers/2612.30448",
+        "arxiv": "https://arxiv.org/abs/2612.30448"
+      },
+      {
+        "id": "2612.22483",
+        "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+        "authors": "Zhaolin Sun、Fengyu Yang 等",
+        "topics": [
+          "具身 Agent",
+          "共享状态",
+          "闭环操作"
+        ],
+        "explainer": "从腕部 RGB 相机运动在线构建带尺度的点云，让感知、规划和控制查询同一状态；未观测区域不填补。无需任务专门训练的 RoboDojo Agent 评测中，两种规划模型分别得 98.58 和 92.36 分（满分 100）。",
+        "why": "可区分规划结果与执行读回，也要区分综合分数和真实场景的泛化。",
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/zhaolin-Sun-AI/Uni-MapX",
+        "huggingface": "https://huggingface.co/papers/2612.22483",
+        "arxiv": "https://arxiv.org/abs/2612.22483"
+      },
+      {
+        "id": "2612.31363",
+        "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+        "authors": "Yang Liu、Zhenwei Wang 等",
+        "topics": [
+          "流式三维重建",
+          "几何记忆"
+        ],
+        "explainer": "用逐帧更新的定长状态结合局部滑窗保存几何信息，在覆盖 119 个场景的扩展基准上测量位姿、深度和点云质量。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31363",
+        "arxiv": "https://arxiv.org/abs/2612.31363"
+      },
+      {
+        "id": "2612.29867",
+        "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+        "authors": "Juil Koo、Jia-Wei Liu 等",
+        "topics": [
+          "世界动作模型",
+          "机器人操作"
+        ],
+        "explainer": "分别训练视频与动作分支，使单步动作采样在 RoboTwin 2.0 达到 92.6% 成功率，论文报告每个动作块用时 45.5 毫秒。",
+        "why": null,
+        "priority": null,
+        "project": "https://63days.github.io/drift-wam",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29867",
+        "arxiv": "https://arxiv.org/abs/2612.29867"
       },
       {
         "id": "2612.11317",
