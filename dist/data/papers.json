@@ -1,8 +1,83 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "12 月 22 日 Hugging Face 论文速览",
+    "summary": "核对时 Hugging Face 日榜可见 5 篇，本站收录其中 4 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "papers": [
+      {
+        "id": "2612.19105",
+        "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+        "authors": "Wenxu Jia、Zihan Zhang 等",
+        "topics": [
+          "多模态评测",
+          "证据归因",
+          "音视频"
+        ],
+        "explainer": "据作者摘要，OEABench 用受控音视频问题检查模型是否把回答所需的跨模态线索结合起来。通过删除证据和加入反事实文字，评测区分片段关联错误和不同模态引起的误判。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19105",
+        "arxiv": "https://arxiv.org/abs/2612.19105"
+      },
+      {
+        "id": "2612.25624",
+        "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+        "authors": "Qiliang Liang、Jianyong Xia 等",
+        "topics": [
+          "编码 Agent",
+          "可维护性",
+          "长期评测"
+        ],
+        "explainer": "据作者摘要，先让编码 Agent 从零构建仓库，再由独立维护者在固定轮次内完成后续修改。评测把当下能否交付与后来能否继续维护分开，并比较完成维护所耗的 token。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/COOLPKU/SpaghettiCodeBench",
+        "huggingface": "https://huggingface.co/papers/2612.25624",
+        "arxiv": "https://arxiv.org/abs/2612.25624"
+      },
+      {
+        "id": "2612.20310",
+        "title": "Waifu2D: We Animate Illustrations For You",
+        "authors": "Hanke Chen、Bo Zhu",
+        "topics": [
+          "多模态 Agent",
+          "二维动画",
+          "交互生成"
+        ],
+        "explainer": "据作者摘要，Waifu2D 以生成视频为动作参考，把一张插画变成可实时交互的二维角色。运行框架让代理构建并检查贴图、骨骼与物理参数，而不是只输出一段固定动画。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20310",
+        "arxiv": "https://arxiv.org/abs/2612.20310"
+      },
+      {
+        "id": "2612.26994",
+        "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+        "authors": "Zhenglin Wan、Jiayu Chen 等",
+        "topics": [
+          "视觉生成",
+          "强化学习",
+          "扩散模型"
+        ],
+        "explainer": "据作者摘要，论文用统一的优化视角比较三种扩散强化学习方式，并研究减少训练时间步对效率和生成质量的影响。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.26994",
+        "arxiv": "https://arxiv.org/abs/2612.26994"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "12 月 21 日 Hugging Face 论文全榜",
-    "summary": "本期收录核对时 Hugging Face 日榜可见的全部 33 篇，当天榜单仍可能新增。新增卡片依据作者公开摘要整理。",
+    "summary": "12 月 21 日 Hugging Face 日榜归档核对时共有 36 篇，本站收录其中 34 篇。新增卡片依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.30884",
@@ -445,6 +520,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.22925",
         "arxiv": "https://arxiv.org/abs/2612.22925"
+      },
+      {
+        "id": "2612.30218",
+        "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+        "authors": "Yuxuan Yan、Shiqi Jiang 等",
+        "topics": [
+          "具身 Agent",
+          "关联记忆",
+          "导航验证"
+        ],
+        "explainer": "据作者摘要，Etak 保存导航轨迹、原始画面和任务结果，并把不同轨迹片段按语义区域关联起来。视觉语言模型负责全局监督，导航模型执行局部目标，框架在途中验证并纠错。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.30218",
+        "arxiv": "https://arxiv.org/abs/2612.30218"
       },
       {
         "id": "2612.31363",
