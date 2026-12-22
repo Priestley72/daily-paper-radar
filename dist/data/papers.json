@@ -2,7 +2,7 @@
   {
     "date": "2026-12-22",
     "title": "12 月 22 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 46 篇，本站收录其中 45 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 51 篇，本站收录其中 50 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.19105",
@@ -224,6 +224,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.35428",
         "arxiv": "https://arxiv.org/abs/2612.35428"
+      },
+      {
+        "id": "2612.31683",
+        "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+        "authors": "Fatih Kutlu",
+        "topics": [
+          "AI for Math",
+          "Lean",
+          "表示学习"
+        ],
+        "explainer": "据作者摘要，论文比较 Lean 定理和英文描述在多个冻结编码器中的表示一致性，并利用受控改动区分数学名称与逻辑结构的影响。作者指出表示相似不意味着编码器能可靠区分数学逻辑的变化。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31683",
+        "arxiv": "https://arxiv.org/abs/2612.31683"
       },
       {
         "id": "2612.20310",
@@ -617,6 +634,57 @@
         "arxiv": "https://arxiv.org/abs/2612.24815"
       },
       {
+        "id": "2612.35377",
+        "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+        "authors": "Aruna Srivastava、Orevaoghene Ahia 等",
+        "topics": [
+          "语音模型",
+          "公平性",
+          "鲁棒性"
+        ],
+        "explainer": "据作者摘要，研究比较不同英语口音的语音评估结果，发现某些模型在能够转录内容的情况下仍会给部分口音较低的表达评分。论文强调公平评估应将语音形式与内容质量分开。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35377",
+        "arxiv": "https://arxiv.org/abs/2612.35377"
+      },
+      {
+        "id": "2612.34617",
+        "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+        "authors": "Ridlo Abelian",
+        "topics": [
+          "OCR",
+          "文字识别",
+          "多语言"
+        ],
+        "explainer": "据作者摘要，Turath-Nusantara 将东南亚传统文献相关文字处理任务纳入同一评测，特别关注 Unicode 字符完整性。作者比较纯语言模型与符号约束辅助方式。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34617",
+        "arxiv": "https://arxiv.org/abs/2612.34617"
+      },
+      {
+        "id": "2612.31735",
+        "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+        "authors": "Ridlo Abelian",
+        "topics": [
+          "多模态",
+          "OCR",
+          "工具调用"
+        ],
+        "explainer": "据作者摘要，NusaStack 面向印度尼西亚语和当地语言，提供文档识别、语音、检索及工具调用等模型组件与配套基准。论文报告多类任务与本地推理测试，不代表专业应用已获独立验证。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31735",
+        "arxiv": "https://arxiv.org/abs/2612.31735"
+      },
+      {
         "id": "2612.26994",
         "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
         "authors": "Zhenglin Wan、Jiayu Chen 等",
@@ -761,6 +829,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.35519",
         "arxiv": "https://arxiv.org/abs/2612.35519"
+      },
+      {
+        "id": "2612.31846",
+        "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
+        "authors": "Yu-Fan Lin、Chia-Yen Lee 等",
+        "topics": [
+          "医学图像",
+          "世界模型"
+        ],
+        "explainer": "据作者摘要，HistoDelta 研究相邻病理切片的变化预测，将模型预测与直接沿用当前切片的基线比较。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31846",
+        "arxiv": "https://arxiv.org/abs/2612.31846"
       }
     ]
   },
