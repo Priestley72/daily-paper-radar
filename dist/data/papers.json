@@ -2,7 +2,7 @@
   {
     "date": "2026-12-22",
     "title": "12 月 22 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 5 篇，本站收录其中 4 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 11 篇，本站收录其中 10 篇，榜单仍可能新增。新增卡片依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.19105",
@@ -39,6 +39,57 @@
         "arxiv": "https://arxiv.org/abs/2612.25624"
       },
       {
+        "id": "2612.32252",
+        "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+        "authors": "Lai Wei、Xiangyu Zou 等",
+        "topics": [
+          "AI for Math",
+          "Lean",
+          "训练数据"
+        ],
+        "explainer": "据作者摘要，研究从一套关于黎曼假设的 Lean 形式化库中提取中间定理与证明状态，再由教师模型生成候选解，并用 Lean 验证。所得训练集用于比较微调前后的定理证明表现；这项数据工作不等于对原数学主张的独立确认。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/waltonfuture/Riemann-8K",
+        "huggingface": "https://huggingface.co/papers/2612.32252",
+        "arxiv": "https://arxiv.org/abs/2612.32252"
+      },
+      {
+        "id": "2612.32326",
+        "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+        "authors": "Daxiang Dong、Haoran Wang 等",
+        "topics": [
+          "编码 Agent",
+          "应用构建",
+          "交付评测"
+        ],
+        "explainer": "据作者摘要，MiaodaBench 从匿名化的真实需求中组织应用构建任务，用可恢复的运行环境验证交付结果。它把浏览器实际操作中的可用性和视觉设计质量分开评分。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32326",
+        "arxiv": "https://arxiv.org/abs/2612.32326"
+      },
+      {
+        "id": "2612.33053",
+        "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+        "authors": "Ruishan Fang、Xin Ye 等",
+        "topics": [
+          "自演化 Agent",
+          "Harness",
+          "行为评测"
+        ],
+        "explainer": "据作者摘要，RHE 用独立于具体实现的行为规范，把执行失败与框架改动联系起来，并以经验记忆保留证据、规范和实现之间的来源关系。作者报告在软件工程及应用交互基准上测试了效果和跨环境迁移。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33053",
+        "arxiv": "https://arxiv.org/abs/2612.33053"
+      },
+      {
         "id": "2612.20310",
         "title": "Waifu2D: We Animate Illustrations For You",
         "authors": "Hanke Chen、Bo Zhu",
@@ -56,6 +107,40 @@
         "arxiv": "https://arxiv.org/abs/2612.20310"
       },
       {
+        "id": "2612.31529",
+        "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+        "authors": "Sihui Ji、Tianyu Wang 等",
+        "topics": [
+          "视频世界模型",
+          "时空记忆",
+          "状态预测"
+        ],
+        "explainer": "据作者摘要，StateFlow 研究相机移开再返回时，如何预测画面之外发生的变化，同时保持静态属性一致。它使用按相机位置和时间组织的历史画面提供上下文。",
+        "why": null,
+        "priority": 2,
+        "project": "https://sihuiji.github.io/StateFlow.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31529",
+        "arxiv": "https://arxiv.org/abs/2612.31529"
+      },
+      {
+        "id": "2612.32684",
+        "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+        "authors": "Quan Dao、Mamshad Nayeem Rizve 等",
+        "topics": [
+          "视频生成",
+          "视觉 token",
+          "像素空间"
+        ],
+        "explainer": "据作者摘要，Pixel Perceiver 将预训练潜空间视频生成模型转成像素空间模型，用内容与运动两类 token 表示视频片段。作者报告其设计在所设架构中保持 token 布局并比较了生成效果。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32684",
+        "arxiv": "https://arxiv.org/abs/2612.32684"
+      },
+      {
         "id": "2612.26994",
         "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
         "authors": "Zhenglin Wan、Jiayu Chen 等",
@@ -71,6 +156,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.26994",
         "arxiv": "https://arxiv.org/abs/2612.26994"
+      },
+      {
+        "id": "2612.19876",
+        "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+        "authors": "Junqi Yang、Dongping Chen",
+        "topics": [
+          "机器人操作",
+          "动作执行"
+        ],
+        "explainer": "据作者摘要，Sys0.5 将上游动作生成与传感反馈驱动的执行分离，在仿真灵巧操作中评估延迟下的控制表现。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.19876",
+        "arxiv": "https://arxiv.org/abs/2612.19876"
       }
     ]
   },
