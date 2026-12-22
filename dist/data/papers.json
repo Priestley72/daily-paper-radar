@@ -2,7 +2,7 @@
   {
     "date": "2026-12-22",
     "title": "12 月 22 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 37 篇，本站收录其中 36 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录其中 41 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.19105",
@@ -190,6 +190,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.32383",
         "arxiv": "https://arxiv.org/abs/2612.32383"
+      },
+      {
+        "id": "2612.33998",
+        "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+        "authors": "Runyang Xia、Ziyi Zhang 等",
+        "topics": [
+          "具身 Agent",
+          "Harness",
+          "闭环评测"
+        ],
+        "explainer": "据作者摘要，这篇综述把机器人运行框架视为连接模型预测与真实动作的独立研究对象，从定位、执行连续性和经验积累三方面组织设计问题。作者指出现有评测常难以区分基础模型与框架本身的贡献。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33998",
+        "arxiv": "https://arxiv.org/abs/2612.33998"
       },
       {
         "id": "2612.20310",
@@ -498,6 +515,57 @@
         "arxiv": "https://arxiv.org/abs/2612.34078"
       },
       {
+        "id": "2612.33656",
+        "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+        "authors": "Maria Ivanova、Vitaly Kadulin、Dmitrii Babaev",
+        "topics": [
+          "代码检索",
+          "语义评测",
+          "训练数据"
+        ],
+        "explainer": "据作者摘要，现有代码检索基准可能遗漏功能等价的正确实现。论文用统一的模型评审协议重新标注检索结果，并比较语义监督训练的嵌入模型；模型评审不等于独立人工确认。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33656",
+        "arxiv": "https://arxiv.org/abs/2612.33656"
+      },
+      {
+        "id": "2612.31817",
+        "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+        "authors": "Soheyl Massoudi、Nathan Corecco 等",
+        "topics": [
+          "模型微调",
+          "灾难性遗忘",
+          "评测"
+        ],
+        "explainer": "据作者摘要，论文研究 LoRA 域适应后如何缓解通用能力下降，并比较训练后修复和其他基线。评测覆盖 CAD、数学和安全对齐，区分专业任务表现与原有能力保留。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31817",
+        "arxiv": "https://arxiv.org/abs/2612.31817"
+      },
+      {
+        "id": "2612.29217",
+        "title": "Large language models tailor political information to users' stated and inferred beliefs",
+        "authors": "Mostafa Miandari Hossein、Victoria Oldemburgo de Mello 等",
+        "topics": [
+          "LLM 可靠性",
+          "记忆",
+          "信息偏差"
+        ],
+        "explainer": "据作者摘要，研究观察模型在不同用户背景下返回的信息是否发生变化。作者报告个性化可能改变事实选择，而不只是语气，提示评估信息一致性与来源覆盖的重要性。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29217",
+        "arxiv": "https://arxiv.org/abs/2612.29217"
+      },
+      {
         "id": "2612.26994",
         "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
         "authors": "Zhenglin Wan、Jiayu Chen 等",
@@ -609,6 +677,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.34300",
         "arxiv": "https://arxiv.org/abs/2612.34300"
+      },
+      {
+        "id": "2612.30011",
+        "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+        "authors": "Ge Gao、Zipeng Qi 等",
+        "topics": [
+          "三维视觉",
+          "动态场景",
+          "渲染"
+        ],
+        "explainer": "据作者摘要，Flash4DGS 按照渲染改善情况分配场景表示容量，研究模型体积、渲染速度和画面质量的平衡。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.30011",
+        "arxiv": "https://arxiv.org/abs/2612.30011"
       }
     ]
   },
