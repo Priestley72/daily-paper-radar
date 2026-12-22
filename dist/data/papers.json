@@ -2,7 +2,7 @@
   {
     "date": "2026-12-22",
     "title": "12 月 22 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 26 篇，本站收录其中 25 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 37 篇，本站收录其中 36 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.19105",
@@ -175,6 +175,23 @@
         "arxiv": "https://arxiv.org/abs/2612.33907"
       },
       {
+        "id": "2612.32383",
+        "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+        "authors": "Shoutao Guo、Mengyu Bu 等",
+        "topics": [
+          "语音 Agent",
+          "全双工",
+          "工具调用"
+        ],
+        "explainer": "据作者摘要，LiveAct 将实时收听和发言控制与耗时不固定的工具执行分开，使语音 Agent 可以在处理任务时继续互动。作者通过语音对话与工具调用基准评估能力。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32383",
+        "arxiv": "https://arxiv.org/abs/2612.32383"
+      },
+      {
         "id": "2612.20310",
         "title": "Waifu2D: We Animate Illustrations For You",
         "authors": "Hanke Chen、Bo Zhu",
@@ -345,6 +362,142 @@
         "arxiv": "https://arxiv.org/abs/2612.31544"
       },
       {
+        "id": "2612.34082",
+        "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+        "authors": "Xuanhe Zhou、Tianjie Hu 等",
+        "topics": [
+          "科学研究 Agent",
+          "量子实验",
+          "评测"
+        ],
+        "explainer": "据作者摘要，RealQ-Bench 将量子实验相关工作组织为可评分的任务，区分实验设计与从实验数据推断物理信息的能力。论文用独立验收比较不同模型与运行框架的表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34082",
+        "arxiv": "https://arxiv.org/abs/2612.34082"
+      },
+      {
+        "id": "2612.35477",
+        "title": "SyncStream: Implicit Two-View Video Streaming",
+        "authors": "Edward Bartrum、Wonbong Jang 等",
+        "topics": [
+          "视频生成",
+          "多视角",
+          "流式处理"
+        ],
+        "explainer": "据作者摘要，SyncStream 在一个模型中同步生成同一场景的两个视频视角，也支持从已有视频生成另一视角。作者比较生成速度与不同视角之间的一致性。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35477",
+        "arxiv": "https://arxiv.org/abs/2612.35477"
+      },
+      {
+        "id": "2612.31362",
+        "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+        "authors": "Shengqiong Wu、Yu Zhao 等",
+        "topics": [
+          "空间智能",
+          "多模态",
+          "综述"
+        ],
+        "explainer": "据作者摘要，这部综述系统组织空间感知、表示、推理与生成，以及具身和交互应用。作者同样讨论空间智能评测和研究挑战。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31362",
+        "arxiv": "https://arxiv.org/abs/2612.31362"
+      },
+      {
+        "id": "2612.35038",
+        "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+        "authors": "Yuming Fu、Yiming Luo 等",
+        "topics": [
+          "科学 Agent",
+          "模拟评测",
+          "证据验证"
+        ],
+        "explainer": "据作者摘要，LabAtlas 用仿真实验衡量具身 Agent 的任务完成和独立证据验收。作者强调操作步骤通过与取得回答研究问题所需证据是不同的指标。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35038",
+        "arxiv": "https://arxiv.org/abs/2612.35038"
+      },
+      {
+        "id": "2612.34622",
+        "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+        "authors": "HyWorld Team",
+        "topics": [
+          "世界模型",
+          "三维生成",
+          "编辑"
+        ],
+        "explainer": "据作者摘要，Hy-World 3 将视觉生成、三维重建与编码 Agent 编辑整合，用于创建和修改大型三维场景。报告展示交互探索和可编辑空间的用途。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34622",
+        "arxiv": "https://arxiv.org/abs/2612.34622"
+      },
+      {
+        "id": "2612.35267",
+        "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
+        "authors": "Zahra Dehghanighobadi、Kilian Rueß 等",
+        "topics": [
+          "推理评测",
+          "约束",
+          "协作"
+        ],
+        "explainer": "据作者摘要，论文给数学题加入不同解法和表达约束，衡量模型是否真正遵守要求并解出问题。作者也比较分工式推理与重复采样。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35267",
+        "arxiv": "https://arxiv.org/abs/2612.35267"
+      },
+      {
+        "id": "2612.32148",
+        "title": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
+        "authors": "Fabian Karl、Florian Matthes",
+        "topics": [
+          "RAG",
+          "证据归因",
+          "合成训练"
+        ],
+        "explainer": "据作者摘要，ANCHOR 在接受合成问答时检查目标证据与相近段落的区别，并让检索器和生成器接受一致的监督。作者比较不同语料来源上的端到端答题与检索表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32148",
+        "arxiv": "https://arxiv.org/abs/2612.32148"
+      },
+      {
+        "id": "2612.34078",
+        "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+        "authors": "Guangzhao Li、Jiaming Wang 等",
+        "topics": [
+          "音视频生成",
+          "运动控制",
+          "视觉表征"
+        ],
+        "explainer": "据作者摘要，DragAV 让视频与音频分别接收与自身时间尺度对应的运动条件，以提升所生成运动和声音的同步性。作者构建数据集和评测集检查两者的对应关系。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34078",
+        "arxiv": "https://arxiv.org/abs/2612.34078"
+      },
+      {
         "id": "2612.26994",
         "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
         "authors": "Zhenglin Wan、Jiayu Chen 等",
@@ -424,6 +577,38 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.32296",
         "arxiv": "https://arxiv.org/abs/2612.32296"
+      },
+      {
+        "id": "2612.35160",
+        "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+        "authors": "Zhixin Cai、Zhangchi Feng 等",
+        "topics": [
+          "学术写作",
+          "文本检测"
+        ],
+        "explainer": "据作者摘要，SciDet-Bench 研究学术写作中 AI 文本识别的可靠性，强调识别准确率与误报率应同时评估。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35160",
+        "arxiv": "https://arxiv.org/abs/2612.35160"
+      },
+      {
+        "id": "2612.34300",
+        "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+        "authors": "Mingming Ha、Jianxi Feng 等",
+        "topics": [
+          "推荐系统",
+          "序列建模"
+        ],
+        "explainer": "据作者摘要，UniMixer-V2 联合建模特征交互和用户行为序列，并比较预测表现与在线推理效率。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34300",
+        "arxiv": "https://arxiv.org/abs/2612.34300"
       }
     ]
   },
