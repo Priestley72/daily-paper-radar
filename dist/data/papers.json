@@ -2,7 +2,7 @@
   {
     "date": "2026-12-22",
     "title": "12 月 22 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 11 篇，本站收录其中 10 篇，榜单仍可能新增。新增卡片依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 26 篇，本站收录其中 25 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.19105",
@@ -90,6 +90,91 @@
         "arxiv": "https://arxiv.org/abs/2612.33053"
       },
       {
+        "id": "2612.34628",
+        "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+        "authors": "Xinglang Zhang、Hang Li 等",
+        "topics": [
+          "多智能体",
+          "协作",
+          "分工"
+        ],
+        "explainer": "据作者摘要，SMAT 让团队成员共同调整任务分工和共享上下文，而不是由固定的单一协调者指挥。论文报告在软件工程与终端任务评测中对比固定团队和中心式协调。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34628",
+        "arxiv": "https://arxiv.org/abs/2612.34628"
+      },
+      {
+        "id": "2612.34550",
+        "title": "Ichnia: From General to Medical Deep Research",
+        "authors": "The Ichnia Project Team",
+        "topics": [
+          "深度研究 Agent",
+          "证据追踪",
+          "医学研究"
+        ],
+        "explainer": "据作者摘要，Ichnia 为一般和医学文献研究维护结构化状态，记录候选答案、相互支持或冲突的证据和未解决的问题。作者用基准评估证据综合与指南更新，不代表临床使用已得到验证。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34550",
+        "arxiv": "https://arxiv.org/abs/2612.34550"
+      },
+      {
+        "id": "2612.33947",
+        "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+        "authors": "Deyao Hong、Yixuan Shi 等",
+        "topics": [
+          "GUI Agent",
+          "编码 Agent",
+          "端到端评测"
+        ],
+        "explainer": "据作者摘要，ProgramBench Pro 从真实应用的黑盒交互出发评估独立复现应用的能力。用户场景同时检查前端行为和后台状态，只有该场景所有检查点通过才计分。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33947",
+        "arxiv": "https://arxiv.org/abs/2612.33947"
+      },
+      {
+        "id": "2612.32063",
+        "title": "Reframing GUI Grounding as Intent-Level Object Detection",
+        "authors": "Sunqi Fan、Lingshan Chen 等",
+        "topics": [
+          "GUI Agent",
+          "目标定位",
+          "视觉检测"
+        ],
+        "explainer": "据作者摘要，IntentLoc 把 GUI 定位从直接预测坐标改为带语义意图的目标检测。论文还设计特殊视觉条件下的定位集，并评估与规划器组合后的端到端表现。",
+        "why": null,
+        "priority": 1,
+        "project": "https://intentloc.vercel.app/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32063",
+        "arxiv": "https://arxiv.org/abs/2612.32063"
+      },
+      {
+        "id": "2612.33907",
+        "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+        "authors": "Tianyu Ding、Jinxin Zhou、Luming Liang",
+        "topics": [
+          "GUI Agent",
+          "屏幕历史",
+          "定位评测"
+        ],
+        "explainer": "据作者摘要，旧截图可能让计算机操作 Agent 点击已经移走的目标位置。论文将利用历史识别目标与在当前画面上定位目标分开评估，比较移动控件和消失提示等场景。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33907",
+        "arxiv": "https://arxiv.org/abs/2612.33907"
+      },
+      {
         "id": "2612.20310",
         "title": "Waifu2D: We Animate Illustrations For You",
         "authors": "Hanke Chen、Bo Zhu",
@@ -141,6 +226,125 @@
         "arxiv": "https://arxiv.org/abs/2612.32684"
       },
       {
+        "id": "2612.29342",
+        "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+        "authors": "Hao Chen、Guodong Lv 等",
+        "topics": [
+          "世界动作模型",
+          "机器人操作",
+          "实时推理"
+        ],
+        "explainer": "据作者摘要，SwiftWAM 从紧凑视觉特征训练小型世界动作模型，分别表示近程和远程状态。作者在多项操作基准和实时闭环中评估模型。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29342",
+        "arxiv": "https://arxiv.org/abs/2612.29342"
+      },
+      {
+        "id": "2612.34071",
+        "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+        "authors": "Yongwei Chen、Zexin He 等",
+        "topics": [
+          "具身 Agent",
+          "仿真",
+          "真实环境"
+        ],
+        "explainer": "据作者摘要，CoSiT 从真实观测创建仿真场景，结合物理仿真与视频渲染建立可用于学习的交互记录。作者报告在四个真实机器人任务中比较使用和不使用仿真经验。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34071",
+        "arxiv": "https://arxiv.org/abs/2612.34071"
+      },
+      {
+        "id": "2612.34577",
+        "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+        "authors": "Yuheng Liu、Yuelin Xin 等",
+        "topics": [
+          "编码 Agent",
+          "三维场景",
+          "数据集"
+        ],
+        "explainer": "据作者摘要，LLScenes 将真实环境的多视角图像转为可编辑的三维场景，再以原视角渲染和对照源图像修订。首批数据包含室内和室外场景，并由人工审查。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34577",
+        "arxiv": "https://arxiv.org/abs/2612.34577"
+      },
+      {
+        "id": "2612.33569",
+        "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+        "authors": "Shuai Yang、Tianyu Wang 等",
+        "topics": [
+          "具身 Agent",
+          "任务生成",
+          "评测"
+        ],
+        "explainer": "据作者摘要，Embodied Studio 将文字、图片和评分规则转化为可执行的模拟任务，采用独立评审反馈修订。RoboCha-40 用于评估动态操作、推理及协作能力。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33569",
+        "arxiv": "https://arxiv.org/abs/2612.33569"
+      },
+      {
+        "id": "2612.35146",
+        "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+        "authors": "Chubin Zhang、Zhibin Wang 等",
+        "topics": [
+          "具身 Agent",
+          "监督微调",
+          "训练数据"
+        ],
+        "explainer": "据作者摘要，Datum 使用仿真状态构造训练示范，不依赖人工演示或更强教师。作者在机器人操作基准中比较监督微调与进一步在线强化学习。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35146",
+        "arxiv": "https://arxiv.org/abs/2612.35146"
+      },
+      {
+        "id": "2612.35187",
+        "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+        "authors": "John T. Halloran",
+        "topics": [
+          "推理预算",
+          "模型推理",
+          "动态决策"
+        ],
+        "explainer": "据作者摘要，本文比较权重编辑对直接回答与显式推理之间差距的影响，并研究按需选择推理的策略。作者在数学推理任务上比较准确率与生成成本。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35187",
+        "arxiv": "https://arxiv.org/abs/2612.35187"
+      },
+      {
+        "id": "2612.31544",
+        "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
+        "authors": "Zhiyang Deng、Xiyao Deng、Yeying Jin",
+        "topics": [
+          "多智能体",
+          "游戏生成",
+          "可执行评测"
+        ],
+        "explainer": "据作者摘要，GameCrafter 让不同代理协同生成可编辑的游戏场景，随后用可视检查与试玩验证结果。论文比较机制完成质量与画面表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31544",
+        "arxiv": "https://arxiv.org/abs/2612.31544"
+      },
+      {
         "id": "2612.26994",
         "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
         "authors": "Zhenglin Wan、Jiayu Chen 等",
@@ -172,6 +376,54 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.19876",
         "arxiv": "https://arxiv.org/abs/2612.19876"
+      },
+      {
+        "id": "2612.35234",
+        "title": "Keep Moving, Robot",
+        "authors": "Shihua Zhang、Zhenxiong Tan 等",
+        "topics": [
+          "机器人操作",
+          "异步执行"
+        ],
+        "explainer": "据作者摘要，AsyncRUA 研究机器人视觉推理与动作执行并行时的连续性和稳定性。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35234",
+        "arxiv": "https://arxiv.org/abs/2612.35234"
+      },
+      {
+        "id": "2612.33102",
+        "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+        "authors": "Harel Mendelman、Or Ronai 等",
+        "topics": [
+          "扩散模型",
+          "图像形变"
+        ],
+        "explainer": "据作者摘要，DNPMorph 在预训练扩散模型中寻找更平滑的图像过渡路径，并比较过渡质量与计算代价。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33102",
+        "arxiv": "https://arxiv.org/abs/2612.33102"
+      },
+      {
+        "id": "2612.32296",
+        "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
+        "authors": "Bo Zou、Shuwen Yang",
+        "topics": [
+          "媒体真实性",
+          "来源验证"
+        ],
+        "explainer": "据作者摘要，论文讨论仅靠成品画面判断 AI 参与程度的局限，倡议加强对媒体制作过程及来源的透明记录。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32296",
+        "arxiv": "https://arxiv.org/abs/2612.32296"
       }
     ]
   },
