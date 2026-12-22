@@ -2,7 +2,7 @@
   {
     "date": "2026-12-22",
     "title": "12 月 22 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录其中 41 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 46 篇，本站收录其中 45 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.19105",
@@ -207,6 +207,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.33998",
         "arxiv": "https://arxiv.org/abs/2612.33998"
+      },
+      {
+        "id": "2612.35428",
+        "title": "Intellect-4",
+        "authors": "Prime Intellect Team、Konstantin Ntounas 等",
+        "topics": [
+          "Agent 模型",
+          "Harness",
+          "后训练"
+        ],
+        "explainer": "据作者摘要，INTELLECT-4 将开放权重模型的后训练、Agent 运行框架与评测放在同一套体系内，支持持续执行代码和长任务协作。作者比较了固定模型权重在不同框架下的完成率与推理成本。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35428",
+        "arxiv": "https://arxiv.org/abs/2612.35428"
       },
       {
         "id": "2612.20310",
@@ -566,6 +583,40 @@
         "arxiv": "https://arxiv.org/abs/2612.29217"
       },
       {
+        "id": "2612.18871",
+        "title": "ITDRBench: An Agent in a China Shop",
+        "authors": "Steven Dashevsky、Roy Hajaj 等",
+        "topics": [
+          "防御性安全评测",
+          "Agent 可靠性",
+          "持续状态"
+        ],
+        "explainer": "据作者摘要，ITDRBench 面向防御 Agent 的独立评测，要求同时考虑事件处置效果和正常服务的持续可用性。研究强调提交报告时的状态和其后持续运行情况必须分开检查。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.18871",
+        "arxiv": "https://arxiv.org/abs/2612.18871"
+      },
+      {
+        "id": "2612.24815",
+        "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+        "authors": "Emmanouil Angelis、Tobias Höppe 等",
+        "topics": [
+          "扩散语言模型",
+          "循环计算",
+          "状态复用"
+        ],
+        "explainer": "据作者摘要，论文研究在反复去噪与模型内部循环之间保留先前计算状态。作者比较不同复用方式对生成质量、数学推理与计算成本的影响。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.24815",
+        "arxiv": "https://arxiv.org/abs/2612.24815"
+      },
+      {
         "id": "2612.26994",
         "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
         "authors": "Zhenglin Wan、Jiayu Chen 等",
@@ -694,6 +745,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.30011",
         "arxiv": "https://arxiv.org/abs/2612.30011"
+      },
+      {
+        "id": "2612.35519",
+        "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+        "authors": "Jingbo Zhou、Huan Ma 等",
+        "topics": [
+          "循环语言模型",
+          "推理效率"
+        ],
+        "explainer": "据作者摘要，OmegaLoop 研究增加共享参数循环深度时如何获得持续的准确率收益，并减少额外解码开销。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35519",
+        "arxiv": "https://arxiv.org/abs/2612.35519"
       }
     ]
   },
