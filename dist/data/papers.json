@@ -2,7 +2,7 @@
   {
     "date": "2026-12-23",
     "title": "12 月 23 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 45 篇，本站收录其中 44 篇，并保留本日较早收录的 1 篇，共 45 篇。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 49 篇，本站收录其中 48 篇，并保留本日较早收录的 1 篇，共 49 篇。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35593",
@@ -396,6 +396,40 @@
         "arxiv": "https://arxiv.org/abs/2612.18237"
       },
       {
+        "id": "2612.37697",
+        "title": "VoxWM: A Self-Evolving Voxel World Model",
+        "authors": "Xingjian Tian、Zhehan Tan 等",
+        "topics": [
+          "世界模型",
+          "空间记忆",
+          "交互式生成"
+        ],
+        "explainer": "据作者摘要，VoxWM 用显式全局体素图作为跨帧共享状态，让空间扩展、场景动态变化和图像渲染由独立模块负责。作者报告在闭环测试中降低了重访时的画面漂移，并在长时间离开再返回后保留测试中的结构编辑。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37697",
+        "arxiv": "https://arxiv.org/abs/2612.37697"
+      },
+      {
+        "id": "2612.29375",
+        "title": "WAMology: What Matters in World Action Modeling",
+        "authors": "Elie Aljalbout、Moritz Reuss 等",
+        "topics": [
+          "具身 Agent",
+          "世界动作模型",
+          "视觉表征"
+        ],
+        "explainer": "据作者摘要，研究训练超过 200 种机器人策略，在四个基准上开展超过 300 万次闭环试验，分别比较视频预训练、联合视频损失和未来观测条件的作用。作者发现不同基准对这些因素的敏感程度不同，观测历史和冻结的视觉语言特征也影响策略表现。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29375",
+        "arxiv": "https://arxiv.org/abs/2612.29375"
+      },
+      {
         "id": "2612.35514",
         "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
         "authors": "Runpei Dong、Xialin He 等",
@@ -698,6 +732,39 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.25545",
         "arxiv": "https://arxiv.org/abs/2612.25545"
+      },
+      {
+        "id": "2612.23584",
+        "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+        "authors": "Brandon Hsu",
+        "topics": [
+          "模型架构",
+          "MoE"
+        ],
+        "explainer": "据作者摘要，门控 MLP 可以等价表示为具有秩一专家的混合专家层，研究从专家表达能力和门控稀疏性角度统一理解两类结构。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.23584",
+        "arxiv": "https://arxiv.org/abs/2612.23584"
+      },
+      {
+        "id": "2612.32866",
+        "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+        "authors": "Lngel Kyo",
+        "topics": [
+          "优化器",
+          "低精度训练",
+          "显存"
+        ],
+        "explainer": "据作者摘要，ZipSRAdamW 在 4 位优化器状态基础上减少全精度主权重副本，以降低训练持久存储开销，并在不同 GPU 上测试优化器单步速度与显存占用。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/a2o-labs/zipsr-adamw",
+        "huggingface": "https://huggingface.co/papers/2612.32866",
+        "arxiv": "https://arxiv.org/abs/2612.32866"
       },
       {
         "id": "2612.35623",
