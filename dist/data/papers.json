@@ -2,7 +2,7 @@
   {
     "date": "2026-12-23",
     "title": "12 月 23 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 22 篇，本站收录其中 21 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 37 篇，本站收录其中 36 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35593",
@@ -192,6 +192,125 @@
         "arxiv": "https://arxiv.org/abs/2612.33016"
       },
       {
+        "id": "2612.36899",
+        "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+        "authors": "DreamX Team、Yong Wang 等",
+        "topics": [
+          "桌面 Agent",
+          "端云协同",
+          "模型路由"
+        ],
+        "explainer": "据作者摘要，WorkX 在每轮任务中选择本地或云端模型，并通过共享执行历史维护各模型上下文。作者在模拟多轮对话中比较云端调用成本与任务表现的取舍。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36899",
+        "arxiv": "https://arxiv.org/abs/2612.36899"
+      },
+      {
+        "id": "2612.31265",
+        "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+        "authors": "Haizhou Shi、Srijan Bansal 等",
+        "topics": [
+          "多智能体",
+          "协作",
+          "工作区共享"
+        ],
+        "explainer": "据作者摘要，论文比较不同的多 Agent 沟通、工作区与成果合并方式。作者认为并行活动不保证累积进展，重点检查共享工作成果、任务责任和停止规则。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31265",
+        "arxiv": "https://arxiv.org/abs/2612.31265"
+      },
+      {
+        "id": "2612.36354",
+        "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+        "authors": "Aman Singh Thakur、Rishi Vedula",
+        "topics": [
+          "LLM 评审",
+          "评价一致性",
+          "偏差"
+        ],
+        "explainer": "据作者摘要，研究区分多个模型评审之间的一致性与它们是否符合人类偏好。提出在特定假设下估计共享偏差的指标，并比较常见缓解方法。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36354",
+        "arxiv": "https://arxiv.org/abs/2612.36354"
+      },
+      {
+        "id": "2612.34425",
+        "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+        "authors": "Yifan Song、Zhicheng Yang 等",
+        "topics": [
+          "Agent 记忆",
+          "检索",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，Messi 将记忆更新后的证据可用性纳入训练反馈，而不只评价最终答案。作者分别评估检索、记忆压缩和多轮问答的关联。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/yfsong00/MemCredit",
+        "huggingface": "https://huggingface.co/papers/2612.34425",
+        "arxiv": "https://arxiv.org/abs/2612.34425"
+      },
+      {
+        "id": "2612.37373",
+        "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
+        "authors": "Yuxi Chen、Yingrui Wang 等",
+        "topics": [
+          "视频 Agent",
+          "过程评测",
+          "故障恢复"
+        ],
+        "explainer": "据作者摘要，VAgentX 在固定规划模型和生成后端下评估视频制作、故障恢复及缺陷修复。评测将计划、提示词、工具记录和最终交付分别检查，也区分证据不足与确定失败。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37373",
+        "arxiv": "https://arxiv.org/abs/2612.37373"
+      },
+      {
+        "id": "2612.37516",
+        "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+        "authors": "Jingyi Zhang、Yuxi Wei 等",
+        "topics": [
+          "具身 Agent",
+          "自演化",
+          "泛化评测"
+        ],
+        "explainer": "据作者摘要，RUA-Arena 按练习、冻结、迁移三个阶段比较不同框架和基础模型。评测涵盖环境、物体、指令等变化，并关注学习收益及固定时间预算。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37516",
+        "arxiv": "https://arxiv.org/abs/2612.37516"
+      },
+      {
+        "id": "2612.30616",
+        "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+        "authors": "Naoki Takahashi、Yoshihide Sawada 等",
+        "topics": [
+          "Agent 感知",
+          "交互游戏",
+          "动作评测"
+        ],
+        "explainer": "据作者摘要，THIRD-ARC 将屏幕变化标签与 Agent 的文字行动报告对照，识别漏报、错误描述和无依据判断。作者在相同历史下测试补充观测证据后是否改善报告与任务进度。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/third-intelligence/THIRD-ARC",
+        "huggingface": "https://huggingface.co/papers/2612.30616",
+        "arxiv": "https://arxiv.org/abs/2612.30616"
+      },
+      {
         "id": "2612.35514",
         "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
         "authors": "Runpei Dong、Xialin He 等",
@@ -328,6 +447,108 @@
         "arxiv": "https://arxiv.org/abs/2612.34997"
       },
       {
+        "id": "2612.35410",
+        "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+        "authors": "Zhishuai Zhang 等",
+        "topics": [
+          "编码 Agent",
+          "设计评测",
+          "独立验收"
+        ],
+        "explainer": "据作者摘要，BeyondDRC 比较通过基础检查的自动生成模拟电路布局与人工专家布局。研究用额外物理压力评测检验设计的实际可靠性，而非只看初步验收。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35410",
+        "arxiv": "https://arxiv.org/abs/2612.35410"
+      },
+      {
+        "id": "2612.37744",
+        "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+        "authors": "Chongjun Tu 等",
+        "topics": [
+          "MoE",
+          "模型压缩",
+          "显存预算"
+        ],
+        "explainer": "据作者摘要，Nested-MoE 从一个预训练混合专家模型构建不同显存预算的嵌套子模型。作者在多个多模态模型上对比参数保留与任务表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/Transl9/Nested-MoE",
+        "huggingface": "https://huggingface.co/papers/2612.37744",
+        "arxiv": "https://arxiv.org/abs/2612.37744"
+      },
+      {
+        "id": "2612.36271",
+        "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+        "authors": "MinKyu Lee、Eunseo Koh 等",
+        "topics": [
+          "视觉特征",
+          "上采样",
+          "表示学习"
+        ],
+        "explainer": "据作者摘要，RwR 以高低分辨率特征间的语义关联来监督上采样，而不仅要求重建后的结果相似。作者评估跨视觉骨干的泛化。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36271",
+        "arxiv": "https://arxiv.org/abs/2612.36271"
+      },
+      {
+        "id": "2612.31345",
+        "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+        "authors": "Rui Li 等",
+        "topics": [
+          "具身 Agent",
+          "反思",
+          "微调"
+        ],
+        "explainer": "据作者摘要，AuroRUA 以失败后恢复的交互轨迹和反思信息为训练信号。论文比较仿真训练后的机器人操作泛化表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31345",
+        "arxiv": "https://arxiv.org/abs/2612.31345"
+      },
+      {
+        "id": "2612.37754",
+        "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+        "authors": "Kyungwon Cho、Byungjun Kim 等",
+        "topics": [
+          "第一视角",
+          "世界模型",
+          "视频"
+        ],
+        "explainer": "据作者摘要，EgoUniVerse 统一建模第一视角画面、相机轨迹和人体运动。作者用同一模型评估生成与重建的一致性。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37754",
+        "arxiv": "https://arxiv.org/abs/2612.37754"
+      },
+      {
+        "id": "2612.36561",
+        "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+        "authors": "Haolin Yang、Ziyun Zou 等",
+        "topics": [
+          "医学视觉",
+          "过程验证",
+          "推理"
+        ],
+        "explainer": "据作者摘要，MedTrace 用图像标注对医学视觉推理的中间步骤提供可核验监督，而非只检查最终答案。作者报告多图像任务上的基准比较，不构成临床验证。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36561",
+        "arxiv": "https://arxiv.org/abs/2612.36561"
+      },
+      {
         "id": "2612.35623",
         "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
         "authors": "Ramin Nakhli、Antoine Mercier 等",
@@ -358,6 +579,38 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.35385",
         "arxiv": "https://arxiv.org/abs/2612.35385"
+      },
+      {
+        "id": "2612.37737",
+        "title": "VOVR: Effective Vision-Only Video Restoration",
+        "authors": "Yujing Sun、Rongyuan Wu 等",
+        "topics": [
+          "视频修复",
+          "视觉生成"
+        ],
+        "explainer": "据作者摘要，VOVR 只用视觉数据进行视频修复建模，强调生成细节应与输入画面和运动一致。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37737",
+        "arxiv": "https://arxiv.org/abs/2612.37737"
+      },
+      {
+        "id": "2612.36757",
+        "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+        "authors": "Yuheng Liu、Xinke Li 等",
+        "topics": [
+          "三维视觉",
+          "场景编辑"
+        ],
+        "explainer": "据作者摘要，S2S3D 将少量编辑视角和视频生成模型结合，研究怎样维持三维场景跨视角的一致性。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36757",
+        "arxiv": "https://arxiv.org/abs/2612.36757"
       }
     ]
   },
