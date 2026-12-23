@@ -2,7 +2,7 @@
   {
     "date": "2026-12-23",
     "title": "12 月 23 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录其中 41 篇，并保留本日较早收录的 1 篇，共 42 篇。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 45 篇，本站收录其中 44 篇，并保留本日较早收录的 1 篇，共 45 篇。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35593",
@@ -379,6 +379,23 @@
         "arxiv": "https://arxiv.org/abs/2612.30107"
       },
       {
+        "id": "2612.18237",
+        "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+        "authors": "Kaibo Jin、Yun Pei 等",
+        "topics": [
+          "具身 Agent",
+          "视觉导航",
+          "VLM"
+        ],
+        "explainer": "据作者摘要，SAFARI 面向陌生环境中的零样本物体导航，将邻近物体组织为功能区域，并利用 VLM 判断搜索方向及重新观察的目标。作者报告在三个 HM3D 基准上的路径效率均优于所比较的零样本方法，成功率排名第一或第二。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.18237",
+        "arxiv": "https://arxiv.org/abs/2612.18237"
+      },
+      {
         "id": "2612.35514",
         "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
         "authors": "Runpei Dong、Xialin He 等",
@@ -648,6 +665,39 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.34680",
         "arxiv": "https://arxiv.org/abs/2612.34680"
+      },
+      {
+        "id": "2612.36984",
+        "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
+        "authors": "Peter Fulle",
+        "topics": [
+          "脉冲神经网络",
+          "状态空间模型"
+        ],
+        "explainer": "据作者摘要，NeuraTensor 在小规模字节级语言建模实验中比较二值脉冲与连续输入的状态空间模型，发现训练设置影响脉冲模型表现，但未验证大模型或能耗收益。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36984",
+        "arxiv": "https://arxiv.org/abs/2612.36984"
+      },
+      {
+        "id": "2612.25545",
+        "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+        "authors": "Peter D. Sharpe、Sanjay Choudhry",
+        "topics": [
+          "AI for Science",
+          "PDE",
+          "Scaling Law"
+        ],
+        "explainer": "据作者摘要，研究比较神经 PDE 代理模型的参数规模与模拟数据量，发现独立模拟样本数量比单一样本内的网格点数量更能反映训练数据的有效规模。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.25545",
+        "arxiv": "https://arxiv.org/abs/2612.25545"
       },
       {
         "id": "2612.35623",
