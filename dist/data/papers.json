@@ -1,8 +1,99 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "12 月 23 日 Hugging Face 论文速览",
+    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录其中 5 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "papers": [
+      {
+        "id": "2612.35593",
+        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "authors": "Chang Nie、Xiaoyu Liu 等",
+        "topics": [
+          "GUI Agent",
+          "实时交互",
+          "上下文记忆"
+        ],
+        "explainer": "据作者摘要，MiniSkydive 把持续的音视频感知与动作执行分开，并结合共享上下文及按需历史回忆，让实时桌面操作与较慢的规划并存。作者分别在桌面任务、实时协作和流式交互基准上进行评估。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35593",
+        "arxiv": "https://arxiv.org/abs/2612.35593"
+      },
+      {
+        "id": "2612.30173",
+        "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+        "authors": "Wei Wang、Xinchen Yu 等",
+        "topics": [
+          "具身 Agent",
+          "实时交互",
+          "Harness"
+        ],
+        "explainer": "据作者摘要，AstraBrain-Agent 将实时对话与较慢的任务管理分开，记录事件与输出来源，以处理用户连续交互和请求变化。作者保持基础模型不变，比较不同运行框架在持续环境中的表现。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.30173",
+        "arxiv": "https://arxiv.org/abs/2612.30173"
+      },
+      {
+        "id": "2612.35514",
+        "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+        "authors": "Runpei Dong、Xialin He 等",
+        "topics": [
+          "具身 Agent",
+          "动作合成",
+          "经验学习"
+        ],
+        "explainer": "据作者摘要，SIMON 把人形机器人动作表示为可编辑程序，用物理执行验收和历史经验改进后续动作。论文报告仿真操作及实际设备测试。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35514",
+        "arxiv": "https://arxiv.org/abs/2612.35514"
+      },
+      {
+        "id": "2612.35523",
+        "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+        "authors": "Tianxing Wu、Yuanzheng Ci 等",
+        "topics": [
+          "视频生成",
+          "世界模型",
+          "表示学习"
+        ],
+        "explainer": "据作者摘要，WorldFlow 将视频生成划分为世界状态建模和视觉渲染两阶段。相同的状态表示可以用于生成 RGB 及其他对齐的视觉模态。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35523",
+        "arxiv": "https://arxiv.org/abs/2612.35523"
+      },
+      {
+        "id": "2612.35623",
+        "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+        "authors": "Ramin Nakhli、Antoine Mercier 等",
+        "topics": [
+          "游戏",
+          "神经渲染"
+        ],
+        "explainer": "据作者摘要，RenderWeave 依据物体参考图与游戏引擎的空间信息生成场景画面，并评估多物体条件下的外观一致性。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35623",
+        "arxiv": "https://arxiv.org/abs/2612.35623"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "title": "12 月 22 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 52 篇，本站收录其中 51 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "12 月 22 日 Hugging Face 日榜归档核对时共有 55 篇，本站收录其中 54 篇。新增简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.19105",
@@ -683,6 +774,57 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.31735",
         "arxiv": "https://arxiv.org/abs/2612.31735"
+      },
+      {
+        "id": "2612.35527",
+        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+        "authors": "Bin Xiao、Yuanhao Guo 等",
+        "topics": [
+          "长上下文",
+          "KV 缓存",
+          "推理效率"
+        ],
+        "explainer": "据作者摘要，StrideKV 研究批量解码中周期性复用已检索缓存，而不是每一步重新加载。论文同时比较长上下文准确率和解码吞吐量。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35527",
+        "arxiv": "https://arxiv.org/abs/2612.35527"
+      },
+      {
+        "id": "2612.34022",
+        "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+        "authors": "Zitian Tang、Jerry Xia 等",
+        "topics": [
+          "视觉世界模型",
+          "物理预测",
+          "上下文适应"
+        ],
+        "explainer": "据作者摘要，Experience Prompting 让视频模型参考物体此前在交互中的表现，而不只根据外观预测物理变化。作者测试跨场景与不同交互条件下的适应。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34022",
+        "arxiv": "https://arxiv.org/abs/2612.34022"
+      },
+      {
+        "id": "2612.29884",
+        "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+        "authors": "Chaoyi Huang、Gangyi Luo",
+        "topics": [
+          "Agent 框架",
+          "沙箱",
+          "服务效率"
+        ],
+        "explainer": "据作者摘要，Sandswap 探索将执行资源与持久状态分开管理，以降低短时 Agent 工具调用的环境切换开销。报告比较了环境切换延迟与完整 Agent 循环的耗时。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29884",
+        "arxiv": "https://arxiv.org/abs/2612.29884"
       },
       {
         "id": "2612.26994",
