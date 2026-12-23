@@ -2,7 +2,7 @@
   {
     "date": "2026-12-23",
     "title": "12 月 23 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录其中 5 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 22 篇，本站收录其中 21 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35593",
@@ -39,6 +39,159 @@
         "arxiv": "https://arxiv.org/abs/2612.30173"
       },
       {
+        "id": "2612.37602",
+        "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+        "authors": "Wangyu Feng、Ziyu Chen 等",
+        "topics": [
+          "科学 Agent",
+          "视觉证据",
+          "评测"
+        ],
+        "explainer": "据作者摘要，AlienLab 在模拟环境中评估 Agent 能否根据观察提出科学假设，并以独立测试和自身获得的证据验收。仅预测正确不等于发现得到充分支持。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37602",
+        "arxiv": "https://arxiv.org/abs/2612.37602"
+      },
+      {
+        "id": "2612.16076",
+        "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+        "authors": "Yeyao Tao、Liaoyaqi Wang 等",
+        "topics": [
+          "视频理解",
+          "证据定位",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，Video-CER 从视频问答标签学习时间证据定位，不依赖单独的时间标注。它分别检查所引用片段是否足以支持答案，以及去除它是否减少支持。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.16076",
+        "arxiv": "https://arxiv.org/abs/2612.16076"
+      },
+      {
+        "id": "2612.33075",
+        "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+        "authors": "Jianchao Tan、Jiayu Qin 等",
+        "topics": [
+          "自演化 Agent",
+          "优化",
+          "评测"
+        ],
+        "explainer": "据作者摘要，RSI-Kernel 研究自动优化过程中如何区分单次候选改进与长期搜索经验积累。作者报告不同预算下的计算内核优化比较，并计入策略学习开销。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33075",
+        "arxiv": "https://arxiv.org/abs/2612.33075"
+      },
+      {
+        "id": "2612.36522",
+        "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+        "authors": "Linhao Zhong、Huanyi Zheng 等",
+        "topics": [
+          "模型蒸馏",
+          "多教师",
+          "Agent 评测"
+        ],
+        "explainer": "据作者摘要，该研究在共用教师、训练和评测协议下比较多教师在策略蒸馏。作者发现相近的单轮成绩可能掩盖多轮 Agent 表现、训练稳定性和成本的差异。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36522",
+        "arxiv": "https://arxiv.org/abs/2612.36522"
+      },
+      {
+        "id": "2612.33171",
+        "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+        "authors": "Zhengxiang Cheng、Ruixuan Jia 等",
+        "topics": [
+          "Agent 评测",
+          "后训练",
+          "计算预算"
+        ],
+        "explainer": "据作者摘要，PostTrainBench-Pro 用统一计算预算检验 Agent 能否改善整个能力领域，而非只优化某项基准。作者将数学、代码、工具调用单域评估和联合评估分开。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33171",
+        "arxiv": "https://arxiv.org/abs/2612.33171"
+      },
+      {
+        "id": "2612.34253",
+        "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+        "authors": "Seonho An、Min-Soo Kim",
+        "topics": [
+          "Agent 记忆",
+          "范围检索",
+          "证据覆盖"
+        ],
+        "explainer": "据作者摘要，RepeatMem 面向需要完整历史范围的查询，使用可复用的会话索引以减少遗漏。作者比较检索准确率、证据覆盖率、下游回答质量以及成本。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/asmath472/RepeatMem",
+        "huggingface": "https://huggingface.co/papers/2612.34253",
+        "arxiv": "https://arxiv.org/abs/2612.34253"
+      },
+      {
+        "id": "2612.28209",
+        "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+        "authors": "Yubo Li、Ramayya Krishnan 等",
+        "topics": [
+          "推理评测",
+          "条件知识",
+          "规则适用性"
+        ],
+        "explainer": "据作者摘要，研究配对测试某条规则适用和不适用的情境，发现记得规则、会执行规则与知道何时应用是不同能力。作者强调同时测试两类情形，避免把偏好变化当成判断力改善。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28209",
+        "arxiv": "https://arxiv.org/abs/2612.28209"
+      },
+      {
+        "id": "2612.34255",
+        "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+        "authors": "Yatai Li、Junhao Zhou 等",
+        "topics": [
+          "编码 Agent",
+          "视觉生成",
+          "可执行评测"
+        ],
+        "explainer": "据作者摘要，VS-Code Bench 将图像和视频生成、编辑及像素级预测纳入统一的代码执行评测。研究比较可追溯的程序化视觉生成与专用视觉模型的精确性和真实感。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34255",
+        "arxiv": "https://arxiv.org/abs/2612.34255"
+      },
+      {
+        "id": "2612.33016",
+        "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+        "authors": "Jiacheng Sang、Shicheng Liu 等",
+        "topics": [
+          "通用 Agent",
+          "专用 Agent",
+          "受控评测"
+        ],
+        "explainer": "据作者摘要，论文在固定基础模型与评测协议的条件下，比较通用编码 Agent 和专用 Agent 在多类非编码任务上的表现。作者还分析专用工具和精确验收流程可能带来的优势。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33016",
+        "arxiv": "https://arxiv.org/abs/2612.33016"
+      },
+      {
         "id": "2612.35514",
         "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
         "authors": "Runpei Dong、Xialin He 等",
@@ -73,6 +226,108 @@
         "arxiv": "https://arxiv.org/abs/2612.35523"
       },
       {
+        "id": "2612.36998",
+        "title": "Looping Can Improve LLM Self-Assessment",
+        "authors": "Shiyu Ni、Minghao Tang 等",
+        "topics": [
+          "循环语言模型",
+          "置信度",
+          "评测"
+        ],
+        "explainer": "据作者摘要，研究比较内部循环计算和显式推理长度对模型自我评估的影响。作者报告循环计算有助于置信度校准，但过度自信仍然存在。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36998",
+        "arxiv": "https://arxiv.org/abs/2612.36998"
+      },
+      {
+        "id": "2612.36781",
+        "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+        "authors": "Zeyuan He、Tianjia Liu 等",
+        "topics": [
+          "具身 Agent",
+          "动作表示",
+          "世界模型"
+        ],
+        "explainer": "据作者摘要，Mira-Action 将机器人动作表示为与图像空间对齐的视觉信息。作者比较跨设备学习、视频预测与动作相关任务。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36781",
+        "arxiv": "https://arxiv.org/abs/2612.36781"
+      },
+      {
+        "id": "2612.35151",
+        "title": "Contrastive Self-Distillation from User Feedback",
+        "authors": "Changyue Wang、Qingyao Ai 等",
+        "topics": [
+          "用户反馈",
+          "自蒸馏",
+          "模型学习"
+        ],
+        "explainer": "据作者摘要，CoSD 研究如何利用用户后续澄清或纠错作为学习信号。通过比较实际反馈和参考消息，作者尝试区分反馈本身与无关的评分变化。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35151",
+        "arxiv": "https://arxiv.org/abs/2612.35151"
+      },
+      {
+        "id": "2612.10888",
+        "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+        "authors": "Yuanhong Zheng、Boyang Xia 等",
+        "topics": [
+          "视觉 Agent",
+          "视频编辑",
+          "三维表示"
+        ],
+        "explainer": "据作者摘要，ProxyEditor 将编辑规划与视频渲染分开，只在需要修改的部分建立可执行三维代理。作者比较时间编辑、结构变化等任务的表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.10888",
+        "arxiv": "https://arxiv.org/abs/2612.10888"
+      },
+      {
+        "id": "2612.32044",
+        "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+        "authors": "Chengxiang Huang、Haopeng Zhang 等",
+        "topics": [
+          "多模态",
+          "持续学习",
+          "遗忘"
+        ],
+        "explainer": "据作者摘要，论文研究多模态持续微调中的更新方向集中现象与旧能力遗忘的关系。作者比较缓解遗忘的方法在跨模态和视觉任务上的表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/AMAP-ML/DiGPro",
+        "huggingface": "https://huggingface.co/papers/2612.32044",
+        "arxiv": "https://arxiv.org/abs/2612.32044"
+      },
+      {
+        "id": "2612.34997",
+        "title": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
+        "authors": "Yixuan Tang、Yi Yang",
+        "topics": [
+          "检索排序",
+          "Agent 搜索",
+          "证据归因"
+        ],
+        "explainer": "据作者摘要，OVHead 探索用文档对模型回答的贡献，而非单独用注意力大小判断相关性。作者在单轮检索排序和多轮 Agent 搜索任务中比较表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34997",
+        "arxiv": "https://arxiv.org/abs/2612.34997"
+      },
+      {
         "id": "2612.35623",
         "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
         "authors": "Ramin Nakhli、Antoine Mercier 等",
@@ -87,6 +342,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.35623",
         "arxiv": "https://arxiv.org/abs/2612.35623"
+      },
+      {
+        "id": "2612.35385",
+        "title": "Exploiting Complementary Item Information for Generative Recommendation",
+        "authors": "Zhongjin Zhang、Cong Fu 等",
+        "topics": [
+          "推荐系统",
+          "表示学习"
+        ],
+        "explainer": "据作者摘要，CVGR² 联合多个物品语义表示及细粒度特征，比较它们对生成式推荐与排序的作用。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35385",
+        "arxiv": "https://arxiv.org/abs/2612.35385"
       }
     ]
   },
