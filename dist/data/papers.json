@@ -2,7 +2,7 @@
   {
     "date": "2026-12-23",
     "title": "12 月 23 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 37 篇，本站收录其中 36 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录其中 41 篇，并保留本日较早收录的 1 篇，共 42 篇。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35593",
@@ -311,6 +311,74 @@
         "arxiv": "https://arxiv.org/abs/2612.30616"
       },
       {
+        "id": "2612.37522",
+        "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+        "authors": "Douyu Wu、Yinghua Hong 等",
+        "topics": [
+          "具身 Agent",
+          "机器人协调",
+          "评测"
+        ],
+        "explainer": "据作者摘要，这篇综述从规划、行动和控制三类功能出发，比较移动操作机器人如何分配全身协调职责，以及不同观测与动作表示的影响。作者指出，仅凭任务成功率难以判断协调能力及受扰动后的恢复表现。",
+        "why": null,
+        "priority": 1,
+        "project": "https://captain-robotics.github.io/mobile-manipulation-survey",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37522",
+        "arxiv": "https://arxiv.org/abs/2612.37522"
+      },
+      {
+        "id": "2612.37736",
+        "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+        "authors": "Robin Courant、Vicky Kalogeiton、Iasonas Kokkinos",
+        "topics": [
+          "多 Agent",
+          "具身交互",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，研究以两个虚拟人共同完成接触式协作任务为场景，使用共享的潜在动作表示学习分散式策略。作者在九类任务中评估不同体型和初始姿态下的协作成功率。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37736",
+        "arxiv": "https://arxiv.org/abs/2612.37736"
+      },
+      {
+        "id": "2612.36623",
+        "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+        "authors": "Jonathan Kuzmanko",
+        "topics": [
+          "上下文工程",
+          "LLM 评测",
+          "决策支持"
+        ],
+        "explainer": "据作者摘要，研究比较情境信息、角色设定和提示方法对业务决策建议质量的影响。在 20 个情境的 1080 条建议中，补充情境信息平均带来的提升大于要求逐步推理；角色设定和单轮自我修订没有平均收益。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36623",
+        "arxiv": "https://arxiv.org/abs/2612.36623"
+      },
+      {
+        "id": "2612.30107",
+        "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+        "authors": "Tenghan Zhong",
+        "topics": [
+          "模型评测",
+          "统计学习",
+          "尾部风险"
+        ],
+        "explainer": "据作者摘要，在模型各自损失呈重尾、同一输入上的损失差异具有较轻尾部时，共用评测输入可比独立采样更有效地筛选低尾部风险模型。研究给出相应极小极大理论结果，并在语言模型等场景比较等预算下的选择表现。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/TenghanZhong/shared-inputs-es-selection",
+        "huggingface": "https://huggingface.co/papers/2612.30107",
+        "arxiv": "https://arxiv.org/abs/2612.30107"
+      },
+      {
         "id": "2612.35514",
         "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
         "authors": "Runpei Dong、Xialin He 等",
@@ -547,6 +615,39 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.36561",
         "arxiv": "https://arxiv.org/abs/2612.36561"
+      },
+      {
+        "id": "2612.37715",
+        "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+        "authors": "Gal Fiebelman、Ishay Be'ery 等",
+        "topics": [
+          "视频生成",
+          "多视角一致性"
+        ],
+        "explainer": "据作者摘要，Camsistency 无需额外训练或显式几何估计，利用冻结的视频扩散模型注意力提高不同相机轨迹所生成画面中未观测区域的一致性。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37715",
+        "arxiv": "https://arxiv.org/abs/2612.37715"
+      },
+      {
+        "id": "2612.34680",
+        "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+        "authors": "Mohit Joshi、Soumyadeep Nag 等",
+        "topics": [
+          "文本潜在表示",
+          "信息压缩",
+          "推理"
+        ],
+        "explainer": "据作者摘要，DiSC 按语义步骤而非固定文本位置分配离散编码，使局部内容更易编辑，并提高给定参考文本编码后的恢复效率；但从提示直接预测这些编码仍然困难。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34680",
+        "arxiv": "https://arxiv.org/abs/2612.34680"
       },
       {
         "id": "2612.35623",
