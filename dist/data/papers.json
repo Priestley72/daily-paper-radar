@@ -2,7 +2,7 @@
   {
     "date": "2026-12-23",
     "title": "12 月 23 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 49 篇，本站收录其中 48 篇，并保留本日较早收录的 1 篇，共 49 篇。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 50 篇，本站收录其中 49 篇，并保留本日较早收录的 1 篇，共 50 篇。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35593",
@@ -428,6 +428,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.29375",
         "arxiv": "https://arxiv.org/abs/2612.29375"
+      },
+      {
+        "id": "2612.35528",
+        "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+        "authors": "Alexander Pondaven、Jenny Seidenschwarz 等",
+        "topics": [
+          "世界模型",
+          "空间记忆",
+          "多角色交互"
+        ],
+        "explainer": "据作者摘要，Atlas 同时生成第一人称画面与俯视地图，将可扩展记忆绑定到地图位置，而不是仅按时间检索旧帧。在 Minecraft 村庄的重访测试中，作者报告地图范围内恢复先前生物身份的比例为 77%，对比基线最高为 21%；该记忆也可随场景变化更新。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35528",
+        "arxiv": "https://arxiv.org/abs/2612.35528"
       },
       {
         "id": "2612.35514",
