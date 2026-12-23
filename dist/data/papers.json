@@ -2,7 +2,7 @@
   {
     "date": "2026-12-22",
     "title": "12 月 22 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 51 篇，本站收录其中 50 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 52 篇，本站收录其中 51 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.19105",
@@ -845,6 +845,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.31846",
         "arxiv": "https://arxiv.org/abs/2612.31846"
+      },
+      {
+        "id": "2612.32299",
+        "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
+        "authors": "Yipeng Shen、Qianxu Wang 等",
+        "topics": [
+          "模型服务",
+          "图像生成",
+          "扩散模型"
+        ],
+        "explainer": "据作者摘要，Rosace 面向同一多 GPU 节点上部署的多个少步扩散模型，研究怎样减少模型切换等待并满足生成与编辑请求的延迟要求。",
+        "why": null,
+        "priority": null,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32299",
+        "arxiv": "https://arxiv.org/abs/2612.32299"
       }
     ]
   },
