@@ -2,7 +2,7 @@
   {
     "date": "2026-12-24",
     "title": "12 月 24 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 40 篇，本站收录全部 40 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 41 篇，本站收录全部 41 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.34691",
@@ -682,6 +682,23 @@
         "github": "https://github.com/Idriss-Malek/NCACO",
         "huggingface": "https://huggingface.co/papers/2612.37874",
         "arxiv": "https://arxiv.org/abs/2612.37874"
+      },
+      {
+        "id": "2612.39608",
+        "title": "Polyphase Looped Language Models",
+        "authors": "Zekun Wang、Shijie Geng 等",
+        "topics": [
+          "语言模型",
+          "循环推理",
+          "潜在表征"
+        ],
+        "explainer": "据作者摘要，研究在循环语言模型的潜在状态附近并行估计多个状态，并用其平均预测分布生成下一个 token。作者在 140M–1.3B 参数范围与等参数量、等训练 token 的 Parcae 对比，报告验证损失和多项推理基准表现改善。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39608",
+        "arxiv": "https://arxiv.org/abs/2612.39608"
       }
     ]
   },
