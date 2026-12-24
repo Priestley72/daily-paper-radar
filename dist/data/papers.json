@@ -1,8 +1,117 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "12 月 24 日 Hugging Face 论文速览",
+    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录全部 6 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "papers": [
+      {
+        "id": "2612.34691",
+        "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+        "authors": "Shuqi Lu、Hongwang Xiao 等",
+        "topics": [
+          "科学 Agent",
+          "评测",
+          "人类遗传学"
+        ],
+        "explainer": "据作者摘要，LiveGeneBench 使用限定时间范围的历史资料与后续研究发现，评估 Agent 在人类遗传学研究中的证据判断能力。作者比较 16 个系统，指出完整任务的成功率仍有限；这是研究基准，并非临床有效性验证。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34691",
+        "arxiv": "https://arxiv.org/abs/2612.34691"
+      },
+      {
+        "id": "2612.37536",
+        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+        "authors": "Heng You、Jinyi Liu 等",
+        "topics": [
+          "Agent 记忆",
+          "长期记忆",
+          "效率"
+        ],
+        "explainer": "据作者摘要，MemoraX W1 将长期记忆写入作为专门的模型任务，比较重视信息质量与重视长度控制的两个版本。在三个内部监测集上，高效版本的有效输出记忆 token 总量减少 52.1%，平均离线问答下降 3.13 分；作者还在固定回答模型与评判模型后评估私有及公开基准。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37536",
+        "arxiv": "https://arxiv.org/abs/2612.37536"
+      },
+      {
+        "id": "2612.20083",
+        "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+        "authors": "Sohyun An、Tong Xie、Cho-Jui Hsieh",
+        "topics": [
+          "具身 Agent",
+          "主动感知",
+          "视觉评测"
+        ],
+        "explainer": "据作者摘要，研究让多模态模型自己决定是否以及从何种视角补充观察，无需额外策略训练。在可获取完整环境状态的视角生成设置中，17 个 RoboLab 任务的成功率从 22.4% 升至 56.5%；改用 RGB-D 生成视角时为 49.4%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.20083",
+        "arxiv": "https://arxiv.org/abs/2612.20083"
+      },
+      {
+        "id": "2612.38500",
+        "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+        "authors": "Haolin He、Zheqi Dai 等",
+        "topics": [
+          "实时交互",
+          "全模态",
+          "流式模型"
+        ],
+        "explainer": "据作者摘要，Imagining 使用文本描述模拟分段多模态输入，并训练模型决定何时回复、何时保持沉默。作者用 3.6 万条纯文本对话微调 Qwen3-Omni，推理时仍使用原有音视频编码器，在六个基准中的五个优于所比较的开源流式模型。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38500",
+        "arxiv": "https://arxiv.org/abs/2612.38500"
+      },
+      {
+        "id": "2612.32469",
+        "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+        "authors": "Stephanie Milani、Zhicheng Zhang 等",
+        "topics": [
+          "Agent 策略",
+          "偏好学习",
+          "可解释强化学习"
+        ],
+        "explainer": "据作者摘要，研究把偏好反馈融入可解释强化学习的训练过程，用有限的可理解属性来表示策略并减少低信息量反馈查询。作者在两个强化学习环境中使用合成偏好数据进行实验，而非真实用户偏好验证。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32469",
+        "arxiv": "https://arxiv.org/abs/2612.32469"
+      },
+      {
+        "id": "2612.29884",
+        "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+        "authors": "Chaoyi Huang、Gangyi Luo",
+        "topics": [
+          "Agent 框架",
+          "沙箱",
+          "服务效率"
+        ],
+        "explainer": "据作者摘要，Sandswap 探索将执行资源与持久状态分开管理，以降低短时 Agent 工具调用的环境切换开销。报告比较了环境切换延迟与完整 Agent 循环的耗时。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.29884",
+        "arxiv": "https://arxiv.org/abs/2612.29884"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "title": "12 月 23 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 51 篇，本站收录其中 50 篇，并保留本日较早收录的 1 篇，共 51 篇。简介依据作者公开摘要整理。",
+    "summary": "归档核对时 Hugging Face 日榜可见 56 篇，本站收录其中 52 篇，并保留本日较早收录的 1 篇，共 53 篇。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35593",
@@ -462,6 +571,40 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.37124",
         "arxiv": "https://arxiv.org/abs/2612.37124"
+      },
+      {
+        "id": "2612.35112",
+        "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+        "authors": "Huihui Xu、Lei Chen 等",
+        "topics": [
+          "医疗 Agent",
+          "工具",
+          "Harness"
+        ],
+        "explainer": "据作者摘要，med-e1 研究将医疗参考资料、工具与临床技能组织成插件，并通过任务评测来验证插件变化。作者在多个医疗问答和健康评测基准上报告相对于无插件 Agent 的改善；这些基准成绩并不等于实际临床应用验证。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35112",
+        "arxiv": "https://arxiv.org/abs/2612.35112"
+      },
+      {
+        "id": "2612.15424",
+        "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+        "authors": "Yuanhao Ban、Hengguang Zhou 等",
+        "topics": [
+          "多模态 Agent",
+          "代码表示",
+          "视觉理解"
+        ],
+        "explainer": "据作者摘要，OmniSyntax 把图像、视频等多模态输入转为可执行程序，用程序的重建结果检查表征质量，再让推理 Agent 读取这些表示。作者用 OmniRead 评估五种多模态任务，并报告代码表征可帮助跨模态融合。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.15424",
+        "arxiv": "https://arxiv.org/abs/2612.15424"
       },
       {
         "id": "2612.35514",
