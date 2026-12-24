@@ -2,7 +2,7 @@
   {
     "date": "2026-12-24",
     "title": "12 月 24 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 31 篇，本站收录全部 31 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 36 篇，本站收录全部 36 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.34691",
@@ -345,6 +345,23 @@
         "arxiv": "https://arxiv.org/abs/2612.39690"
       },
       {
+        "id": "2612.23287",
+        "title": "Meta-Learning Adaptations for Pretrained Language Models",
+        "authors": "Mohammed Mazin、Mishal Muneer",
+        "topics": [
+          "元学习",
+          "经验复用",
+          "模型适配"
+        ],
+        "explainer": "据作者摘要，研究训练小型 Experience Updater，利用已有示例对冻结语言模型进行一次适配，避免分类时重复读取示例。在 53 个公开任务中，32 个示例的设定比提示学习高 4.7 个百分点，但同一层特征上的线性分类器准确率更高，私有任务也出现适配后退化。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.23287",
+        "arxiv": "https://arxiv.org/abs/2612.23287"
+      },
+      {
         "id": "2612.29884",
         "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
         "authors": "Chaoyi Huang、Gangyi Luo",
@@ -529,6 +546,74 @@
         "github": "https://github.com/AMAP-ML/DiGPro",
         "huggingface": "https://huggingface.co/papers/2612.32044",
         "arxiv": "https://arxiv.org/abs/2612.32044"
+      },
+      {
+        "id": "2612.36801",
+        "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+        "authors": "Francesca Stefano、Francesco Zanichelli、Dietmar Jannach",
+        "topics": [
+          "推荐系统",
+          "工业采购",
+          "数据集"
+        ],
+        "explainer": "据作者摘要，B2B-Parts-Rec 发布匿名化工业采购记录，包括六年间 24,512 个订单、285,919 条订单明细，并提供面向重复采购的推荐评测。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/Infraste03/B2B-Parts-Rec",
+        "huggingface": "https://huggingface.co/papers/2612.36801",
+        "arxiv": "https://arxiv.org/abs/2612.36801"
+      },
+      {
+        "id": "2612.37769",
+        "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+        "authors": "Andrei Shelopugin、Kirill Klem、Nikita Vasyukhin",
+        "topics": [
+          "体育分析",
+          "行为预测",
+          "数据泄漏"
+        ],
+        "explainer": "据作者摘要，研究在足球动作预测中引入球员历史能力特征，对 2022 年世界杯转播追踪数据进行测试，并区分未来帧信息泄漏与真实可用的观测。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/andreyshelopugin/WhoIsOnThePitch",
+        "huggingface": "https://huggingface.co/papers/2612.37769",
+        "arxiv": "https://arxiv.org/abs/2612.37769"
+      },
+      {
+        "id": "2612.39004",
+        "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+        "authors": "Hicham El Kaissi",
+        "topics": [
+          "知识表示",
+          "经济学",
+          "证据评估"
+        ],
+        "explainer": "据作者摘要，EFFO 构建经济金融领域本体，将研究命题与其模型、测量及证据依据关联，评估研究结论是否可以相互独立佐证。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39004",
+        "arxiv": "https://arxiv.org/abs/2612.39004"
+      },
+      {
+        "id": "2612.33904",
+        "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+        "authors": "Jinwoo Lee、Suin Lee、Hyunjung Shim",
+        "topics": [
+          "3D 视觉",
+          "实例分割",
+          "Gaussian Splatting"
+        ],
+        "explainer": "据作者摘要，GAIN-GS 将多视角二维实例标注与三维高斯表示关联，在场景中直接推断实例身份，并通过逐高斯级别评测来衡量三维分割完整性。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33904",
+        "arxiv": "https://arxiv.org/abs/2612.33904"
       }
     ]
   },
