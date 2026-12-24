@@ -2,7 +2,7 @@
   {
     "date": "2026-12-24",
     "title": "12 月 24 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 38 篇，本站收录全部 38 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 40 篇，本站收录全部 40 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.34691",
@@ -379,6 +379,23 @@
         "arxiv": "https://arxiv.org/abs/2612.38888"
       },
       {
+        "id": "2612.35372",
+        "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+        "authors": "Zhongrui Gui、Junyu Xie 等",
+        "topics": [
+          "音视频理解",
+          "时空定位",
+          "多模态"
+        ],
+        "explainer": "据作者摘要，OmniSpeak 直接从全帧视频及音频同步信息预测可见说话者的位置与发言时段，而非依赖预先提取的人脸轨迹。作者提出 21.9 小时的电影片段基准，并在多个说话活动和定位基准上比较同一模型与专用方法。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35372",
+        "arxiv": "https://arxiv.org/abs/2612.35372"
+      },
+      {
         "id": "2612.29884",
         "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
         "authors": "Chaoyi Huang、Gangyi Luo",
@@ -648,6 +665,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.28568",
         "arxiv": "https://arxiv.org/abs/2612.28568"
+      },
+      {
+        "id": "2612.37874",
+        "title": "Neural Cellular Automata for Combinatorial Optimization",
+        "authors": "Idriss Malek、Abdessalam Ed-dib",
+        "topics": [
+          "AI for Math",
+          "组合优化",
+          "神经元胞自动机"
+        ],
+        "explainer": "据作者摘要，NCA-CO 用共享神经局部规则更新图上变量，并根据多步演化后的目标值训练。在七个基准的 21 项等时间比较中，作者报告 20 项达到最优或并列最优，并测试了对未见图族的迁移能力。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/Idriss-Malek/NCACO",
+        "huggingface": "https://huggingface.co/papers/2612.37874",
+        "arxiv": "https://arxiv.org/abs/2612.37874"
       }
     ]
   },
