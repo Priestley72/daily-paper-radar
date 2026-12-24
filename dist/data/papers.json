@@ -2,7 +2,7 @@
   {
     "date": "2026-12-23",
     "title": "12 月 23 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 50 篇，本站收录其中 49 篇，并保留本日较早收录的 1 篇，共 50 篇。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 51 篇，本站收录其中 50 篇，并保留本日较早收录的 1 篇，共 51 篇。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35593",
@@ -445,6 +445,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.35528",
         "arxiv": "https://arxiv.org/abs/2612.35528"
+      },
+      {
+        "id": "2612.37124",
+        "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+        "authors": "Dongxu Yang、Yuyu Luo 等",
+        "topics": [
+          "检索 Agent",
+          "RAG",
+          "动态计算"
+        ],
+        "explainer": "据作者摘要，MAG 让检索、粗筛、重排序和搜索规划共用一套 4B 模型权重，按任务使用不同网络深度。在 MuSiQue 多跳检索实验中，浅层筛选再对部分候选全深度评分，比全量评分减少 26% 的重排序时间且最终召回率相近；作者也比较了独立任务适配器的召回率与峰值显存开销。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37124",
+        "arxiv": "https://arxiv.org/abs/2612.37124"
       },
       {
         "id": "2612.35514",
