@@ -2,7 +2,7 @@
   {
     "date": "2026-12-24",
     "title": "12 月 24 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 24 篇，本站收录全部 24 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 31 篇，本站收录全部 31 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.34691",
@@ -260,6 +260,91 @@
         "arxiv": "https://arxiv.org/abs/2612.37438"
       },
       {
+        "id": "2612.39766",
+        "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+        "authors": "Yuxuan Zhang、Yiwen Xie 等",
+        "topics": [
+          "Web Agent",
+          "Coding Agent",
+          "评测"
+        ],
+        "explainer": "据作者摘要，WebsiteBench 让 Agent 通过浏览器观察专家构建的 70 个测试网站，在不获取参考源代码的条件下制作离线复现，使用 46,916 项隐藏测试评估页面、交互与状态持久化。八个模型整体测试通过率为 7.3%–26.1%，最好模型的单页响应通过率为 71.2%，交互流程仅 21.8%。",
+        "why": null,
+        "priority": 1,
+        "project": "https://website-bench.com/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39766",
+        "arxiv": "https://arxiv.org/abs/2612.39766"
+      },
+      {
+        "id": "2612.34004",
+        "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+        "authors": "Heqing Yang、Yang Yi 等",
+        "topics": [
+          "具身 Agent",
+          "泛化评测",
+          "机器人"
+        ],
+        "explainer": "据作者摘要，EmbodiGrade 包含 568 个实验室任务和 50 个真实工作任务，区分少样本、零样本及上下文学习设置。作者评估 21 个模型并比较成功率、安全、执行质量与延迟，发现现实任务及陌生物体位置和动作仍是难点。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34004",
+        "arxiv": "https://arxiv.org/abs/2612.34004"
+      },
+      {
+        "id": "2612.39604",
+        "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+        "authors": "Zhengxuan Wei、Hanzhuo Huang 等",
+        "topics": [
+          "多模态 Agent",
+          "视频编辑",
+          "代码表示"
+        ],
+        "explainer": "据作者摘要，研究将视频重建为可执行三维场景程序，由编码 Agent 修改场景，再根据生成视频与编辑指令的一致性反复验证。作者在四个公共视频编辑基准上比较通用编辑方法，无需专门的视频编辑训练。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39604",
+        "arxiv": "https://arxiv.org/abs/2612.39604"
+      },
+      {
+        "id": "2612.38632",
+        "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+        "authors": "Nikhil Keetha、Yuchen Zhang 等",
+        "topics": [
+          "空间记忆",
+          "视觉表征",
+          "多任务"
+        ],
+        "explainer": "据作者摘要，Memor 以姿态和几何预训练建立共享场景记忆，使用不同任务的解码器读取同一表示，可随新视角到达在线更新。作者考察三维重建、追踪、语言定位、导航和新视角合成，报告多项能力随预训练数据规模提高。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38632",
+        "arxiv": "https://arxiv.org/abs/2612.38632"
+      },
+      {
+        "id": "2612.39690",
+        "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+        "authors": "Leszek Sliwko",
+        "topics": [
+          "Coding Agent",
+          "多 Agent",
+          "上下文管理"
+        ],
+        "explainer": "据作者摘要，Session Master Kit 研究跨会话的编码 Agent 协作，以持久任务记录和交接信息支持规划、实现与人工决策。作者在单个开发者的四个项目中记录使用情况，两个观察时期主会话每请求平均上下文由约 38 万降至 18.5 万 token，属于实践案例而非受控对比。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39690",
+        "arxiv": "https://arxiv.org/abs/2612.39690"
+      },
+      {
         "id": "2612.29884",
         "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
         "authors": "Chaoyi Huang、Gangyi Luo",
@@ -410,6 +495,40 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.39286",
         "arxiv": "https://arxiv.org/abs/2612.39286"
+      },
+      {
+        "id": "2612.39322",
+        "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+        "authors": "Shuyang Xiang",
+        "topics": [
+          "AI for Math",
+          "PDE",
+          "注意力分析"
+        ],
+        "explainer": "据作者摘要，研究通过干预注意力检验物理信息 Transformer 是否利用 PDE 特征线；结果随场景与间隔变化，并未显示优于参数量匹配的卷积对照。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39322",
+        "arxiv": "https://arxiv.org/abs/2612.39322"
+      },
+      {
+        "id": "2612.32044",
+        "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+        "authors": "Chengxiang Huang、Haopeng Zhang 等",
+        "topics": [
+          "多模态",
+          "持续学习",
+          "遗忘"
+        ],
+        "explainer": "据作者摘要，论文研究多模态持续微调中的更新方向集中现象与旧能力遗忘的关系。作者比较缓解遗忘的方法在跨模态和视觉任务上的表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/AMAP-ML/DiGPro",
+        "huggingface": "https://huggingface.co/papers/2612.32044",
+        "arxiv": "https://arxiv.org/abs/2612.32044"
       }
     ]
   },
