@@ -2,7 +2,7 @@
   {
     "date": "2026-12-24",
     "title": "12 月 24 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 36 篇，本站收录全部 36 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 38 篇，本站收录全部 38 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.34691",
@@ -362,6 +362,23 @@
         "arxiv": "https://arxiv.org/abs/2612.23287"
       },
       {
+        "id": "2612.38888",
+        "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+        "authors": "Thomas De Min、Dawid J. Kopiczko 等",
+        "topics": [
+          "模型后训练",
+          "知识遗忘",
+          "评测"
+        ],
+        "explainer": "据作者摘要，研究通过中间检查点和重复采样追踪单个事实的回忆概率，发现整体准确率稳定时个别知识的回忆概率也可能明显波动。作者指出单次采样会高估持续遗忘，并提出以比特衡量事实知识损失的下界。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38888",
+        "arxiv": "https://arxiv.org/abs/2612.38888"
+      },
+      {
         "id": "2612.29884",
         "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
         "authors": "Chaoyi Huang、Gangyi Luo",
@@ -614,6 +631,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.33904",
         "arxiv": "https://arxiv.org/abs/2612.33904"
+      },
+      {
+        "id": "2612.28568",
+        "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+        "authors": "Keisuke Watanabe",
+        "topics": [
+          "Web 分析",
+          "来源归因",
+          "实证测量"
+        ],
+        "explainer": "据作者摘要，通过单个网站的受控访问实验，研究发现链接中的 utm_source=chatgpt.com 参数不足以单独证明 ChatGPT 阅读、引用或展示过该网页；结果仅适用于所测小规模设置。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28568",
+        "arxiv": "https://arxiv.org/abs/2612.28568"
       }
     ]
   },
