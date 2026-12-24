@@ -2,7 +2,7 @@
   {
     "date": "2026-12-24",
     "title": "12 月 24 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录全部 6 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 24 篇，本站收录全部 24 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.34691",
@@ -90,6 +90,176 @@
         "arxiv": "https://arxiv.org/abs/2612.32469"
       },
       {
+        "id": "2612.39625",
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "authors": "Venus Team、Weizhi Chen 等",
+        "topics": [
+          "Agent",
+          "安全评测",
+          "Harness"
+        ],
+        "explainer": "据作者摘要，Agent-Venus 同时研究任务完成能力与安全执行边界，通过环境、执行框架和过程监督的联合改进训练混合专家 Agent。作者分别在任务能力和行为安全基准上比较模型，报告较高的任务可用性和更少的生成 token。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39625",
+        "arxiv": "https://arxiv.org/abs/2612.39625"
+      },
+      {
+        "id": "2612.38455",
+        "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+        "authors": "Weijie Wang、Donny Y. Chen 等",
+        "topics": [
+          "视觉压缩",
+          "新视角合成",
+          "3D"
+        ],
+        "explainer": "据作者摘要，ZPressor++ 基于输入视觉特征的相似程度自适应确定压缩容量，不依赖预先给定的相机姿态或目标视角。作者在六个新视角合成骨干上评估最多 120 个输入视角时的显存、速度及重建质量。",
+        "why": null,
+        "priority": 1,
+        "project": "https://lhmd.top/zpressorpp/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38455",
+        "arxiv": "https://arxiv.org/abs/2612.38455"
+      },
+      {
+        "id": "2612.38306",
+        "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+        "authors": "Guangyang Wu、Zhibin Qin 等",
+        "topics": [
+          "Robot-Use Agent",
+          "世界模型",
+          "主动感知"
+        ],
+        "explainer": "据作者摘要，WorldRUA 将持久场景模型与主动观察结合，在模型中预演动作后再执行。在同一基础 Agent 的 RoboTwin 2.0 对比中，成功率为 90.6% 对 85.0%，平均单回合耗时减少 37%；另有实体机器人多阶段任务测试。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38306",
+        "arxiv": "https://arxiv.org/abs/2612.38306"
+      },
+      {
+        "id": "2612.38982",
+        "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+        "authors": "Taekhyun Park、Minseop Kim 等",
+        "topics": [
+          "世界动作模型",
+          "表征学习",
+          "视觉规划"
+        ],
+        "explainer": "据作者摘要，SunyaWM 研究状态表征与行动的耦合，指出更高有效秩或线性探针分数并不必然带来更好控制。作者在六个环境的七种设置中报告平均成功率 90.8%，同时采用较低秩的潜在空间。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38982",
+        "arxiv": "https://arxiv.org/abs/2612.38982"
+      },
+      {
+        "id": "2612.38570",
+        "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+        "authors": "Tianyi Tang、Yuyang Li 等",
+        "topics": [
+          "Web Agent",
+          "Agent 记忆",
+          "可执行记忆"
+        ],
+        "explainer": "据作者摘要，MemAP 将积累的经验用于可执行决策程序，而非只把记忆文本放进上下文。在 WebArena 上，作者报告 GPT-4o 成功率 61.9%、GPT-5 为 68.7%，并比较执行式经验复用与上下文复用及跨站点迁移表现。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38570",
+        "arxiv": "https://arxiv.org/abs/2612.38570"
+      },
+      {
+        "id": "2612.38896",
+        "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+        "authors": "Shuyao Xu、Xinyu Zhu 等",
+        "topics": [
+          "Agent 训练",
+          "轨迹蒸馏",
+          "Web Agent"
+        ],
+        "explainer": "据作者摘要，CDUP 针对只有历史轨迹、无法重新运行环境的 Agent 学习，将任务划分为阶段并提高较少到达的瓶颈阶段及之后的样本权重。与普通上下文蒸馏相比，作者在 WebShop 和 ScienceWorld 的两个 3B 模型上均报告成功率提升。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38896",
+        "arxiv": "https://arxiv.org/abs/2612.38896"
+      },
+      {
+        "id": "2612.38446",
+        "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+        "authors": "Tianshan Zhang、Arsh Chawla 等",
+        "topics": [
+          "Robot-Use Agent",
+          "决策模型",
+          "效率"
+        ],
+        "explainer": "据作者摘要，JevBot 用单次前向的选择题式决策代替每步生成长文本，再由规划器执行机器人动作。作者报告 RLBench-18 成功率 59.1%、单轮 0.331 秒（A800），另在实体机器人上完成 120 次试验中的 100 次。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38446",
+        "arxiv": "https://arxiv.org/abs/2612.38446"
+      },
+      {
+        "id": "2612.39200",
+        "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+        "authors": "Zhen Fang、Xinyu Liu 等",
+        "topics": [
+          "视觉工作 Agent",
+          "Agent 评测",
+          "产物验证"
+        ],
+        "explainer": "据作者摘要，See2Work 包含九个职业领域、24 种场景的 120 个视觉工作任务，考查 Agent 整合图像、视频等材料并生成符合要求的工作产物。九种模型与 Harness 配置的评分项通过率为 46.3%–68.9%，但全部标准均满足的任务仅 2.5%–11.7%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39200",
+        "arxiv": "https://arxiv.org/abs/2612.39200"
+      },
+      {
+        "id": "2612.39633",
+        "title": "The Geometry of Action-Induced Change in World Models",
+        "authors": "Yupu Yao、Lu Cheng",
+        "topics": [
+          "世界模型",
+          "视觉规划",
+          "低秩表征"
+        ],
+        "explainer": "据作者摘要，研究发现动作造成的局部潜在状态变化可以低维表示，即使完整状态维度很高。L²WM 保留完整状态并对变化建模，作者在四个基准上报告平均规划成功率 93.3%，并在所测设置中缩短规划耗时。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39633",
+        "arxiv": "https://arxiv.org/abs/2612.39633"
+      },
+      {
+        "id": "2612.37438",
+        "title": "Roll-JEPA: Compressing the World Without Losing Control",
+        "authors": "Fan Yang、Yuting Su 等",
+        "topics": [
+          "视觉表征压缩",
+          "世界模型",
+          "机器人控制"
+        ],
+        "explainer": "据作者摘要，Roll-JEPA 联合未来表征预测与行动监督，以压缩无关视觉变化、保留控制所需信息。作者报告 LIBERO 上 20M 参数模型在 40 个任务中达到 96.7% 成功率，并在压缩后的主成分表征上进行额外控制测试。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37438",
+        "arxiv": "https://arxiv.org/abs/2612.37438"
+      },
+      {
         "id": "2612.29884",
         "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
         "authors": "Chaoyi Huang、Gangyi Luo",
@@ -105,6 +275,141 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.29884",
         "arxiv": "https://arxiv.org/abs/2612.29884"
+      },
+      {
+        "id": "2612.37032",
+        "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+        "authors": "Yifan Yang、Yanlin Jin 等",
+        "topics": [
+          "具身感知",
+          "触觉",
+          "手部建模"
+        ],
+        "explainer": "据作者摘要，Touch-AoE 通过同步第一视角视频、手部几何和触觉测量训练 FeelFormer，预测双手姿态、接触及相对触觉响应，并在多个数据集和实体灵巧手实验中评估。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37032",
+        "arxiv": "https://arxiv.org/abs/2612.37032"
+      },
+      {
+        "id": "2612.36232",
+        "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+        "authors": "Lixin Wu、Yunfei Liu 等",
+        "topics": [
+          "机器翻译",
+          "流式生成",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，Confucius4-T3PO 将分段流式监督与多目标轨迹优化结合，训练模型在同时翻译中平衡译文质量与输出延迟。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/netease-youdao/Confucius4-T3PO",
+        "huggingface": "https://huggingface.co/papers/2612.36232",
+        "arxiv": "https://arxiv.org/abs/2612.36232"
+      },
+      {
+        "id": "2612.37079",
+        "title": "Parallelizing Flows for One-Pass Action Generation",
+        "authors": "Kangye Ji、Yanze Zou 等",
+        "topics": [
+          "机器人策略",
+          "Flow Matching",
+          "推理效率"
+        ],
+        "explainer": "据作者摘要，OneFlow 将连续重规划中的动作去噪任务流水化，在一次前向计算中并行推进多个动作块。作者在多种机器人策略与三个基准上比较任务表现，并报告优化后的动作生成速度提升。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37079",
+        "arxiv": "https://arxiv.org/abs/2612.37079"
+      },
+      {
+        "id": "2612.38228",
+        "title": "Gated and Higher-Rank Delta Learning",
+        "authors": "Steve Ta、Yifan Zhang 等",
+        "topics": [
+          "模型架构",
+          "Delta Learning",
+          "表征"
+        ],
+        "explainer": "据作者摘要，研究从统一的加权岭回归目标推导门控与高秩 Delta Learning，比较固定预训练预算下的语言建模和长上下文任务表现。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38228",
+        "arxiv": "https://arxiv.org/abs/2612.38228"
+      },
+      {
+        "id": "2612.39464",
+        "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+        "authors": "Sicheng Yang、Hongqiu Wang 等",
+        "topics": [
+          "医学图像",
+          "视觉语言模型",
+          "分割"
+        ],
+        "explainer": "据作者摘要，SegScale 让视觉语言模型以文本形式输出目标边界坐标，将医学图像分割转化为自回归预测，并在多个成像模态与数据集上评估规模和强化学习的影响。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39464",
+        "arxiv": "https://arxiv.org/abs/2612.39464"
+      },
+      {
+        "id": "2612.35478",
+        "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+        "authors": "Xudong Jiang、Philipp Lindenberger 等",
+        "topics": [
+          "3D 重建",
+          "稠密匹配"
+        ],
+        "explainer": "据作者摘要，DMap 将冻结多视角基础模型的稠密视觉特征与高效几何优化结合，以改善三维重建精度并减少重复计算。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35478",
+        "arxiv": "https://arxiv.org/abs/2612.35478"
+      },
+      {
+        "id": "2612.39740",
+        "title": "ALBUM: Asset Localization By Unified Matching",
+        "authors": "Huachen Gao、Xin Zhang 等",
+        "topics": [
+          "空间理解",
+          "3D 重建",
+          "资产匹配"
+        ],
+        "explainer": "据作者摘要，ALBUM 根据多视角图像和点提示检索三维资产并预测其场景位姿，推理时可更换资产库而无需重新微调。",
+        "why": null,
+        "priority": 2,
+        "project": "https://gaohchen.github.io/ALBUM",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39740",
+        "arxiv": "https://arxiv.org/abs/2612.39740"
+      },
+      {
+        "id": "2612.39286",
+        "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+        "authors": "Zhuoyu Wu、Wenhui Ou 等",
+        "topics": [
+          "医学图像",
+          "数据增强",
+          "视频鲁棒性"
+        ],
+        "explainer": "据作者摘要，MEPVA 从静态图像与分割标注构造具有一致运动信息的短视频样本，以改善单帧息肉分割模型的运动模糊等条件下的鲁棒性，而不增加多帧推理开销。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39286",
+        "arxiv": "https://arxiv.org/abs/2612.39286"
       }
     ]
   },
