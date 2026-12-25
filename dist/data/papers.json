@@ -2,7 +2,7 @@
   {
     "date": "2026-12-24",
     "title": "12 月 24 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 41 篇，本站收录全部 41 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录全部 42 篇，榜单仍可能新增。简介依据作者公开摘要及已有 alphaXiv AI Overview（如可核实）整理。",
     "papers": [
       {
         "id": "2612.34691",
@@ -394,6 +394,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.35372",
         "arxiv": "https://arxiv.org/abs/2612.35372"
+      },
+      {
+        "id": "2612.39594",
+        "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+        "authors": "Kazuki Fujii、Hayate Iso 等",
+        "topics": [
+          "异步强化学习",
+          "Agent 训练",
+          "训练效率"
+        ],
+        "explainer": "据 alphaXiv AI Overview 与作者摘要，异步强化学习应先平衡训练节点与轨迹生成节点的负载，再设置权重版本滞后上限。推理 RL 实验中，相比训练侧瓶颈的配置，平衡节点后的更新吞吐量为原来的 1.80–2.15 倍；多轮 Agent RL 实验主要验证队列和吞吐行为，并未评估下游任务效果。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39594",
+        "arxiv": "https://arxiv.org/abs/2612.39594"
       },
       {
         "id": "2612.29884",
