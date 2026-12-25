@@ -2,7 +2,7 @@
   {
     "date": "2026-12-25",
     "title": "12 月 25 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 20 篇，本站收录全部 20 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 28 篇，本站收录全部 28 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35524",
@@ -246,6 +246,108 @@
         "arxiv": "https://arxiv.org/abs/2612.41057"
       },
       {
+        "id": "2612.41291",
+        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+        "authors": "Yuanhang Xiao、Weijia Zhang 等",
+        "topics": [
+          "Coding Agent",
+          "多轮任务",
+          "回归评测"
+        ],
+        "explainer": "据作者摘要，3DGameAgentBench 跟踪 65 个浏览器三维游戏中的 529 次用户请求，依据每次需求历史决定哪些行为仍应接受测试。25 个 Agent 配置的比较中，加入仍有效的旧需求测试后前两名交换；1525 个同时接受旧需求及最终请求测试的构建中，53 个通过全部最终轮测试，其中 25 个仍未通过至少一项旧需求测试。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41291",
+        "arxiv": "https://arxiv.org/abs/2612.41291"
+      },
+      {
+        "id": "2612.41368",
+        "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+        "authors": "Yingxin Li、Mingqiao Liu 等",
+        "topics": [
+          "Agent Harness",
+          "自我改进",
+          "评测"
+        ],
+        "explainer": "据作者摘要，RSI-Galaxy 研究 Agent 执行框架的适应性与不同任务上的表现，并在多个工具使用基准上比较所得框架与固定框架。作者报告，DeepSeek-V4.1-Flash-1017 在 AutomationBench、MCPMark Verified 和 SkillsBench 上的成绩分别提升 6.33、5.51 和 4.79 个百分点。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41368",
+        "arxiv": "https://arxiv.org/abs/2612.41368"
+      },
+      {
+        "id": "2612.40532",
+        "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+        "authors": "WorldEngine AI Inc.、Changhao Song 等",
+        "topics": [
+          "具身 Agent",
+          "双手机器人",
+          "评测"
+        ],
+        "explainer": "据作者摘要，WEDex 使用相同的执行框架，对 7 个模型在 33 项真实双手机器人任务中开展 4305 次试验。完整框架下最佳模型成功率为 45.2%，但 22 项任务至少成功一次、仅 5 项任务十次均成功，反映出单次成功与重复可靠性之间的差异。",
+        "why": null,
+        "priority": 1,
+        "project": "https://worldengine.ai/wedex/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40532",
+        "arxiv": "https://arxiv.org/abs/2612.40532"
+      },
+      {
+        "id": "2612.40954",
+        "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+        "authors": "Yichong Zhang、Jiayi Qian 等",
+        "topics": [
+          "具身 Agent",
+          "系统性能",
+          "效率评测"
+        ],
+        "explainer": "据作者摘要，EmbodiedPerf 同时记录任务及推理层的时间、能耗与完成效果，并考察高层策略和底层控制共享硬件时的相互干扰。作者的性能模型在给定调用及动作次数的情况下，对四类优化所得任务延迟与能耗的预测误差分别不超过 11.2% 和 3.1%。",
+        "why": null,
+        "priority": 1,
+        "project": "https://wan-research-group.github.io/EmbodiedPerf/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40954",
+        "arxiv": "https://arxiv.org/abs/2612.40954"
+      },
+      {
+        "id": "2612.30876",
+        "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+        "authors": "Yunheng Li、Hao Li 等",
+        "topics": [
+          "多模态",
+          "空间理解",
+          "一致性"
+        ],
+        "explainer": "据作者摘要，SpaceNeXt 先将语言中的指代对象与观测对应，再在共享三维空间中进行几何计算，以缓解语义相同的空间问题出现不同答案的现象。作者报告，使用冻结 27B VLM 的版本在 ReVSI-1K 的平均得分为 85.9。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.30876",
+        "arxiv": "https://arxiv.org/abs/2612.30876"
+      },
+      {
+        "id": "2612.40502",
+        "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+        "authors": "Lucian Bicsi",
+        "topics": [
+          "KV Cache",
+          "长上下文",
+          "推理效率"
+        ],
+        "explainer": "据作者摘要，该方法将单 token 跨层键值缓存压缩到共享 2 KB 表示，在注意力计算中直接读取压缩表示。Qwen3-4B 与 Llama-3.1-8B-Instruct 在包含八项任务的 LongBench 中保留了原 bf16 基准成绩的 98.8%–99.3%；作者还报告单张 24 GB L4 的特定测试中峰值吞吐提升 2.0–5.25 倍。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40502",
+        "arxiv": "https://arxiv.org/abs/2612.40502"
+      },
+      {
         "id": "2612.39800",
         "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
         "authors": "Xinyu Lian、Jian Mao 等",
@@ -344,6 +446,40 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.38977",
         "arxiv": "https://arxiv.org/abs/2612.38977"
+      },
+      {
+        "id": "2612.37326",
+        "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+        "authors": "Hongjian Zhou、Sean Wu 等",
+        "topics": [
+          "模型安全",
+          "监测",
+          "效率"
+        ],
+        "explainer": "据作者摘要，SafeJev 将冻结语言模型的内部激活用于多个安全行为检测任务；在 Llama-3.3-70B 的六项检测任务中报告平均 AUROC 0.768，并比较了共享与独立检测的性能开销。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37326",
+        "arxiv": "https://arxiv.org/abs/2612.37326"
+      },
+      {
+        "id": "2612.41432",
+        "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "authors": "Abdelrahman Elsayed、Abdelrahman Shaker 等",
+        "topics": [
+          "算法推理",
+          "循环 Transformer",
+          "AI for Math"
+        ],
+        "explainer": "据作者摘要，研究考察通过循环 Transformer 执行由语言模型表达的算法步骤，并在 Maze-Hard 等算法基准上比较算法式权重与同结构梯度训练的模型；作者报告前者在特定迷宫测试达到 100% 正确率。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41432",
+        "arxiv": "https://arxiv.org/abs/2612.41432"
       }
     ]
   },
