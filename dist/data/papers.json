@@ -2,7 +2,7 @@
   {
     "date": "2026-12-25",
     "title": "12 月 25 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录全部 6 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 20 篇，本站收录全部 20 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.35524",
@@ -73,6 +73,179 @@
         "arxiv": "https://arxiv.org/abs/2612.32186"
       },
       {
+        "id": "2612.40097",
+        "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+        "authors": "Yiheng Sun、Huifei Wang 等",
+        "topics": [
+          "多 Agent",
+          "交接",
+          "状态管理",
+          "评测"
+        ],
+        "explainer": "据作者摘要，研究对 6 个公开语料库的 360 个任务进行分析，发现自然语言交接既能滤除噪声，也可能改变既有判断的地位：16.8% 的单步交接出现不合理的判断状态变化。即使被问及的主题仍可从交接中找回，Agent 也有 32.7% 的决策与读取完整记录时相反；作者还比较了 15 种交互形式。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40097",
+        "arxiv": "https://arxiv.org/abs/2612.40097"
+      },
+      {
+        "id": "2612.41332",
+        "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+        "authors": "Yuchi Wang、Xinyu Fang 等",
+        "topics": [
+          "GUI Agent",
+          "专业工作流",
+          "CAD",
+          "评测"
+        ],
+        "explainer": "据作者摘要，CADFlow 收录跨五个领域的 130 项专业 CAD 任务，要求 Agent 在原生应用中完成相互依赖的操作，并通过程序检查与独立检查分别评估功能、工程和视觉质量。12 个前沿模型的实验中最高得分为 71.93/100，多数低于 50；该分数不是完整任务成功率。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41332",
+        "arxiv": "https://arxiv.org/abs/2612.41332"
+      },
+      {
+        "id": "2612.39353",
+        "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+        "authors": "Guanxu Chen、Qihao Lin 等",
+        "topics": [
+          "Agent 自我改进",
+          "实验平台",
+          "评测"
+        ],
+        "explainer": "据作者摘要，Multivac-RSI 是研究递归自我改进的实验平台，探索跨不同任务和实验环境的迭代评估。作者报告了科学研究、计算机操作及机器人操作等领域的实验，并将环境访问边界作为平台设计的一部分。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39353",
+        "arxiv": "https://arxiv.org/abs/2612.39353"
+      },
+      {
+        "id": "2612.31967",
+        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+        "authors": "Cheng Yang、Youjin Wang 等",
+        "topics": [
+          "多 Agent",
+          "组织协作",
+          "共享记忆"
+        ],
+        "explainer": "据作者摘要，论文将研究对象从单一模型与临时 Agent 工作流拓展到持续运行的 Agent 组织，讨论协作记忆、治理和协调成本。作者对 210 种 Agent 架构及基准开展量化分析，报告部分可调整的协作方式相较固定流程更有优势，但复杂企业任务和多年模拟仍暴露可靠性问题。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31967",
+        "arxiv": "https://arxiv.org/abs/2612.31967"
+      },
+      {
+        "id": "2612.33738",
+        "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+        "authors": "SingVL Team、Yichen Bai 等",
+        "topics": [
+          "多模态",
+          "OCR",
+          "多教师蒸馏",
+          "感知"
+        ],
+        "explainer": "据作者摘要，SingVL 先强化八类专家能力，再结合专家数据的监督微调和多教师在线策略蒸馏，将感知、推理等能力整合到统一模型，并评估通用能力是否保留。作者报告其在覆盖 107 个评测配置的四类评估中，类别平均分均超过基础模型。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33738",
+        "arxiv": "https://arxiv.org/abs/2612.33738"
+      },
+      {
+        "id": "2612.39846",
+        "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+        "authors": "Wanshui Gan、Jinghao Yan 等",
+        "topics": [
+          "空间理解",
+          "视觉语言模型",
+          "评测"
+        ],
+        "explainer": "据作者摘要，该基准要求视觉语言模型把真实场景重建为具有实际尺度的可执行三维程序，分别评价几何、语义和视觉保真度。相较仅使用 RGB 的重建，深度辅助重建在三个仿真领域降低几何误差并提高下游任务表现，作者另展示了真实机器人任务的迁移实验。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39846",
+        "arxiv": "https://arxiv.org/abs/2612.39846"
+      },
+      {
+        "id": "2612.41454",
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "authors": "Ying Wu、Boxuan Dong 等",
+        "topics": [
+          "具身 Agent",
+          "世界模型",
+          "对照实验"
+        ],
+        "explainer": "据作者摘要，研究对比使用不同预训练骨干、相同动作专家结构和机器人示范训练的 WAM 与 VLA。W-WAM 在三个基准共 114 项任务中胜出 62 项、打平 20 项；四项真实任务的标准试验完成率为 78% 对 72%，有干扰物时为 40% 对 26.67%。结论限于这组对照配置。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41454",
+        "arxiv": "https://arxiv.org/abs/2612.41454"
+      },
+      {
+        "id": "2612.40964",
+        "title": "MoRA-World: A World Robots Can Practice In",
+        "authors": "Ye Fang、Shuai Yang 等",
+        "topics": [
+          "具身学习",
+          "世界模型",
+          "仿真"
+        ],
+        "explainer": "据作者摘要，MoRA-World 结合视频生成与三维场景约束，模拟机器人动作引起的观察变化，用于训练与闭环评估。作者报告五项真实机器人任务中，使用其生成数据训练或微调的策略平均成功率从基线的 18% 提升到 66%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40964",
+        "arxiv": "https://arxiv.org/abs/2612.40964"
+      },
+      {
+        "id": "2612.39173",
+        "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+        "authors": "Haobo Li、Yanhong Zeng 等",
+        "topics": [
+          "世界模型",
+          "动作一致性",
+          "评测"
+        ],
+        "explainer": "据作者摘要，研究发现动作条件世界模型仅改变采样种子便可能产生不同交互结果，且单纯图像相似度并不保证预测动作正确。DreamTamer 同时关注运动与视觉一致性；作者报告三个模型的平均及四次采样最差预测质量改善，在 RoboArena 真实轨迹上的成功召回率提升至 90.6%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39173",
+        "arxiv": "https://arxiv.org/abs/2612.39173"
+      },
+      {
+        "id": "2612.41057",
+        "title": "Nesterov Policy Optimization",
+        "authors": "Yuzhong Zhao、Lingjie Jiang 等",
+        "topics": [
+          "强化学习",
+          "Agent 训练",
+          "稳定性"
+        ],
+        "explainer": "据作者摘要，Nesterov Policy Optimization 针对异步轨迹、策略滞后和训练推理不一致引发的训练不稳定问题，通过移动锚点约束策略更新；作者在推理及多环境 Agent RL 基准中报告相较离策略基线更稳定的表现。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41057",
+        "arxiv": "https://arxiv.org/abs/2612.41057"
+      },
+      {
         "id": "2612.39800",
         "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
         "authors": "Xinyu Lian、Jian Mao 等",
@@ -104,6 +277,73 @@
         "github": "https://github.com/bjzhb666/DESA",
         "huggingface": "https://huggingface.co/papers/2612.39741",
         "arxiv": "https://arxiv.org/abs/2612.39741"
+      },
+      {
+        "id": "2612.32047",
+        "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+        "authors": "Xiaoyang Yi、Wei Zhang 等",
+        "topics": [
+          "视觉语言模型",
+          "视频理解",
+          "评测"
+        ],
+        "explainer": "据作者摘要，Human-Venus 研究图像和视频中人物行为、外观及互动的细粒度理解；作者使用超过 62 万个训练样例，并在含 18 项子任务、5000 道问题的 Individua 基准上评估模型。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32047",
+        "arxiv": "https://arxiv.org/abs/2612.32047"
+      },
+      {
+        "id": "2612.41441",
+        "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+        "authors": "Wei Cao、Hao Zhang 等",
+        "topics": [
+          "视频生成",
+          "多视角",
+          "评测"
+        ],
+        "explainer": "据作者摘要，RetakeBench 对 83 个案例、7 个模型评估真实动态视频的极端视角重定向，结合重建参考场景评价相机轨迹准确性与主体保真度，弥补常用视觉质量指标的不足。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41441",
+        "arxiv": "https://arxiv.org/abs/2612.41441"
+      },
+      {
+        "id": "2612.41443",
+        "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+        "authors": "Guian Fang、Dongyue Lu 等",
+        "topics": [
+          "流式生成",
+          "渲染",
+          "效率"
+        ],
+        "explainer": "据作者摘要，PixRenderer 在推理阶段去除 VAE，通过结构条件和特征到像素的解码生成视频；相较其他条件相同的含 VAE 模型，作者报告相近质量下单 GPU 速度约为两倍。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41443",
+        "arxiv": "https://arxiv.org/abs/2612.41443"
+      },
+      {
+        "id": "2612.38977",
+        "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+        "authors": "Yan Hong、Ziheng Peng 等",
+        "topics": [
+          "模型合并",
+          "专家模型"
+        ],
+        "explainer": "据作者摘要，CalibFlow 结合权重和激活信号合并具有共同预训练起点的专家模型，在四个基础模型、4–16 个专家的设置中改善通用能力保留及专家能力融合。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38977",
+        "arxiv": "https://arxiv.org/abs/2612.38977"
       }
     ]
   },
