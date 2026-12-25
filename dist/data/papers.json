@@ -1,5 +1,113 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "12 月 25 日 Hugging Face 论文速览",
+    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录全部 6 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "papers": [
+      {
+        "id": "2612.35524",
+        "title": "Omni-Agent: Harnessing Agents for Any Modality",
+        "authors": "Hao Fei、Mingyang Hao 等",
+        "topics": [
+          "多模态 Agent",
+          "Harness",
+          "感知评测"
+        ],
+        "explainer": "据作者摘要，Omni-Agent 无需额外训练，通过覆盖 11 类数据形式的感知算子核验文件解码并逐步提取内容，再利用独立推理轨迹的分歧触发复核。作者分别评估感知与最终答案，在 10 个骨干模型上相较仅使用工具的 Agent，困难任务感知准确率平均提升 10.1 个百分点，整体答案准确率平均提升 8.8 个百分点。",
+        "why": null,
+        "priority": 1,
+        "project": "https://omni-verses.github.io/Omni-Agent/",
+        "github": "https://github.com/Omni-Verses/Omni-Agent",
+        "huggingface": "https://huggingface.co/papers/2612.35524",
+        "arxiv": "https://arxiv.org/abs/2612.35524"
+      },
+      {
+        "id": "2612.38897",
+        "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+        "authors": "Yin Xie、Yunyao Yan 等",
+        "topics": [
+          "视觉 Token 压缩",
+          "流式视频理解",
+          "计算机操作 Agent"
+        ],
+        "explainer": "据作者摘要，OV2.5 利用视频编码成本选取活跃图像块，在固定视觉 token 预算内保持空间覆盖，并将持续感知与回答生成并行处理。9B 版本在 10 项离线视频基准上以少 2.3–24.1 倍的视觉 token 达到或超过 Qwen3.5-9B 的最佳分数；在 1 fps 输入、生成 2048 token 回答时，峰值帧延迟由 25.2 秒降至 187 毫秒。",
+        "why": null,
+        "priority": 1,
+        "project": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38897",
+        "arxiv": "https://arxiv.org/abs/2612.38897"
+      },
+      {
+        "id": "2612.39578",
+        "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+        "authors": "Yuxue Yang、Chenjie Cao 等",
+        "topics": [
+          "世界模型",
+          "空间记忆",
+          "视频生成"
+        ],
+        "explainer": "据作者摘要，WorldVerse 将不同组织形式的视角统一到视频扩散模型中，通过相机位姿位置编码和三维渲染先验加强视角一致性，还提供用于长程流式探索的自回归版本。作者在单图场景探索、稀疏视角合成及 3DGS 增强任务上验证了方法。",
+        "why": null,
+        "priority": 1,
+        "project": "https://world-verse.github.io",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39578",
+        "arxiv": "https://arxiv.org/abs/2612.39578"
+      },
+      {
+        "id": "2612.32186",
+        "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+        "authors": "Mingfei Lu、Xixuan Hao 等",
+        "topics": [
+          "长上下文",
+          "混合语言模型",
+          "KV Cache"
+        ],
+        "explainer": "据作者摘要，混合循环与注意力的语言模型在驱逐 KV Cache 但保留循环状态时可能陷入重复生成。ReSink 无需训练或新增缓存槽，仅调整边界 token 的状态处理；作者报告延迟开销低于 0.7%，实验覆盖七种缓存驱逐策略及长视频问答，并在最长 100 万 token 的测试中保持稳定生成。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32186",
+        "arxiv": "https://arxiv.org/abs/2612.32186"
+      },
+      {
+        "id": "2612.39800",
+        "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+        "authors": "Xinyu Lian、Jian Mao 等",
+        "topics": [
+          "具身学习",
+          "三维生成",
+          "仿真"
+        ],
+        "explainer": "据作者摘要，该方法联合生成可动三维物体的零件几何、运动连接及物理属性，并展示了利用生成资产训练的操作策略向真实物体迁移的实验。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39800",
+        "arxiv": "https://arxiv.org/abs/2612.39800"
+      },
+      {
+        "id": "2612.39741",
+        "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+        "authors": "Hongbo Zhao、Fanhu Zeng 等",
+        "topics": [
+          "模型合并",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，DESA 在共享谱空间中调整各强化学习专家的合并能量分配，在语言与视觉语言专家池的实验中改善了平均准确率和能力保留。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/bjzhb666/DESA",
+        "huggingface": "https://huggingface.co/papers/2612.39741",
+        "arxiv": "https://arxiv.org/abs/2612.39741"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "12 月 24 日 Hugging Face 论文速览",
     "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录全部 42 篇，榜单仍可能新增。简介依据作者公开摘要及已有 alphaXiv AI Overview（如可核实）整理。",
