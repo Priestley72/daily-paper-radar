@@ -2,7 +2,7 @@
   {
     "date": "2026-12-25",
     "title": "12 月 25 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 39 篇，本站收录全部 39 篇，榜单仍可能新增。简介依据作者公开摘要及已有 alphaXiv AI Overview（如可核实）整理。",
+    "summary": "核对时 Hugging Face 日榜可见 41 篇，本站收录全部 41 篇，榜单仍可能新增。简介依据作者公开摘要及已有 alphaXiv AI Overview（如可核实）整理。",
     "papers": [
       {
         "id": "2612.35524",
@@ -431,6 +431,40 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.37946",
         "arxiv": "https://arxiv.org/abs/2612.37946"
+      },
+      {
+        "id": "2612.38130",
+        "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+        "authors": "Maxim Divilkovskiy",
+        "topics": [
+          "凸优化",
+          "梯度下降",
+          "Lean"
+        ],
+        "explainer": "据作者摘要，针对光滑凸最小化，论文提出确定性自适应步长策略，每轮使用一次一阶 oracle，末次迭代目标误差达到 O(T^(-51/40))，指数 1.275 高于预先固定确定性步长的 Silver 指数 log₂(1+√2)≈1.2716。作者同时提供参考实现、精确算术检查和主要收敛界的 Lean 形式化，本站未独立运行验证。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/sizzziy/adaptive-gd-break-silver",
+        "huggingface": "https://huggingface.co/papers/2612.38130",
+        "arxiv": "https://arxiv.org/abs/2612.38130"
+      },
+      {
+        "id": "2507.14503",
+        "title": "Knowledge Distillation as Conditional Generation",
+        "authors": "Jiequan Cui、Beier Zhu 等",
+        "topics": [
+          "知识蒸馏",
+          "视觉表征",
+          "条件生成"
+        ],
+        "explainer": "据作者摘要（2026 年 12 月 24 日修订版），CondKD 将蒸馏转化为给定学生表征时生成教师表征的条件分布建模，并支持无监督与有监督训练；作者报告 ResNet-50 在无额外数据、训练 600 轮的设置下达到 ImageNet top-1 82.36%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation",
+        "huggingface": "https://huggingface.co/papers/2507.14503",
+        "arxiv": "https://arxiv.org/abs/2507.14503"
       },
       {
         "id": "2612.39800",
