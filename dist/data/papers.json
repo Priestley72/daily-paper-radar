@@ -2,7 +2,7 @@
   {
     "date": "2026-12-25",
     "title": "12 月 25 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 28 篇，本站收录全部 28 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 39 篇，本站收录全部 39 篇，榜单仍可能新增。简介依据作者公开摘要及已有 alphaXiv AI Overview（如可核实）整理。",
     "papers": [
       {
         "id": "2612.35524",
@@ -348,6 +348,91 @@
         "arxiv": "https://arxiv.org/abs/2612.40502"
       },
       {
+        "id": "2612.41450",
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "authors": "Yuxuan Zhang、Haoxiang Cao 等",
+        "topics": [
+          "Agent Harness",
+          "自我改进",
+          "泛化评测"
+        ],
+        "explainer": "据 alphaXiv AI Overview 与作者摘要，RSIBench 固定模型权重，使用 100 项任务（训练与留出集各 50 项）评估执行框架调整后能否泛化。Claude Opus 5 的留出集平均得分提升 8.33 个百分点，而 GPT-5.5 整体仅提升 0.55 个百分点、Science 留出集下降 8.33 个百分点；实验尚未分离递归调整本身与非递归搜索的效果。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41450",
+        "arxiv": "https://arxiv.org/abs/2612.41450"
+      },
+      {
+        "id": "2612.40749",
+        "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+        "authors": "Yongkang Yang、Zhezheng Hao 等",
+        "topics": [
+          "知识蒸馏",
+          "推理",
+          "AI for Math"
+        ],
+        "explainer": "据作者摘要，研究考察具有参考答案或环境反馈等额外信息的教师是否能稳定提升在线自蒸馏效果，发现训练前师生反思程度的差异与训练后表现密切相关。作者提出 EpiC，并在涵盖六种模型、14 个配置的实验中报告相较标准在线自蒸馏的性能提升。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40749",
+        "arxiv": "https://arxiv.org/abs/2612.40749"
+      },
+      {
+        "id": "2612.35130",
+        "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+        "authors": "Yi Ren、Zhihang Yuan 等",
+        "topics": [
+          "Coding Agent",
+          "EDA",
+          "评测"
+        ],
+        "explainer": "据作者摘要，MetaEDA-Bench 基于 15 个开源电路，设置 90 项独立任务和 15 项端到端任务，评价 Agent 构建电子设计自动化工具后的交付与资源使用。作者报告两种被测系统生成的工具分别为 15 个及 7 个电路交付通过评测的布局，结果限于基准所设验收标准。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35130",
+        "arxiv": "https://arxiv.org/abs/2612.35130"
+      },
+      {
+        "id": "2612.41084",
+        "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+        "authors": "Xuechen Wang、Yangguang Zhang 等",
+        "topics": [
+          "世界模型",
+          "视频",
+          "可执行场景"
+        ],
+        "explainer": "据作者摘要，World2Code 将视频生成与可执行三维场景表示结合，旨在保留场景状态及交互因果关系。作者通过多个场景的定性实验展示从单目视频得到可交互三维世界的效果，尚非定量可靠性验证。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41084",
+        "arxiv": "https://arxiv.org/abs/2612.41084"
+      },
+      {
+        "id": "2612.37946",
+        "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+        "authors": "Tolga Erdönmez、Johannes Lohmöller 等",
+        "topics": [
+          "多 Agent",
+          "安全",
+          "信息流控制"
+        ],
+        "explainer": "据作者摘要，研究关注跨 Agent 通信中的不可信信息传播，提出 MASIF 防御框架，对多 Agent 系统实施统一的信息流控制。作者在新评测 Massette 的三种开源模型实验中报告攻击成功率不超过 0.6%，但结果限于所测试设置。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37946",
+        "arxiv": "https://arxiv.org/abs/2612.37946"
+      },
+      {
         "id": "2612.39800",
         "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
         "authors": "Xinyu Lian、Jian Mao 等",
@@ -480,6 +565,106 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.41432",
         "arxiv": "https://arxiv.org/abs/2612.41432"
+      },
+      {
+        "id": "2612.34295",
+        "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+        "authors": "Emilio Ferrara",
+        "topics": [
+          "模型行为",
+          "安全评测",
+          "可靠性"
+        ],
+        "explainer": "据作者摘要，作者对两个模型家族三种开源模型开展 11520 次试验，发现模型对自身行为变化的口头解释并不总能可靠反映实际行为，强调独立行为测试及外部监督对于评估可靠性的重要性。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34295",
+        "arxiv": "https://arxiv.org/abs/2612.34295"
+      },
+      {
+        "id": "2612.34280",
+        "title": "Language Models as Observers of Their Own Bias",
+        "authors": "Emilio Ferrara",
+        "topics": [
+          "模型偏差",
+          "自我评估"
+        ],
+        "explainer": "据作者摘要，研究在多个模型与刻板印象测试上比较模型自评和外部观察，未发现明确的第一人称自评优势，因此建议以独立行为测试核实偏差自评。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34280",
+        "arxiv": "https://arxiv.org/abs/2612.34280"
+      },
+      {
+        "id": "2612.41229",
+        "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+        "authors": "Jie Ying",
+        "topics": [
+          "LLM 审稿",
+          "科研评测",
+          "公平性"
+        ],
+        "explainer": "据作者摘要，AIRBench 基于 117 篇论文构造匹配文稿并收集 1755 份模型评审，发现模型评分可能对 AI 改写方式敏感，提示自动审稿需将科学判断与实际证据绑定。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41229",
+        "arxiv": "https://arxiv.org/abs/2612.41229"
+      },
+      {
+        "id": "2612.31909",
+        "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+        "authors": "Lin Gu、Youhui Yun 等",
+        "topics": [
+          "AI for Science",
+          "物理",
+          "超分辨率"
+        ],
+        "explainer": "据作者摘要，BambooSR 利用物理先验重建稀疏探测信号的连续空间分布；作者报告在真实 PandaX-4T 探测器壁面事件上，校准后位置重建分辨率改善 39.6%。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31909",
+        "arxiv": "https://arxiv.org/abs/2612.31909"
+      },
+      {
+        "id": "2612.37025",
+        "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+        "authors": "Xiangtai Yang、Runzhao Yao 等",
+        "topics": [
+          "三维视觉",
+          "点云配准"
+        ],
+        "explainer": "据作者摘要，R² 将点云配准转化为共享几何空间回归，无需逐点对应标签，在 3DMatch 和 3DLoMatch 上获得具有竞争力的配准准确率和速度。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37025",
+        "arxiv": "https://arxiv.org/abs/2612.37025"
+      },
+      {
+        "id": "2612.39025",
+        "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+        "authors": "Xilin Xia、Qianzhen Chen 等",
+        "topics": [
+          "Agent 安全",
+          "隐私风险",
+          "评测"
+        ],
+        "explainer": "据作者摘要，BenchImpossible 研究通用 Coding Agent 在公开评测环境中从间接观测推断信息的能力，提示需要对系统输出及数据隐私开展独立风险评估。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39025",
+        "arxiv": "https://arxiv.org/abs/2612.39025"
       }
     ]
   },
