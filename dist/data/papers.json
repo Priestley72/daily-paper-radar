@@ -2,7 +2,7 @@
   {
     "date": "2026-12-25",
     "title": "12 月 25 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 41 篇，本站收录全部 41 篇，榜单仍可能新增。简介依据作者公开摘要及已有 alphaXiv AI Overview（如可核实）整理。",
+    "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录全部 42 篇，榜单仍可能新增。简介依据作者公开摘要及已有 alphaXiv AI Overview（如可核实）整理。",
     "papers": [
       {
         "id": "2612.35524",
@@ -699,6 +699,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.39025",
         "arxiv": "https://arxiv.org/abs/2612.39025"
+      },
+      {
+        "id": "2612.41052",
+        "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+        "authors": "Lngel Kyo",
+        "topics": [
+          "世界模型",
+          "具身控制",
+          "安全评测"
+        ],
+        "explainer": "据作者摘要，PhysBarrier-WM 结合数值误差处理、安全约束与自适应世界模型，研究接触操作中的控制稳定性；作者在 ManiSkill3 留出仿真任务中报告 82.3% 的分布外安全成功率，尚非实体机器人验证。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41052",
+        "arxiv": "https://arxiv.org/abs/2612.41052"
       }
     ]
   },
