@@ -2,7 +2,7 @@
   {
     "date": "2026-12-28",
     "title": "12 月 28 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 20 篇，本站收录全部 20 篇，榜单仍可能新增。简介依据作者公开摘要整理，部分结合 alphaXiv AI Overview。",
+    "summary": "核对时 Hugging Face 日榜可见 21 篇，本站收录全部 21 篇，榜单仍可能新增。简介依据作者公开摘要整理，部分结合 alphaXiv AI Overview。",
     "papers": [
       {
         "id": "2612.39241",
@@ -343,6 +343,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.27322",
         "arxiv": "https://arxiv.org/abs/2612.27322"
+      },
+      {
+        "id": "2612.40160",
+        "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+        "authors": "Levi Harris、Danish Mansoor、Auroop Ganguly",
+        "topics": [
+          "气象",
+          "概率预测",
+          "深度学习"
+        ],
+        "explainer": "据作者摘要，该方法对美国本土雷达降水估计进行概率偏差校正并估计不确定性；在 2025 年全年测试数据中，作者报告美国西部小时平均绝对误差减少 23.2%。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40160",
+        "arxiv": "https://arxiv.org/abs/2612.40160"
       }
     ]
   },
