@@ -2,7 +2,7 @@
   {
     "date": "2026-12-28",
     "title": "12 月 28 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 12 篇，本站收录全部 12 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 15 篇，本站收录全部 15 篇，榜单仍可能新增。简介依据作者公开摘要整理，部分结合 alphaXiv AI Overview。",
     "papers": [
       {
         "id": "2612.39241",
@@ -160,6 +160,40 @@
         "arxiv": "https://arxiv.org/abs/2612.27098"
       },
       {
+        "id": "2612.41448",
+        "title": "Motion World Models for Robot Control",
+        "authors": "Xiang Li、Yichi Zhang 等",
+        "topics": [
+          "具身 Agent",
+          "世界模型",
+          "运动预测"
+        ],
+        "explainer": "据 alphaXiv AI Overview 与作者摘要，MWMs 联合预测未来 RGB、像素运动及相对深度，借助视频模型的共享特征直接预测机器人动作，执行时不必先解码未来视频。作者报告多个机器人学习基准的任务成功率优于包括纯 RGB 世界模型在内的基线。",
+        "why": null,
+        "priority": 1,
+        "project": "https://lostxine.github.io/MWMs/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41448",
+        "arxiv": "https://arxiv.org/abs/2612.41448"
+      },
+      {
+        "id": "2612.37545",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "authors": "Andrea Miele、Riccardo Tripodi 等",
+        "topics": [
+          "AI for Math",
+          "扩散语言模型",
+          "训练效率"
+        ],
+        "explainer": "据作者摘要，Basil 1B 从零训练面向数学、代码及科学推理的块扩散语言模型，预训练与微调使用约 890 亿 token 和 1500 H200 GPU 小时。作者报告四项推理基准上达到部分规模更大、训练算力更多的扩散模型水平；单 H200 在最佳准确率配置下生成速度约 900 token/s。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37545",
+        "arxiv": "https://arxiv.org/abs/2612.37545"
+      },
+      {
         "id": "2612.40074",
         "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
         "authors": "Keuntae Kim、Beomseok Lee 等",
@@ -207,6 +241,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.40471",
         "arxiv": "https://arxiv.org/abs/2612.40471"
+      },
+      {
+        "id": "2612.40750",
+        "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+        "authors": "Zihao He、Songhua Liu",
+        "topics": [
+          "视觉生成",
+          "潜空间",
+          "模型互操作"
+        ],
+        "explainer": "据作者摘要，UniLatent 以统一潜空间连接 13 种图像与视频 VAE，无需先解码为像素即可在不同编码器间转换；合并共享骨干的适配器后降低模型存储需求。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/RedRoman/unilatent",
+        "huggingface": "https://huggingface.co/papers/2612.40750",
+        "arxiv": "https://arxiv.org/abs/2612.40750"
       }
     ]
   },
