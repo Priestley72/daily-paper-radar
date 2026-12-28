@@ -2,7 +2,7 @@
   {
     "date": "2026-12-28",
     "title": "12 月 28 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 15 篇，本站收录全部 15 篇，榜单仍可能新增。简介依据作者公开摘要整理，部分结合 alphaXiv AI Overview。",
+    "summary": "核对时 Hugging Face 日榜可见 17 篇，本站收录全部 17 篇，榜单仍可能新增。简介依据作者公开摘要整理，部分结合 alphaXiv AI Overview。",
     "papers": [
       {
         "id": "2612.39241",
@@ -192,6 +192,40 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.37545",
         "arxiv": "https://arxiv.org/abs/2612.37545"
+      },
+      {
+        "id": "2612.40707",
+        "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+        "authors": "Yixuan Tang、Yi Yang",
+        "topics": [
+          "Agent 评测",
+          "多 Agent",
+          "任务验证"
+        ],
+        "explainer": "据作者摘要，BenchSage 将 1167 篇基准论文与仓库中的经验提炼成 269 项可复用技能，由独立 Agent 分工规划、审查、构建并执行验证，从自然语言需求生成可运行的基准。作者在编码和科学发现领域生成的 30 个基准上评估 14 种求解模型，报告相比基线更好的区分度与分半信度；轨迹分析发现通过现有测试或脚本正常运行仍可能掩盖边界条件错误及结论与结果不符。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/yixuantt/BenchSage",
+        "huggingface": "https://huggingface.co/papers/2612.40707",
+        "arxiv": "https://arxiv.org/abs/2612.40707"
+      },
+      {
+        "id": "2612.32646",
+        "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+        "authors": "Juhyun Park、Hyunjun Jang 等",
+        "topics": [
+          "Agent 记忆",
+          "多模态",
+          "长时序评测"
+        ],
+        "explainer": "据作者摘要，EgoSandbox 对既有第一视角视频按可配置日程组合，构建包含 5 个角色、每个 28 天经历及 1000 道问题的 EgoDays 基准，专门考察对相似日常经历的区分。最佳记忆方法准确率仅为 43.4%，直接提供证据帧时为 77.7%；作者发现即使保留相关证据，仍可能无法定位到正确日期。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32646",
+        "arxiv": "https://arxiv.org/abs/2612.32646"
       },
       {
         "id": "2612.40074",
