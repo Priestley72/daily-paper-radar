@@ -2,7 +2,7 @@
   {
     "date": "2026-12-28",
     "title": "12 月 28 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 3 篇，本站收录全部 3 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 11 篇，本站收录全部 11 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.39241",
@@ -40,6 +40,109 @@
         "arxiv": "https://arxiv.org/abs/2612.40783"
       },
       {
+        "id": "2612.37610",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "authors": "Geyi Fan、Yuji Wang 等",
+        "topics": [
+          "具身 Agent",
+          "多轮交互",
+          "意图变化",
+          "评测"
+        ],
+        "explainer": "据作者摘要，Talk2Switch 在不重置环境的情况下评估机器人对用户新指令的处理，分别衡量目标与约束是否完成、交互管理是否正确。采用共享场景记忆的 SHINE 框架配合微调后的执行器，在 LIBERO-Goal-Switch 上的指令成功率相较原执行器提升 63.83 个百分点；Audio-Switch 交互成功率相较 ASR+Agent 基线提升 41.19 个百分点。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37610",
+        "arxiv": "https://arxiv.org/abs/2612.37610"
+      },
+      {
+        "id": "2612.40423",
+        "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+        "authors": "Shaocong Dong、Xiangjun Gao 等",
+        "topics": [
+          "Coding Agent",
+          "CAD",
+          "视觉验证"
+        ],
+        "explainer": "据作者摘要，薄壁零件粗略几何形状正确时，整体相似度仍可能漏检局部连接缺陷，因此 JunctionAgent 将局部证据用于逐处复核。预先设定的 112 个测试零件配对实验中，连接错误总数由 615 降至 217，无连接错误的模型比例从 75% 提升至 86%，运行时间相近。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40423",
+        "arxiv": "https://arxiv.org/abs/2612.40423"
+      },
+      {
+        "id": "2612.41456",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "authors": "Yiran Guan、Cheng Wang 等",
+        "topics": [
+          "多模态",
+          "流式空间推理",
+          "三维重建"
+        ],
+        "explainer": "据作者摘要，Uspace 从同一多模态模型的隐藏状态解码逐帧深度和相机位姿，同时支持空间问答及回答时机判断，不依赖独立几何模块。4B 版本报告 VSI-Bench 得分 74.2、Stream3D-Bench 回答时机准确率 96.1%，单 GPU 每帧处理约 33 ms。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41456",
+        "arxiv": "https://arxiv.org/abs/2612.41456"
+      },
+      {
+        "id": "2612.37753",
+        "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+        "authors": "Linghao Liu、Meng Luo 等",
+        "topics": [
+          "Agent Harness",
+          "视频生产",
+          "需求验证"
+        ],
+        "explainer": "据作者摘要，UniVA-Skill 将制作知识封装为 99 项技能、7 条流程与 33 个媒介工具，并将媒体操作与用户已批准的计划版本绑定。在两组配对示例中，计划式生成满足全部 16 项需求标准，直接生成满足 11 项；作者也记录了计划式结果中未遵守镜头连续性要求的案例。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37753",
+        "arxiv": "https://arxiv.org/abs/2612.37753"
+      },
+      {
+        "id": "2612.41334",
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "authors": "Xinyuan Xie、Zheng Yu 等",
+        "topics": [
+          "Coding Agent",
+          "数值一致性",
+          "AI 基础设施"
+        ],
+        "explainer": "据作者摘要，NumericBridge 面向 GPU 与 NPU 软件栈的数值差异，辅助诊断、验证修复并积累可复用案例。截至 2026 年 12 月，社区记录 1109 个案例、677 个问题及 279 项验证修复，提交到上游项目的 45 项 PR/MR 中有 3 项已合并。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41334",
+        "arxiv": "https://arxiv.org/abs/2612.41334"
+      },
+      {
+        "id": "2612.35525",
+        "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+        "authors": "Yufeng Yuan、Shuaiting Li 等",
+        "topics": [
+          "世界模型",
+          "量化",
+          "KV Cache"
+        ],
+        "explainer": "据作者摘要，TRACER 针对因果世界模型长序列中累积的量化误差进行缓存校准；在四种世界模型、四种量化方法的实验中改善生成质量，W4A8 设置相较 BF16 端到端延迟最高减少 30.7%、峰值显存减少 59.0%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.35525",
+        "arxiv": "https://arxiv.org/abs/2612.35525"
+      },
+      {
         "id": "2612.40074",
         "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
         "authors": "Keuntae Kim、Beomseok Lee 等",
@@ -54,6 +157,39 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.40074",
         "arxiv": "https://arxiv.org/abs/2612.40074"
+      },
+      {
+        "id": "2612.34357",
+        "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+        "authors": "Chengxiang Huang、Haopeng Zhang 等",
+        "topics": [
+          "优化器",
+          "深度学习"
+        ],
+        "explainer": "据作者摘要，ASM 将 Muon 更新幅度相对权重范数的隐式衰减改为显式调度，在语言建模与图像分类实验中报告较低额外开销下的性能改善。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.34357",
+        "arxiv": "https://arxiv.org/abs/2612.34357"
+      },
+      {
+        "id": "2612.40471",
+        "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+        "authors": "Shaocong Dong、Lihe Ding 等",
+        "topics": [
+          "世界模型",
+          "手物交互",
+          "生成"
+        ],
+        "explainer": "据作者摘要，HOI-World 联合生成视频与时序对齐的三维几何，用于预测手与物体的交互，作者报告相较既有方法改善接触一致性并减少穿插现象。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40471",
+        "arxiv": "https://arxiv.org/abs/2612.40471"
       }
     ]
   },
