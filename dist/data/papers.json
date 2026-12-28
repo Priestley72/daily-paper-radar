@@ -2,7 +2,7 @@
   {
     "date": "2026-12-28",
     "title": "12 月 28 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 17 篇，本站收录全部 17 篇，榜单仍可能新增。简介依据作者公开摘要整理，部分结合 alphaXiv AI Overview。",
+    "summary": "核对时 Hugging Face 日榜可见 20 篇，本站收录全部 20 篇，榜单仍可能新增。简介依据作者公开摘要整理，部分结合 alphaXiv AI Overview。",
     "papers": [
       {
         "id": "2612.39241",
@@ -228,6 +228,23 @@
         "arxiv": "https://arxiv.org/abs/2612.32646"
       },
       {
+        "id": "2612.38166",
+        "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+        "authors": "Yang Liu、Yifeng Fan 等",
+        "topics": [
+          "多模态",
+          "语音决策",
+          "持续学习"
+        ],
+        "explainer": "据作者摘要，训练单次前向决策模型时新增技能可能使模型忽略语音线索，AF-JEV 利用依赖重音差异的回放样本缓解这一问题。在相同训练算力下，与匹配的回放基线相比，同文本不同重音的配对测试得分提高 5.2 个百分点，未检测到其他技能显著受损；作者还在 Qwen2-Audio 上验证了该方法。",
+        "why": null,
+        "priority": 1,
+        "project": "https://yangliuav.github.io/af-jev.html",
+        "github": "https://github.com/yangliuav/AF-JEV",
+        "huggingface": "https://huggingface.co/papers/2612.38166",
+        "arxiv": "https://arxiv.org/abs/2612.38166"
+      },
+      {
         "id": "2612.40074",
         "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
         "authors": "Keuntae Kim、Beomseok Lee 等",
@@ -292,6 +309,40 @@
         "github": "https://github.com/RedRoman/unilatent",
         "huggingface": "https://huggingface.co/papers/2612.40750",
         "arxiv": "https://arxiv.org/abs/2612.40750"
+      },
+      {
+        "id": "2612.40950",
+        "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+        "authors": "Xunzhi Zheng、Dan Xu",
+        "topics": [
+          "视觉理解",
+          "4D 重建",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，SIFT-4D 用验证集奖励指导真实视频伪标签选择，改善动态场景的重建与跟踪；相较既有先进方法，Stereo4D 和 WorldTrack 的世界坐标跟踪端点误差分别降低 47.6% 和 12.1%。",
+        "why": null,
+        "priority": 2,
+        "project": "https://zhengxunzhi.github.io/sift4d/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40950",
+        "arxiv": "https://arxiv.org/abs/2612.40950"
+      },
+      {
+        "id": "2612.27322",
+        "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+        "authors": "Luca Moroni、Raffaele Pisano 等",
+        "topics": [
+          "多语言模型",
+          "MoE",
+          "开源"
+        ],
+        "explainer": "据作者摘要，MinervaE 是总参数 20B、每 token 激活 3B 的多语言 MoE，以英语和意大利语为中心训练，使用涵盖 24 种欧洲语言的约 8.3 万亿 token，并公开训练数据及中间检查点。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27322",
+        "arxiv": "https://arxiv.org/abs/2612.27322"
       }
     ]
   },
