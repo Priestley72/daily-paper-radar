@@ -2,7 +2,7 @@
   {
     "date": "2026-12-28",
     "title": "12 月 28 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 11 篇，本站收录全部 11 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 12 篇，本站收录全部 12 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.39241",
@@ -141,6 +141,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.35525",
         "arxiv": "https://arxiv.org/abs/2612.35525"
+      },
+      {
+        "id": "2612.27098",
+        "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+        "authors": "Qize Yu、Ziteng Cui 等",
+        "topics": [
+          "多模态",
+          "实时交互",
+          "语音模型"
+        ],
+        "explainer": "据作者摘要，Skydive Duo 以可训练的低秩连接将冻结语言模型与语音模块耦合，听与说保留独立的历史状态并共享权重，支持全双工语音交互。作者报告两种冻结语言模型配置仅更新不到 1% 的参数；全双工共享设计减少 44.7% 的可训练参数，首次可听响应延迟为 160 ms。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27098",
+        "arxiv": "https://arxiv.org/abs/2612.27098"
       },
       {
         "id": "2612.40074",
