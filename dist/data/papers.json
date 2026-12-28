@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "12 月 28 日 Hugging Face 论文速览",
+    "summary": "核对时 Hugging Face 日榜可见 3 篇，本站收录全部 3 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "papers": [
+      {
+        "id": "2612.39241",
+        "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+        "authors": "Debangshu Banerjee、Hrishi Sunder 等",
+        "topics": [
+          "Agent 安全",
+          "工具调用",
+          "任务验证"
+        ],
+        "explainer": "据作者摘要，SteerGen 使用声明式时序策略描述多步操作的约束，检查所提议的动作是否仍允许任务合规完成，并在拒绝动作时提供修正反馈。作者在 τ²-bench 与 MANTRA 上的实验中报告，相较最强基线，任务完成准确率最高提升 18.4 个百分点。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39241",
+        "arxiv": "https://arxiv.org/abs/2612.39241"
+      },
+      {
+        "id": "2612.40783",
+        "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+        "authors": "Weiyao Zhang、Guojin Zhong 等",
+        "topics": [
+          "具身 Agent",
+          "记忆",
+          "工具",
+          "执行反馈"
+        ],
+        "explainer": "据作者摘要，Obs2Act 将任务策略记忆与可验证的感知工具分开，使用结构化记录传递子任务的观测及验证结果。三项真实机器人任务的实验中，相较仅用文本记忆的基线，三轮更新后整体成功率提升 40 个百分点，每次成功试验分摊的 token 减少 44.3%；结构化交接另报告上下文输入 token 减少超过 80%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40783",
+        "arxiv": "https://arxiv.org/abs/2612.40783"
+      },
+      {
+        "id": "2612.40074",
+        "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+        "authors": "Keuntae Kim、Beomseok Lee 等",
+        "topics": [
+          "模型行为",
+          "表征分析"
+        ],
+        "explainer": "据作者摘要，研究发现语言模型在看似无关的数字输出中可能保留语义关联，并讨论这些现象与模型既有知识及网络结构的关系。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40074",
+        "arxiv": "https://arxiv.org/abs/2612.40074"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "12 月 25 日 Hugging Face 论文速览",
     "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录全部 42 篇，榜单仍可能新增。简介依据作者公开摘要及已有 alphaXiv AI Overview（如可核实）整理。",
