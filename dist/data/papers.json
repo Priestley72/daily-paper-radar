@@ -2,7 +2,7 @@
   {
     "date": "2026-12-29",
     "title": "12 月 29 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 27 篇，本站收录全部 27 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 33 篇，本站收录全部 33 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.41890",
@@ -365,6 +365,40 @@
         "arxiv": "https://arxiv.org/abs/2612.44518"
       },
       {
+        "id": "2612.42984",
+        "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+        "authors": "Hejian Sang、Yuanda Xu 等",
+        "topics": [
+          "Agent蒸馏",
+          "异步训练",
+          "长上下文"
+        ],
+        "explainer": "据作者摘要，LiveOPD 在 60 次数学训练运行及 64K 上下文多轮 Agent 实验中比较异步在线蒸馏的优势估计基线与 KV 缓存重建，发现基线时效性是稳定性的关键。采用实时基线并保留缓存，在作者测试配置下达到同步蒸馏相近表现，数学训练加速 2.19–2.25 倍，64K Agent 训练加速 6.06–6.31 倍。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.42984",
+        "arxiv": "https://arxiv.org/abs/2612.42984"
+      },
+      {
+        "id": "2612.37636",
+        "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+        "authors": "Wenhao Zhang、Zhongliang Zhou 等",
+        "topics": [
+          "Agent Harness",
+          "独立验证",
+          "视觉评测"
+        ],
+        "explainer": "据作者摘要，SlideTwin 记录病理 Agent 实际查看的图像区域，Countersign 由独立执行框架核验搜索证据。19 个系统正确的阴性回答所依据的组织覆盖率中位数仅 1.6%；在 CAMELYON17 上，12 个 Agent 的平均平衡准确率由 49.3% 提高至 63.7%。结果来自基准评测，并非临床有效性证明。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37636",
+        "arxiv": "https://arxiv.org/abs/2612.37636"
+      },
+      {
         "id": "2612.42213",
         "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
         "authors": "Yuning Gong、Chenjie Cao 等",
@@ -463,6 +497,71 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.41896",
         "arxiv": "https://arxiv.org/abs/2612.41896"
+      },
+      {
+        "id": "2612.21216",
+        "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+        "authors": "Tomer Karmazin、Rebecca Ramnauth、Guy Laban",
+        "topics": [
+          "AI安全",
+          "行为评测"
+        ],
+        "explainer": "据作者摘要，研究发现仅衡量拒绝率会遗漏模型实际行为与指令之间的差异，以及跨轮次行为的变化；提示安全评测需同时关注实际行为、持续性和对正常请求的误拒绝。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.21216",
+        "arxiv": "https://arxiv.org/abs/2612.21216"
+      },
+      {
+        "id": "2612.31372",
+        "title": "Social Robots and Loneliness: A Meta-Analysis",
+        "authors": "Guy Laban、Dean Ariel",
+        "topics": [
+          "人机交互",
+          "Meta分析"
+        ],
+        "explainer": "据作者摘要，汇总 53 项研究发现社交机器人互动与孤独感降低相关，但不同研究的效应差异较大，受控试验的证据确定性较低。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31372",
+        "arxiv": "https://arxiv.org/abs/2612.31372"
+      },
+      {
+        "id": "2612.42892",
+        "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+        "authors": "David Romero、Alexander Pondaven 等",
+        "topics": [
+          "具身智能",
+          "视频生成",
+          "手物交互"
+        ],
+        "explainer": "据作者摘要，HOIDirector 将视频、三维手部运动及物体二维轨迹联合建模，通过跨模态对齐提高生成内容一致性；作者报告联合生成及条件生成优于受测基线。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.42892",
+        "arxiv": "https://arxiv.org/abs/2612.42892"
+      },
+      {
+        "id": "2612.44197",
+        "title": "Contextual Person Search with Extended Identity",
+        "authors": "Peng Zheng、Jie Qin 等",
+        "topics": [
+          "视觉检索",
+          "基准评测"
+        ],
+        "explainer": "据作者摘要，研究评估在未裁剪图像中进行人员检索的视觉模型，报告三个公开基准上的检索表现有所改善。此类研究涉及身份识别与隐私保护问题。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44197",
+        "arxiv": "https://arxiv.org/abs/2612.44197"
       }
     ]
   },
