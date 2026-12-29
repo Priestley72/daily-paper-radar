@@ -2,7 +2,7 @@
   {
     "date": "2026-12-29",
     "title": "12 月 29 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录全部 6 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 14 篇，本站收录全部 14 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.41890",
@@ -73,6 +73,109 @@
         "arxiv": "https://arxiv.org/abs/2612.27445"
       },
       {
+        "id": "2612.41976",
+        "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+        "authors": "Rongjie Huang、Ao Qu 等",
+        "topics": [
+          "Computer-use Agent",
+          "多 Agent",
+          "强化学习",
+          "效率"
+        ],
+        "explainer": "据作者摘要，SpeedCUA 由 4B 执行器承担操作，27B 监督器负责规划、纠错和完成检查；两者交替进行协作式强化学习，同时考虑成功率与操作步数。作者报告，在 cua-speedrun 协议下对 OSWorld-Verified、OSWorld 2.0 的同等规模专用模型比较中取得较高任务得分和更短完成时间，并在实时 Web 与游戏任务中评估交互能力。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41976",
+        "arxiv": "https://arxiv.org/abs/2612.41976"
+      },
+      {
+        "id": "2612.42665",
+        "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+        "authors": "Hoang-Nhat Nguyen、Nguyen Bao Anh、Chen Change Loy",
+        "topics": [
+          "Agent 记忆",
+          "多模态文件",
+          "证据检索"
+        ],
+        "explainer": "据作者摘要，FileMem 保存不同细节层级的观察，根据具体待验证的事实判断证据是否足够，必要时回看原始文件区域。在 HippoCamp factual-retention 任务上，Qwen3.8-27B 版本 File F1 为 65.6、准确率 61.4%；对比记忆基线，无依据陈述比例由 11.7% 降至 4.9%，在媒体密集问题序列中观察复用使查询时感知耗时降低 26.7%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.42665",
+        "arxiv": "https://arxiv.org/abs/2612.42665"
+      },
+      {
+        "id": "2612.44721",
+        "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+        "authors": "Haoxing Chen、Kun Chen 等",
+        "topics": [
+          "语音 Agent",
+          "实时交互",
+          "Computer-use Agent"
+        ],
+        "explainer": "据作者摘要，LLaDA3.0-Live 将流式音频与 7.9B（激活 1.3B）MoE 语言模型结合，实时处理对话中断、恢复和后台任务委托。作者报告 Artificial Analysis Conversational Dynamics 得分 94.3，打断和恢复延迟分别为 600ms、990ms；Full-Duplex-Bench v3 得分 53。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44721",
+        "arxiv": "https://arxiv.org/abs/2612.44721"
+      },
+      {
+        "id": "2612.45387",
+        "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+        "authors": "Yu-Yang Sheng、Chang-Hsun Wu 等",
+        "topics": [
+          "多 Agent",
+          "具身协作",
+          "分布式控制"
+        ],
+        "explainer": "据作者摘要，框架用共享未来预测协调多个机器人，将协同信息与各自的控制器分离，保留模块化替换能力。RoboFactory 与 RoboTwin 2.0 双臂任务平均成功率分别为 86.8% 与 73.5%，作者报告优于所比较的集中式和分散式基线。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45387",
+        "arxiv": "https://arxiv.org/abs/2612.45387"
+      },
+      {
+        "id": "2612.44397",
+        "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+        "authors": "Yecheng Wu、Song Han、Han Cai",
+        "topics": [
+          "AI for Math",
+          "模型推理",
+          "工具调用"
+        ],
+        "explainer": "据作者摘要，ReDAPT 将已完成后训练的 Transformer 改为中间层循环计算，通过监督微调与在策略蒸馏进行适配。相较起始模型，六种模型的竞赛数学和代码生成成绩平均提高 13.4、19.3 个百分点；四种 Qwen3 模型的多轮工具使用平均提高 17.1 个百分点。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44397",
+        "arxiv": "https://arxiv.org/abs/2612.44397"
+      },
+      {
+        "id": "2612.44071",
+        "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+        "authors": "Zhuoyu Wu、Wenhui Ou 等",
+        "topics": [
+          "多模态",
+          "触觉预测",
+          "评测诊断"
+        ],
+        "explainer": "据作者摘要，TouchOrPose 通过 99,374 组手部姿态相近但压力不同的片段，区分模型是否真正利用视觉预测触觉。HOPE、TouchAnything 的配对排序正确率分别为 70%、75%，姿态基线为 55%；有动作捕捉数据时，更准确的纯姿态检索基线已可超过 HOPE，并与 TouchAnything 相当。",
+        "why": null,
+        "priority": 1,
+        "project": "https://reaganwu.github.io/TouchOrPose",
+        "github": "https://github.com/ReaganWu/TouchOrPose",
+        "huggingface": "https://huggingface.co/papers/2612.44071",
+        "arxiv": "https://arxiv.org/abs/2612.44071"
+      },
+      {
         "id": "2612.42213",
         "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
         "authors": "Yuning Gong、Chenjie Cao 等",
@@ -105,6 +208,39 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.38874",
         "arxiv": "https://arxiv.org/abs/2612.38874"
+      },
+      {
+        "id": "2612.32309",
+        "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+        "authors": "Andrey Seryakov、Max Gordeev、Ivan Lyaptsev",
+        "topics": [
+          "多 Agent",
+          "安全监测"
+        ],
+        "explainer": "据作者摘要，论文探索基于群体输出的协同行为预警，在十个 LLM Agent 的小规模实验中观察群体行动模式差异；作者强调它只能提供进一步调查的线索，无法确定具体行为。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.32309",
+        "arxiv": "https://arxiv.org/abs/2612.32309"
+      },
+      {
+        "id": "2612.44439",
+        "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+        "authors": "Alexandros Benetatos、Ilya A. Petrov 等",
+        "topics": [
+          "视觉理解",
+          "三维重建",
+          "人和物体交互"
+        ],
+        "explainer": "据作者摘要，Crumble 利用约 145 万份自动标注的人物与物体交互样本学习单图三维重建及交互特征，在 Open3DHOI 等基准上报告改善，无需逐图测试时优化。",
+        "why": null,
+        "priority": 2,
+        "project": "https://crumble.abenetatos.com",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44439",
+        "arxiv": "https://arxiv.org/abs/2612.44439"
       }
     ]
   },
