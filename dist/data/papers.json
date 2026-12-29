@@ -1,5 +1,114 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "12 月 29 日 Hugging Face 论文速览",
+    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录全部 6 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "papers": [
+      {
+        "id": "2612.41890",
+        "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+        "authors": "Yangzhuo Li、Yifu Chen 等",
+        "topics": [
+          "Agent Harness",
+          "语音交互",
+          "任务评测"
+        ],
+        "explainer": "据作者摘要，Chronicle 面向实时全双工前端与异步通用后端协作的语音 Agent，涵盖数据生成、后训练和评测。WavAgentBench 包含 1007 个在线沙盒实例（749 个单轮状态与 258 个端到端任务），分别衡量前端能力、同一执行框架下的跨模型泛化及完整系统表现；作者报告后训练模型在该基准上明显超越基础模型。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41890",
+        "arxiv": "https://arxiv.org/abs/2612.41890"
+      },
+      {
+        "id": "2612.42483",
+        "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+        "authors": "Jianxing Liu、Wan Huang 等",
+        "topics": [
+          "多 Agent",
+          "协作",
+          "权限治理"
+        ],
+        "explainer": "据作者摘要，这篇综述区分人类参与者数量与软件 Agent 数量，梳理团队信息共享、记忆、需求规划、协作执行、权限及结果验证六类机制，并区分真实团队研究与模拟或纯 Agent 评测。重点讨论跨阶段决策状态跟踪、重规划后的承诺稳定性、权限连续性及人机总成本。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/hw082/awesome-team-agents",
+        "huggingface": "https://huggingface.co/papers/2612.42483",
+        "arxiv": "https://arxiv.org/abs/2612.42483"
+      },
+      {
+        "id": "2612.42338",
+        "title": "Code2World2Action: Code-Guided World Action Models",
+        "authors": "Wenrui Bao、Xinxin Liu 等",
+        "topics": [
+          "具身 Agent",
+          "Coding Agent",
+          "世界动作模型"
+        ],
+        "explainer": "据作者摘要，Coding-WAM 让 Coding Agent 在模拟环境中验证任务计划，再借助模拟视频引导世界动作模型执行。在同一批机器人轨迹微调的设置下，七项未见 RoboTwin 2.0 任务中，模拟视频引导平均成功率为 61.6%，人类视频引导为 54.6%；真实机器人新布局中的放置测试成功 24/30 次。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.42338",
+        "arxiv": "https://arxiv.org/abs/2612.42338"
+      },
+      {
+        "id": "2612.27445",
+        "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+        "authors": "Dwip Dalal、Chahit Jain 等",
+        "topics": [
+          "具身 Agent",
+          "视觉理解",
+          "分布外泛化"
+        ],
+        "explainer": "据作者摘要，ContrastFlow 是无需额外训练的测试时策略，旨在缓解机器人动作过度依赖训练场景而忽视当前视觉信息的问题。作者在 LIBERO-PRO、120 项 RoboLab 仿真任务及四项真实精细操作任务上报告多种模型的表现改善，动作计划方差约减半。",
+        "why": null,
+        "priority": 1,
+        "project": "https://contrastflow.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.27445",
+        "arxiv": "https://arxiv.org/abs/2612.27445"
+      },
+      {
+        "id": "2612.42213",
+        "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+        "authors": "Yuning Gong、Chenjie Cao 等",
+        "topics": [
+          "世界模型",
+          "三维重建",
+          "场景生成"
+        ],
+        "explainer": "据作者摘要，TerraWeld 从少量生成全景图构建一致的三维几何骨架，然后分位置补充视觉细节；50 个场景的实验报告更高的视觉质量及美学评分，并降低跟踪与光流循环误差。",
+        "why": null,
+        "priority": 2,
+        "project": "https://ealicesora.github.io/TerraWeld/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.42213",
+        "arxiv": "https://arxiv.org/abs/2612.42213"
+      },
+      {
+        "id": "2612.38874",
+        "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+        "authors": "Prabal Gupta",
+        "topics": [
+          "数字人文",
+          "历史档案",
+          "语言分析"
+        ],
+        "explainer": "据作者摘要，研究针对历史档案中缺少字符边界的古典替换密码书信，评估自动文本解读方法，并以历史文献案例讨论其适用性与限制。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.38874",
+        "arxiv": "https://arxiv.org/abs/2612.38874"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "title": "12 月 28 日 Hugging Face 论文速览",
     "summary": "核对时 Hugging Face 日榜可见 21 篇，本站收录全部 21 篇，榜单仍可能新增。简介依据作者公开摘要整理，部分结合 alphaXiv AI Overview。",
