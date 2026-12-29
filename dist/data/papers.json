@@ -2,7 +2,7 @@
   {
     "date": "2026-12-29",
     "title": "12 月 29 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 14 篇，本站收录全部 14 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 21 篇，本站收录全部 21 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.41890",
@@ -176,6 +176,109 @@
         "arxiv": "https://arxiv.org/abs/2612.44071"
       },
       {
+        "id": "2612.44332",
+        "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+        "authors": "Xianpan Zhou、Yin Zhang、Tao Wu",
+        "topics": [
+          "Coding Agent",
+          "持续优化",
+          "硬件迁移",
+          "任务评测"
+        ],
+        "explainer": "据作者摘要，C2A-Kernel-Bench 包含 115 个 CUDA/Triton 向昇腾 NPU 迁移的真实任务，以固定运行时间考察正确性与持续性能优化。十个模型中，得分最高的四个 Agent 首次通过测试的时间中位数仅占预算的 10%–23%；在最终通过的任务中，后续优化相对首次通过版本取得 2.41–4.05 倍几何平均加速。虽然四者的通过率均为 91%–97%，最终性能仍有明显差距。",
+        "why": null,
+        "priority": 1,
+        "project": "https://tinytigerpan.github.io/c2a-kernel-bench-web",
+        "github": "https://github.com/TinyTigerPan/C2A-Kernel-Bench",
+        "huggingface": "https://huggingface.co/papers/2612.44332",
+        "arxiv": "https://arxiv.org/abs/2612.44332"
+      },
+      {
+        "id": "2612.44940",
+        "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+        "authors": "Maohua Li、Qirui Li 等",
+        "topics": [
+          "视觉生成",
+          "Agent Workflow",
+          "任务评测"
+        ],
+        "explainer": "据作者摘要，GIFGen-Bench 以 205 个案例、19 个维度评估图像模型生成动画的能力；16 个模型的实验表明，帧间一致并不意味着运动或循环衔接符合要求。无需修改底层模型的 GIFGen 流程通过规划、切帧、检查和修补，在十个受测模型上均有提升，平均提高 8.1 分，开放权重模型平均提高 11.4 分。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44940",
+        "arxiv": "https://arxiv.org/abs/2612.44940"
+      },
+      {
+        "id": "2612.37771",
+        "title": "Decision Assistants",
+        "authors": "Shashwat Goel、Shashwat Chandra 等",
+        "topics": [
+          "决策辅助",
+          "Agent 评测",
+          "结果监督"
+        ],
+        "explainer": "据作者摘要，研究让模型自由描述行动可能带来的现实后果，让另一模型据此回答可事后验证的预测问题，以其判断结果作为训练反馈。作者报告后训练模型在后果预测任务上取得更准确的预测和更忠实的不确定性表达，并优于两个大型基线模型；该评测衡量预测能力，不等同于用户真实决策质量。",
+        "why": null,
+        "priority": 1,
+        "project": "https://decision-assistants.com",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.37771",
+        "arxiv": "https://arxiv.org/abs/2612.37771"
+      },
+      {
+        "id": "2612.44020",
+        "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+        "authors": "Emmanuel A. Olowe、Danial Chitnis",
+        "topics": [
+          "工具使用",
+          "Agent蒸馏",
+          "长程任务"
+        ],
+        "explainer": "据作者摘要，研究将模拟环境中经执行验证的实验仪器操作流程蒸馏至 4B 和 9B 模型，在真实设备上检验长程控制与测量。48 项控制与测量任务中，调整训练后适配器权重使 4B 完成数由 15 提高至 23、9B 由 18 提高至 24；作者同时观察到部分停滞及重复调用减少。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44020",
+        "arxiv": "https://arxiv.org/abs/2612.44020"
+      },
+      {
+        "id": "2612.45079",
+        "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+        "authors": "Xiaolin Lin、Jingcun Wang 等",
+        "topics": [
+          "长上下文",
+          "推理加速",
+          "KV Cache"
+        ],
+        "explainer": "据作者摘要，LEND 让仅用至多 4K token 输入训练的并行草稿模型借助目标模型已有的 KV 缓存访问远距信息，工作范围扩展至 100 万 token。Qwen3.5-4B 实验在 20 个长输入集合上的平均每步接受 token 数为 4.91，对照 DSpark 为 1.87；在 SGLang 上，相对目标模型单独解码为 3.1–3.4 倍速度。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/TUDa-HWAI/LEND",
+        "huggingface": "https://huggingface.co/papers/2612.45079",
+        "arxiv": "https://arxiv.org/abs/2612.45079"
+      },
+      {
+        "id": "2612.45090",
+        "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+        "authors": "Xu Lin",
+        "topics": [
+          "Agent Harness",
+          "执行验证",
+          "分布式训练"
+        ],
+        "explainer": "据作者摘要，WeTrain 将 Agent 的训练干预提议、策略校验与实际执行分离，通过统一适配契约限定可观察状态和可执行操作。19 个适配目标中 12 个采用代理工作负载；双 GPU 实验表明共享决策可消除副本间参数差异，但无故障的分片训练仍较无门控基线低 2.60 个百分点，说明执行一致性并不保证干预可行或最终模型质量。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45090",
+        "arxiv": "https://arxiv.org/abs/2612.45090"
+      },
+      {
         "id": "2612.42213",
         "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
         "authors": "Yuning Gong、Chenjie Cao 等",
@@ -241,6 +344,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.44439",
         "arxiv": "https://arxiv.org/abs/2612.44439"
+      },
+      {
+        "id": "2612.44391",
+        "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+        "authors": "Zhuoxiao Yang、Yifan Fu 等",
+        "topics": [
+          "DNA语言模型",
+          "基准评测"
+        ],
+        "explainer": "据作者摘要，Codar-DNA-Bench 以 555 个受控案例区分 DNA 语言模型的序列识别与精确定位等能力；六种模型在固定解码器设置下的总体得分为 9.41–42.42/100，任务专用算法为 82.52。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44391",
+        "arxiv": "https://arxiv.org/abs/2612.44391"
       }
     ]
   },
