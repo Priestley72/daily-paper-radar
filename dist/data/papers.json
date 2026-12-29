@@ -2,7 +2,7 @@
   {
     "date": "2026-12-29",
     "title": "12 月 29 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 21 篇，本站收录全部 21 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 27 篇，本站收录全部 27 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.41890",
@@ -279,6 +279,92 @@
         "arxiv": "https://arxiv.org/abs/2612.45090"
       },
       {
+        "id": "2612.31986",
+        "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+        "authors": "Xingrui Wang、Nilesh Kulkarni 等",
+        "topics": [
+          "多模态交互",
+          "语音 Agent",
+          "后训练"
+        ],
+        "explainer": "据作者摘要，OmniStream 面向交替到达的音视频、文本输入与自然语音多轮交互，构建 6.34 万段对话（9.46 万轮），并通过验证采样微调保持已有感知能力。实验涉及三类基础模型；Qwen3-Omni 在其多轮基准上的准确率由 20.1% 提高至 42.6%，在 QIVD、EgoConv 和 OmniMMI 上分别提高 10.7、7.5 和 2.5 个百分点。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31986",
+        "arxiv": "https://arxiv.org/abs/2612.31986"
+      },
+      {
+        "id": "2612.44265",
+        "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+        "authors": "Jiakun Zheng、Zehao Yu 等",
+        "topics": [
+          "具身 Agent",
+          "世界动作模型",
+          "人形机器人"
+        ],
+        "explainer": "据作者摘要，γ_0 采用由粗到细的三层架构，先预测第一视角视频与交互意图，再生成协调的全身运动，最后由低层控制器执行。训练使用超过 1.1 万小时的第一视角操作演示；作者在 LocoManiLab、HumanoidArena 及实体机器人实验中报告连续行走与操作任务的竞争性表现。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44265",
+        "arxiv": "https://arxiv.org/abs/2612.44265"
+      },
+      {
+        "id": "2612.45136",
+        "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+        "authors": "Tianyi Xiong、Chenxi Liu 等",
+        "topics": [
+          "视觉理解",
+          "偏好学习",
+          "可执行验证"
+        ],
+        "explainer": "据作者摘要，Code2Pref 将 SVG 中可编辑的视觉结构作为偏好数据构建接口，通过可执行约束和视觉检查筛选成对样本，并以程序差异监督奖励模型推理。两个视觉语言模型在五项偏好评测的总体准确率均有改善；作为强化学习奖励时，也改善了受测扩散模型的文生图表现。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45136",
+        "arxiv": "https://arxiv.org/abs/2612.45136"
+      },
+      {
+        "id": "2612.45296",
+        "title": "OMNIVIA Technical Report",
+        "authors": "Maxim Smolyakov、Maxim Metalnikov 等",
+        "topics": [
+          "语音 Agent",
+          "全双工交互",
+          "系统架构"
+        ],
+        "explainer": "据作者摘要，OMNIVIA 是俄语实时全双工系统，外部语言模型负责思考和工具调用，3B 语音模型持续处理听说交互与打断。作者报告单张 10 GB RTX 3080 可实时运行语音模型，在俄语版 Full-Duplex-Bench-v2 上系统平均每轮得分 4.48/5。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45296",
+        "arxiv": "https://arxiv.org/abs/2612.45296"
+      },
+      {
+        "id": "2612.44518",
+        "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+        "authors": "Jiaxin Bai、Jiaxuan Xiong 等",
+        "topics": [
+          "世界模型",
+          "Agent规划",
+          "执行验证",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，CodeWM-RL 训练小语言模型从短交互记录生成可执行环境模型，分别针对状态变化、奖励预测及规划实用性设计学习与选择信号，避免仅复现已有记录的捷径。Qwen3.5-4B 在留出测试上的成功率由 36.3% 提高至 44.2%，33 个环境整体由 31.8% 提高至 47.7%；9B 推理模型在测试集达到 64.0%，在九个未见任务上达到 88.5%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44518",
+        "arxiv": "https://arxiv.org/abs/2612.44518"
+      },
+      {
         "id": "2612.42213",
         "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
         "authors": "Yuning Gong、Chenjie Cao 等",
@@ -360,6 +446,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.44391",
         "arxiv": "https://arxiv.org/abs/2612.44391"
+      },
+      {
+        "id": "2612.41896",
+        "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+        "authors": "Matan Avitan、Ido Nachum 等",
+        "topics": [
+          "Transformer",
+          "位置编码",
+          "机制分析"
+        ],
+        "explainer": "据作者摘要，研究提出无显式位置嵌入的自回归 Transformer 如何通过两层注意力中序列起始 token 的权重表示绝对位置，并在三个训练模型上通过测量和干预实验验证该机制。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41896",
+        "arxiv": "https://arxiv.org/abs/2612.41896"
       }
     ]
   },
