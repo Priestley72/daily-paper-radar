@@ -2,7 +2,7 @@
   {
     "date": "2026-12-29",
     "title": "12 月 29 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 33 篇，本站收录全部 33 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 34 篇，本站收录全部 34 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.41890",
@@ -397,6 +397,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.37636",
         "arxiv": "https://arxiv.org/abs/2612.37636"
+      },
+      {
+        "id": "2612.45073",
+        "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+        "authors": "Travis Lelle",
+        "topics": [
+          "Agent 安全",
+          "模型评测",
+          "生产部署"
+        ],
+        "explainer": "据作者摘要，研究在相同任务、沙盒及评分环境下对比五个中国开源权重模型与五个美国模型（含两个闭源模型）。28,557 次受控 Agent 会话使用模拟凭据，未观察到向与任务无关的主机发送凭据的情况，但这不能排除未知触发条件下的风险。作者建议不论模型来源，均应限制网络、敏感信息及软件包来源的访问；结论仅适用于受测模型和场景。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45073",
+        "arxiv": "https://arxiv.org/abs/2612.45073"
       },
       {
         "id": "2612.42213",
