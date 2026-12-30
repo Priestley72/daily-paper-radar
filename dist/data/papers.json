@@ -2,7 +2,7 @@
   {
     "date": "2026-12-30",
     "title": "12 月 30 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 19 篇，本站收录全部 19 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 26 篇，本站收录全部 26 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43788",
@@ -261,6 +261,108 @@
         "arxiv": "https://arxiv.org/abs/2612.46308"
       },
       {
+        "id": "2612.47029",
+        "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+        "authors": "Yifei Li、Jihang Wu 等",
+        "topics": [
+          "AI生成内容检测",
+          "实验验证",
+          "Agent"
+        ],
+        "explainer": "据作者摘要，ForenEvolve 将检测器研究组织为有明确假设与实验结果记录的过程，并在不同图像来源和处理条件下比较修改效果。作者报告 12 个公开基准平均平衡准确率为 94.34%，较最强已发表对照高 9.12 个百分点；四个未参与搜索的基准也取得领先结果。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.47029",
+        "arxiv": "https://arxiv.org/abs/2612.47029"
+      },
+      {
+        "id": "2612.43785",
+        "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+        "authors": "Hao Hu、Xander Xu 等",
+        "topics": [
+          "LLM评测",
+          "统计估计",
+          "评测预算"
+        ],
+        "explainer": "据作者摘要，MMNA 用项目反应理论联合估计不同模型在各题上的随机性，并以动态权重缓解样本分配不均，同时保持估计无偏。在每题八次采样的紧预算下，多个模型和基准的平均均方误差比最强对照下降超过 10%，比均匀采样下降约 20%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.43785",
+        "arxiv": "https://arxiv.org/abs/2612.43785"
+      },
+      {
+        "id": "2612.47064",
+        "title": "Discovering Efficient Formulas from Code World Models",
+        "authors": "Kai Ruan、Hao Sun",
+        "topics": [
+          "AI for Math",
+          "符号回归",
+          "代码世界模型"
+        ],
+        "explainer": "据作者摘要，研究从可执行世界模型中发现可替代数值迭代的解析公式，考察 3,183 个单文件 HTML 项目及八个领域的 32 个物理计算核心。作者报告公式的算术成本下降一个数量级以上，并在半数以上任务中相对于连续参考解的精度优于原有限步长程序。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.47064",
+        "arxiv": "https://arxiv.org/abs/2612.47064"
+      },
+      {
+        "id": "2612.46915",
+        "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+        "authors": "Jiwei Fang、Zhirui Fang 等",
+        "topics": [
+          "长上下文",
+          "KV Cache",
+          "推理可靠性"
+        ],
+        "explainer": "据作者摘要，四个推理模型的多跳准确率随候选事实增多下降 10.4–24.0 个百分点，匹配长度与目标位置的对照支持候选数量而非长度本身的影响。对极少量推理过程中提到的输入行刷新缓存，作者报告修复 86.6% 的误读且缓存容量不增；在线探测仍受触发滞后和重放开销限制。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46915",
+        "arxiv": "https://arxiv.org/abs/2612.46915"
+      },
+      {
+        "id": "2612.45986",
+        "title": "Density of positive metric entropy in convex billiards",
+        "authors": "Ren Asagiri、Bo Chen、Yixiong Chen",
+        "topics": [
+          "数学",
+          "动力系统",
+          "度量熵"
+        ],
+        "explainer": "据作者摘要，论文证明任意光滑凸平面台球可经任意小的光滑扰动获得关于 Liouville 测度的正度量熵，并给出具有正度量熵的实解析台面在光滑拓扑中的稠密性结论。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45986",
+        "arxiv": "https://arxiv.org/abs/2612.45986"
+      },
+      {
+        "id": "2612.43893",
+        "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+        "authors": "NAVER CLOUD HyperCLOVA X Team",
+        "topics": [
+          "Web Agent",
+          "多模态",
+          "Agent Harness"
+        ],
+        "explainer": "据 arXiv v2 作者摘要，HyperCLOVA X OMNI 面向实际服务的多模态 Agent，支持图像、音视频及文本输入和工具调用。作者内部 K-OnlineWebArena 含 24 个韩国真实网站的 692 项任务，视觉模式成功率 88.3%；另一策略遵循评测中，先陈述请求相关事实的设置使遵循率由 34.4% 提高至 47.2%，仍非可靠性保证。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.43893",
+        "arxiv": "https://arxiv.org/abs/2612.43893"
+      },
+      {
         "id": "2612.45409",
         "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
         "authors": "Yanghao Wang、Hongrui Wang 等",
@@ -327,6 +429,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.43363",
         "arxiv": "https://arxiv.org/abs/2612.43363"
+      },
+      {
+        "id": "2612.46997",
+        "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+        "authors": "Louison Lu、Qi Pan 等",
+        "topics": [
+          "视频生成",
+          "全景视图",
+          "相机控制"
+        ],
+        "explainer": "据作者摘要，PwP 先学习通用全景视频先验，再只用目标领域的多视角普通视频进行适配，从局部初始观测生成完整 360° 视频，作者报告目标与通用领域评测均有改善。",
+        "why": null,
+        "priority": 2,
+        "project": "https://pwp-360.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46997",
+        "arxiv": "https://arxiv.org/abs/2612.46997"
       }
     ]
   },
