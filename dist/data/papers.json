@@ -2,7 +2,7 @@
   {
     "date": "2026-12-30",
     "title": "12 月 30 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 26 篇，本站收录全部 26 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 33 篇，本站收录全部 33 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43788",
@@ -363,6 +363,91 @@
         "arxiv": "https://arxiv.org/abs/2612.43893"
       },
       {
+        "id": "2612.46239",
+        "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+        "authors": "Seungjae Lim、Sukmin Cho 等",
+        "topics": [
+          "多 Agent",
+          "推理服务",
+          "KV Cache"
+        ],
+        "explainer": "据作者摘要，Cast 根据 Agent 的可复用前缀缓存、预填充负载与共享执行成本组织服务实例，并随工作负载调整分组。四种多 Agent 工作流中，相对 Agentix 平均调用延迟最多下降 44%，平均任务完成时间最多下降 42%；二者为不同指标。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46239",
+        "arxiv": "https://arxiv.org/abs/2612.46239"
+      },
+      {
+        "id": "2612.46632",
+        "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+        "authors": "Younggeun Lee、Byeonghyeon Lee 等",
+        "topics": [
+          "视觉 token",
+          "新视角合成",
+          "推理效率"
+        ],
+        "explainer": "据作者摘要，FlashLVSM 通过分组检索相关源视图、压缩视觉 token 与轻量解码，使检索后的渲染器计算量不随总源视图数增加。作者报告单张消费级 GPU 上 256×256 输出为 188 fps，在 32–256 个源视图间保持速度；256 视图时较 LagerNVS 快逾 100 倍，PSNR 最多高 7.84 dB。该恒定成本结论不等于整个检索与编码流程恒定。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46632",
+        "arxiv": "https://arxiv.org/abs/2612.46632"
+      },
+      {
+        "id": "2612.39754",
+        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+        "authors": "JiHyuk Byun、Jungmyung Wi、Geewook Kim",
+        "topics": [
+          "Web Agent",
+          "Agent 安全",
+          "任务评测"
+        ],
+        "explainer": "据作者摘要，H²WA 在 15 个真实网站上设计 283 项英文及韩文任务，考察用户便利与第三方利益冲突时的策略遵循能力。十个模型的实验显示仅提供操作策略仍不足，表现最好的模型约三分之一请求也未符合要求；执行框架对部分模型有帮助。完成任务与遵循服务规则需分别衡量。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39754",
+        "arxiv": "https://arxiv.org/abs/2612.39754"
+      },
+      {
+        "id": "2612.42257",
+        "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+        "authors": "Tom Fischer、Xiaojie Zhang 等",
+        "topics": [
+          "流式视觉",
+          "空间记忆",
+          "三维重建"
+        ],
+        "explainer": "据作者摘要，SLALOM 仅用 RGB 流构建持续的物体地图，同时估计相机轨迹并联合校正物体几何。CA-1M 全场景物体映射 AP15/AP25 为 20.7/14.2，相比使用真实相机位姿的 MapDet3D 为 16.5/10.6；ScanNetV2 轨迹绝对误差在 Sim(3) 对齐后为 10.2 cm，保尺度 SE(3) 对齐后为 16.9 cm。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.42257",
+        "arxiv": "https://arxiv.org/abs/2612.42257"
+      },
+      {
+        "id": "2612.43639",
+        "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+        "authors": "Dongyoon Hwang、Dongjin Kim 等",
+        "topics": [
+          "具身 Agent",
+          "三维感知",
+          "VLA"
+        ],
+        "explainer": "据作者摘要，PointmapVLA 利用机器人坐标系下的点图联合预训练三维空间理解与动作预测，包含 21.03 万机器人演示与 1,070 万三维空间问答样本。作者报告 LIBERO、LIBERO-Plus、RoboCasa 成功率分别为 99.0%、92.4%、78.2%，另在实体机器人上评估未见目标高度、光照和视角条件。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.43639",
+        "arxiv": "https://arxiv.org/abs/2612.43639"
+      },
+      {
         "id": "2612.45409",
         "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
         "authors": "Yanghao Wang、Hongrui Wang 等",
@@ -446,6 +531,38 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.46997",
         "arxiv": "https://arxiv.org/abs/2612.46997"
+      },
+      {
+        "id": "2612.41409",
+        "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+        "authors": "Shengrong Gu、Peiyan Guan 等",
+        "topics": [
+          "视频编辑",
+          "流式生成"
+        ],
+        "explainer": "据作者摘要，DaCapo 研究分钟级视频角色编辑中的时间一致性与背景保留，作者报告可实现实时 768p 输出；此类编辑须关注肖像授权与内容真实性。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41409",
+        "arxiv": "https://arxiv.org/abs/2612.41409"
+      },
+      {
+        "id": "2612.46990",
+        "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+        "authors": "Rohit Saxena、Pasquale Minervini",
+        "topics": [
+          "多 Agent 安全",
+          "信息流监测"
+        ],
+        "explainer": "据作者摘要，研究考察视觉通道中未显式呈现的信息可能造成的多 Agent 协作监测风险，并评价独立检测模型的识别能力，提示安全评测也需覆盖非文本信息流。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46990",
+        "arxiv": "https://arxiv.org/abs/2612.46990"
       }
     ]
   },
