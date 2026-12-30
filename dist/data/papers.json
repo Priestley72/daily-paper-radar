@@ -2,7 +2,7 @@
   {
     "date": "2026-12-30",
     "title": "12 月 30 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 33 篇，本站收录全部 33 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 35 篇，本站收录全部 35 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43788",
@@ -446,6 +446,40 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.43639",
         "arxiv": "https://arxiv.org/abs/2612.43639"
+      },
+      {
+        "id": "2612.45578",
+        "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+        "authors": "Muxin Zhou、Lechen Zhang、Dezhen Song",
+        "topics": [
+          "视觉定位",
+          "具身 Agent",
+          "MCP 评测"
+        ],
+        "explainer": "据作者摘要，MapNavBench 用 75 张不同抽象程度的地图、68 个世界和 9 种机器人，统一工具接口评测视觉语言 Agent 的导航能力。1,120 次测试中，地图从精确俯视图简化为地标草图，成功率由 90% 降至 52%；给出地图上的当前位置后，草图条件恢复至 98%。这说明视觉定位是该基准中的关键瓶颈，过时地图仍可能导致绕行。",
+        "why": null,
+        "priority": 1,
+        "project": "https://muxin-zhou.github.io/MapNavBench",
+        "github": "https://github.com/muxin-zhou/MapNavBench",
+        "huggingface": "https://huggingface.co/papers/2612.45578",
+        "arxiv": "https://arxiv.org/abs/2612.45578"
+      },
+      {
+        "id": "2606.31093",
+        "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+        "authors": "Bin Xiao、Jingfu Dong、Changran Wang 等",
+        "topics": [
+          "多模态推理",
+          "工作流编排",
+          "推理效率"
+        ],
+        "explainer": "据作者摘要，Omni-Flow 将复合多模态模型的流程调度、状态管理和计算执行解耦，支持动态分支、跨阶段循环及跨设备资源共享。已接入 20 个公开模型；Qwen3-Omni 在同等流式算子条件下，相对 SGLang-Omni 的闭环语音吞吐提高 22.1%，未缓存图文吞吐提高 43.6%。这些是特定工作负载下的系统测量。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/meituan-longcat/omni-flow",
+        "huggingface": "https://huggingface.co/papers/2606.31093",
+        "arxiv": "https://arxiv.org/abs/2606.31093"
       },
       {
         "id": "2612.45409",
