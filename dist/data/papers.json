@@ -2,7 +2,7 @@
   {
     "date": "2026-12-30",
     "title": "12 月 30 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 35 篇，本站收录全部 35 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 36 篇，本站收录全部 36 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43788",
@@ -597,6 +597,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.46990",
         "arxiv": "https://arxiv.org/abs/2612.46990"
+      },
+      {
+        "id": "2612.45362",
+        "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+        "authors": "Arnesh Batra、Karthik Gaur、Paras Balani 等",
+        "topics": [
+          "天文影像",
+          "自监督学习",
+          "视觉表征"
+        ],
+        "explainer": "据作者摘要，Astreon 通过波长条件化编码与跨波段注意力学习天文图像表示，适配不同仪器和缺失波段；Galaxy10 单 r 波段分类准确率为 74.1%（Rubin）及 74.6%（Roman），对比 AION-1 Base 的 61.4%。",
+        "why": null,
+        "priority": 2,
+        "project": "https://deeplense.org/astreon",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45362",
+        "arxiv": "https://arxiv.org/abs/2612.45362"
       }
     ]
   },
