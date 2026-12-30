@@ -2,7 +2,7 @@
   {
     "date": "2026-12-30",
     "title": "12 月 30 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 11 篇，本站收录全部 11 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 19 篇，本站收录全部 19 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43788",
@@ -142,6 +142,125 @@
         "arxiv": "https://arxiv.org/abs/2609.35806"
       },
       {
+        "id": "2612.44245",
+        "title": "When Agents Can Rewrite Model Weights",
+        "authors": "Yutao Sun、Yue Xu 等",
+        "topics": [
+          "Agent",
+          "模型评测",
+          "可靠性"
+        ],
+        "explainer": "据作者摘要，研究比较编码 Agent 直接修改模型参数时在推理、输出格式和训练故障恢复上的表现，并发现此前部分推理得分提升可归因于重复输出问题的修复。提示评估模型修改的效果时，需要区分真正的推理能力变化与输出或评测异常的纠正。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44245",
+        "arxiv": "https://arxiv.org/abs/2612.44245"
+      },
+      {
+        "id": "2612.47147",
+        "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+        "authors": "Siyuan Ma、Ruotian Peng 等",
+        "topics": [
+          "Coding Agent",
+          "世界模型",
+          "视频生成"
+        ],
+        "explainer": "据作者摘要，PixelWorld 通过语言模型生成程序，直接模拟场景动态并产生 RGB 帧，不依赖外部三维渲染器或扩散模型。九项物理视频、具身视频及图像基准中，GPT-6.3 Astra 配置的主要指标均超过受测扩散及混合对照；作者另比较了 14 个语言模型在物理视频任务上的表现。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.47147",
+        "arxiv": "https://arxiv.org/abs/2612.47147"
+      },
+      {
+        "id": "2612.46746",
+        "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+        "authors": "Zhiyi Hong、Shilin Li 等",
+        "topics": [
+          "Agent 训练",
+          "稀疏监督",
+          "计算效率"
+        ],
+        "explainer": "据作者摘要，两个 Agent 数据集中仅 9%–15% 的位置直接参与损失计算，但预测仍依赖长工具输出等历史。LossSlice 在满足共享 KV 架构条件时保留上下文访问和参数梯度，减少上层无监督位置的计算；Gemma-4-E4B 搜索、编码微调分别加速 1.47 倍和 1.37 倍，在线 GRPO 策略更新加速 1.20 倍。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46746",
+        "arxiv": "https://arxiv.org/abs/2612.46746"
+      },
+      {
+        "id": "2612.45943",
+        "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+        "authors": "Kaining Liu、Wuqiang Zheng 等",
+        "topics": [
+          "Agent 记忆",
+          "长上下文",
+          "信息保真"
+        ],
+        "explainer": "据作者摘要，MemGist 将选定记忆 token 的隐状态作为紧凑工作记忆，并关联可按需检索的原始文本，兼顾信息压缩与细节恢复。模型自主决定保留、回忆和调取原文；128K token 历史条件下，作者报告相对完整 KV 缓存的解码速度提高至 3.66 倍。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45943",
+        "arxiv": "https://arxiv.org/abs/2612.45943"
+      },
+      {
+        "id": "2612.32781",
+        "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+        "authors": "Liang Yao、Fan Liu 等",
+        "topics": [
+          "世界模型",
+          "Agent 规划",
+          "几何变化"
+        ],
+        "explainer": "据作者摘要，ChangeJEPA 针对一类几何规划任务，将目标与当前状态的变化作为学习和规划对象，而非预测全部未来状态。TwoRoom、PushT、Reacher、Cube 四类实验的平均规划成功率为 97.81%，只用 10% 训练数据时为 95.69%；这些结果限于所测任务。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/1e12Leon/ChangeJEPA",
+        "huggingface": "https://huggingface.co/papers/2612.32781",
+        "arxiv": "https://arxiv.org/abs/2612.32781"
+      },
+      {
+        "id": "2612.44936",
+        "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+        "authors": "Mahir Labib Dihan、Mohammed Eunus Ali、Md Rizwan Parvez",
+        "topics": [
+          "Coding Agent",
+          "推理时扩展",
+          "树搜索"
+        ],
+        "explainer": "据作者摘要，SWE-Xplorer 在多轮搜索中合并相同代码状态的信息，并选择候选修复继续探索。在 SWE-bench Verified 的 gpt-5-mini 配置中，迭代次数从三次增至五次时解决率由 54.6% 提高至 61.4%，SWE-Search 对照则由 54.2% 提高至 54.8%；作者报告相对该对照的 API 成本和平均运行时间分别低 64.9% 和 32.2%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44936",
+        "arxiv": "https://arxiv.org/abs/2612.44936"
+      },
+      {
+        "id": "2612.46308",
+        "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+        "authors": "Peiran Wu、Yunze Liu 等",
+        "topics": [
+          "具身 Agent",
+          "特权蒸馏",
+          "推理压缩"
+        ],
+        "explainer": "据作者摘要，Robota-PD 让拥有额外信息或更高推理预算的冻结教师以奖励反馈指导低成本学生。Fast 版本在 LIBERO 和零样本 RoboDojo 的低推理开销配置中成功率分别由 13.3% 升至 46.3%、17.7% 升至 29.3%，每轮思考 token 减少约 2.5–2.7 倍；Lite 版本在 LIBERO 三套任务上用 4K+ GPU 小时达到 72.7%，对照 PEAR 用 13K+ 达到 73.6%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46308",
+        "arxiv": "https://arxiv.org/abs/2612.46308"
+      },
+      {
         "id": "2612.45409",
         "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
         "authors": "Yanghao Wang、Hongrui Wang 等",
@@ -191,6 +310,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.45443",
         "arxiv": "https://arxiv.org/abs/2612.45443"
+      },
+      {
+        "id": "2612.43363",
+        "title": "Human-Centered Reinforcement Learning",
+        "authors": "Stephanie Milani",
+        "topics": [
+          "强化学习",
+          "人机协作",
+          "可解释性"
+        ],
+        "explainer": "据作者摘要，这篇博士论文研究以人为中心的强化学习，涵盖符合人类预期的行为、多 Agent 决策透明度、偏好对齐及描述不完整的任务评测。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.43363",
+        "arxiv": "https://arxiv.org/abs/2612.43363"
       }
     ]
   },
