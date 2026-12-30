@@ -1,8 +1,203 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "12 月 30 日 Hugging Face 论文速览",
+    "summary": "核对时 Hugging Face 日榜可见 11 篇，本站收录全部 11 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "papers": [
+      {
+        "id": "2612.43788",
+        "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+        "authors": "Ziming Li、Jiatan Huang 等",
+        "topics": [
+          "Agent 自改进",
+          "评测可靠性",
+          "预算分配"
+        ],
+        "explainer": "据作者摘要，Ruler-SI 研究自改进 Agent 的候选改动在评测噪声下如何得到可靠验证。四种优化器、四项基准与两种基础模型的实验中，作者报告评测 token 减少 35%，测试集增益与原有验证方式相近；强调有限预算下的评测可靠性。",
+        "why": null,
+        "priority": 1,
+        "project": "https://zmli6.github.io/project/ruler-si/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.43788",
+        "arxiv": "https://arxiv.org/abs/2612.43788"
+      },
+      {
+        "id": "2612.37570",
+        "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+        "authors": "Shengda Fan、Zihao Tang 等",
+        "topics": [
+          "Agent 强化学习",
+          "长程任务",
+          "信用分配"
+        ],
+        "explainer": "据作者摘要，FocalRL 将轨迹整体结果监督与关键局部错误的修复反馈结合，以区分长程任务中不同行动对结果的贡献。相同 rollout 预算下，作者报告在 BrowseComp、GAIA、SWE-bench Verified 上优于 GRPO 及多数相关对照；Qwen3.5-9B 深度研究 Agent 的 BrowseComp 准确率为 57.9%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/microsoft/FocalRL",
+        "huggingface": "https://huggingface.co/papers/2612.37570",
+        "arxiv": "https://arxiv.org/abs/2612.37570"
+      },
+      {
+        "id": "2612.40754",
+        "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+        "authors": "Sneha Deshmukh",
+        "topics": [
+          "推理预算",
+          "本地模型",
+          "AI for Math"
+        ],
+        "explainer": "据作者摘要，研究在 Apple Silicon 笔记本上比较模型大小、推理长度和多样本投票的等时成本与效果。Qwen3 在所测 MATH-500 与 GPQA-Diamond 上，增大模型或延长推理优于多数投票。短时硬件测量得到的成本模型在三台未见 Mac 上预测解码速度的平均误差为 7.5%–18.8%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40754",
+        "arxiv": "https://arxiv.org/abs/2612.40754"
+      },
+      {
+        "id": "2612.40603",
+        "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+        "authors": "Yingji Zhong、Xiaoji Zheng 等",
+        "topics": [
+          "具身 Agent",
+          "空间泛化",
+          "视觉动作模型"
+        ],
+        "explainer": "据作者摘要，GRAM 将交互对象的几何与对象间关系建模后用于动作生成，针对视觉目标引导中的空间泛化问题。新 RoboCasa-Geom 基准以受控空间变化分别考察插值、外推及组合泛化，并在实体人形机器人上开展实验。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.40603",
+        "arxiv": "https://arxiv.org/abs/2612.40603"
+      },
+      {
+        "id": "2612.45348",
+        "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+        "authors": "Yunqiao Yang、Yuhao Liu 等",
+        "topics": [
+          "Coding Agent",
+          "视频生成",
+          "任务评测"
+        ],
+        "explainer": "据作者摘要，CodeWorld-Bench 以六类任务的可编辑参考程序分别评估 Agent 构建场景、视频生成模型遵循引导以及最终任务满足度，覆盖 12 种编码 Agent 配置和十个视频生成器。支持直接生成的六个模型使用 Agent 制作的引导后，任务平均分提高 25.17/100；受控错误引导实验中，31/40 个生成视频复现指定错误，对照为 0/40。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45348",
+        "arxiv": "https://arxiv.org/abs/2612.45348"
+      },
+      {
+        "id": "2612.45377",
+        "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+        "authors": "Chongyu Fan、Gaowen Liu 等",
+        "topics": [
+          "具身 Agent",
+          "工具调用",
+          "小模型",
+          "执行框架"
+        ],
+        "explainer": "据作者摘要，PodeRUA 使用 2B 视觉语言模型生成结构化控制调用，由执行框架管理状态、空间感知与动作历史，无需外部检测器或前沿模型。作者报告 LIBERO 成功率 90.2%、受扰动 LIBERO-PRO 为 58.7%；实际 Franka 机械臂三项任务试验成功率 84.4%，与仿真结果分别报告。单 GPU 模型单轮延迟从 1.17 秒降至 0.22 秒，不代表全部物理执行耗时。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45377",
+        "arxiv": "https://arxiv.org/abs/2612.45377"
+      },
+      {
+        "id": "2612.43752",
+        "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+        "authors": "Yuzhuo Chen、Xinyu Wang 等",
+        "topics": [
+          "具身 Agent",
+          "数据合成",
+          "动作一致性"
+        ],
+        "explainer": "据作者摘要，ManyWorlds 对已有机器人演示生成不同视觉场景，同时检查生成视频是否与原动作标签一致。人工抽查估计不一致样本比例由 23.9% 降至 3.3%；相同样本数下 RoboTwin 平均成功率由随机筛选的 29.2% 提升至 38.3%。发布 80,894 个视频动作对，覆盖 25 类机器人形态。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.43752",
+        "arxiv": "https://arxiv.org/abs/2612.43752"
+      },
+      {
+        "id": "2609.35806",
+        "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+        "authors": "Ranuga Disansa、U. S. Samarasinghe、Lasith Gunawardena",
+        "topics": [
+          "Agentic RAG",
+          "多 Agent",
+          "结构化抽取"
+        ],
+        "explainer": "据作者摘要，研究将职业技能及责任级别定义为结构化抽取任务，在 SFIA 框架下对比五种检索、生成与 Agent 方案。检索匹配覆盖更多技能，生成方式精度较高；明确预测责任级别优于仅凭相似度，多 Agent 团队在该实验中延迟翻倍但未提升准确率。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2609.35806",
+        "arxiv": "https://arxiv.org/abs/2609.35806"
+      },
+      {
+        "id": "2612.45409",
+        "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+        "authors": "Yanghao Wang、Hongrui Wang 等",
+        "topics": [
+          "交互式视频",
+          "数字角色",
+          "多模态生成"
+        ],
+        "explainer": "据作者摘要，YiMu v1 从参考输入与连续文本指令生成同步音视频，可交互控制虚拟角色及场景；在分钟级场景评测中报告较好的一致性，测试系统实现 768p、24 fps 流式输出及 900 ms 首输出延迟。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45409",
+        "arxiv": "https://arxiv.org/abs/2612.45409"
+      },
+      {
+        "id": "2612.46070",
+        "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+        "authors": "Maojun Sun、Yancheng Yuan 等",
+        "topics": [
+          "表格基础模型",
+          "检索排序",
+          "上下文压缩"
+        ],
+        "explainer": "据作者摘要，TFM-Rank 通过查询分组和复用压缩上下文改善排序；八项基准、七种预算下平均 NDCG@10 为 0.7167，无训练 Lite 版为 0.7082。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46070",
+        "arxiv": "https://arxiv.org/abs/2612.46070"
+      },
+      {
+        "id": "2612.45443",
+        "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+        "authors": "Zimu Zhang、Chenghong Li 等",
+        "topics": [
+          "视觉感知",
+          "三维手部重建",
+          "视频扩散"
+        ],
+        "explainer": "据作者摘要，HandCrafter 从单目视频推断补充视角，并用多视角扩散表示恢复三维手运动；作者报告在严重遮挡及多样实际场景下的重建优势。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45443",
+        "arxiv": "https://arxiv.org/abs/2612.45443"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "title": "12 月 29 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 34 篇，本站收录全部 34 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对 Hugging Face 12 月 29 日归档可见 36 篇，本站已全部收录 36 篇。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.41890",
@@ -416,6 +611,23 @@
         "arxiv": "https://arxiv.org/abs/2612.45073"
       },
       {
+        "id": "2612.45408",
+        "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+        "authors": "Dianyi Wang、Leheyi De 等",
+        "topics": [
+          "世界模型",
+          "Agent 规划",
+          "流式交互"
+        ],
+        "explainer": "据作者摘要，GWM-Elysium-v1 结合规划 Agent 与实时音视频渲染器，通过带状态的多模态参考序列协调连续交互。238 个多轮会话中，作者报告片段衔接断裂率从 17.5% 降至 0.6%；在五项评测中优于基础模型，并在三项指定评测或划分上取得领先。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45408",
+        "arxiv": "https://arxiv.org/abs/2612.45408"
+      },
+      {
         "id": "2612.42213",
         "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
         "authors": "Yuning Gong、Chenjie Cao 等",
@@ -579,6 +791,22 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.44197",
         "arxiv": "https://arxiv.org/abs/2612.44197"
+      },
+      {
+        "id": "2612.41484",
+        "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+        "authors": "Vaibhav Vavilala、D. A. Forsyth",
+        "topics": [
+          "视觉先验",
+          "渲染降噪"
+        ],
+        "explainer": "据作者摘要，DEYES 用预训练视觉编码器辅助蒙特卡洛渲染降噪；39 个未见渲染器场景上，在达到最佳对照 L1 和 LPIPS 质量时，总渲染和降噪耗时降低 50%–81%，达到 PSNR 质量时降低 31%–45%。",
+        "why": null,
+        "priority": 2,
+        "project": "https://deyes-denoise.pages.dev",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.41484",
+        "arxiv": "https://arxiv.org/abs/2612.41484"
       }
     ]
   },
