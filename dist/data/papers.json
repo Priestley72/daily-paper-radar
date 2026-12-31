@@ -2,7 +2,7 @@
   {
     "date": "2026-12-31",
     "title": "12 月 31 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 22 篇，本站收录全部 22 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 33 篇，本站收录全部 33 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.47191",
@@ -328,6 +328,142 @@
         "arxiv": "https://arxiv.org/abs/2612.43824"
       },
       {
+        "id": "2612.47164",
+        "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+        "authors": "Suhwan Choi、Jaeyoon Jung、Seonghu Jeon 等",
+        "topics": [
+          "机器人 Agent",
+          "记忆与推理",
+          "仿真训练"
+        ],
+        "explainer": "据作者摘要，WoRV-0 是以 2.6 万条仿真示范训练的 9B 视觉语言模型，使用文本动作表示并保留已不可见的证据。401 H200 GPU 小时的机器人监督训练后，同一检查点在 RoboMME 和 LIBERO-PRO 上分别达到 93.1% 和 71.5% 成功率；作者与 PEAR 比较的资源成本仅指机器人训练 GPU 小时和 LIBERO-PRO 单回合模型耗时。",
+        "why": null,
+        "priority": 1,
+        "project": "https://worv-ai.github.io/worv-0",
+        "github": "https://github.com/worv-ai/WoRV-0",
+        "huggingface": "https://huggingface.co/papers/2612.47164",
+        "arxiv": "https://arxiv.org/abs/2612.47164"
+      },
+      {
+        "id": "2612.48633",
+        "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+        "authors": "Zhixiang Wei、Yongxiang Hua、Yunhang Shen 等",
+        "topics": [
+          "GUI Agent",
+          "跨平台计算机操作",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，Youtu-VL-GUI 仅凭屏幕截图、鼠标和键盘控制 macOS、Windows 与 Ubuntu，不依赖应用 API 或 shell；训练结合可验证任务、逐轮监督与真实桌面强化学习。纯 GUI 评测中 MacAgentBench 75.0%、MacArena 89.6%、OSWorld2.1 长链路工作流 56.1%、Windows Agent Arena 67.5%；不同平台基准不能直接横比。",
+        "why": null,
+        "priority": 1,
+        "project": "https://tencentcloudadp.github.io/youtu-vl/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.48633",
+        "arxiv": "https://arxiv.org/abs/2612.48633"
+      },
+      {
+        "id": "2612.48821",
+        "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+        "authors": "Yuhan Guo、Pengfei Wang、Qiankun Shi 等",
+        "topics": [
+          "GUI Agent",
+          "快慢协作",
+          "实时推理"
+        ],
+        "explainer": "据作者摘要，SkyCUA 在共享冻结骨干上训练直接动作预测，并以慢速教师的隐状态指导快速分支，困难步骤交给显式推理分支后可留下短计划。作者在桌面、网页及移动网页任务上报告推理耗时降低，多数多步基准优于原生推理；单步延迟不等于整项任务的完成时间。",
+        "why": null,
+        "priority": 1,
+        "project": "https://accio-org.github.io/SkyCUA/",
+        "github": "https://github.com/Accio-org/SkyCUA",
+        "huggingface": "https://huggingface.co/papers/2612.48821",
+        "arxiv": "https://arxiv.org/abs/2612.48821"
+      },
+      {
+        "id": "2612.48479",
+        "title": "R-DiT: Recursive Diffusion Transformers",
+        "authors": "Hojung Jung、Youngrok Park、Sihyun Yu 等",
+        "topics": [
+          "递归扩散",
+          "计算扩展",
+          "参数共享"
+        ],
+        "explainer": "据作者摘要，R-DiT 通过递归复用 Transformer 模块增加单次去噪内部计算深度，并随去噪阶段分配递归预算。ImageNet 256×256 上，分别只用一和三个 Transformer 模块的配置获得 FID 2.25 和 1.65；图像生成的 GenEval 在单模块递归加深时由 13.46 提至 81.12，收益伴随计算量增加。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/cosmosjhj/R-DiT",
+        "huggingface": "https://huggingface.co/papers/2612.48479",
+        "arxiv": "https://arxiv.org/abs/2612.48479"
+      },
+      {
+        "id": "2612.48799",
+        "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+        "authors": "Minghong Cai、Zhenhao Yang、Kaixin Ding 等",
+        "topics": [
+          "视听生成",
+          "记忆 Agent",
+          "长时一致性"
+        ],
+        "explainer": "据作者摘要，CineLong 构建约 70.9 万个视频、2 万小时的长视频数据，单序列最长 148 秒。生成时利用目标驱动的记忆 Agent 检索历史镜头及声音，为身份、场景与跨镜头连续性提供上下文；作者在 CineLong-Bench 上报告主体和背景记忆、声音连续性及脚本遵循均改善。",
+        "why": null,
+        "priority": 1,
+        "project": "https://cinelong.github.io/project/",
+        "github": "https://github.com/onevfall/CineLong",
+        "huggingface": "https://huggingface.co/papers/2612.48799",
+        "arxiv": "https://arxiv.org/abs/2612.48799"
+      },
+      {
+        "id": "2612.44304",
+        "title": "Paidex: Dense Interaction Caption is All You Need",
+        "authors": "Primotion Team、Shiyi Liang、Xinpan Meng 等",
+        "topics": [
+          "灵巧操作",
+          "视觉语言动作模型",
+          "交互标注"
+        ],
+        "explainer": "据作者摘要，Paidex 利用约 20 万小时第一视角人类示范预训练，并将手部运动与细粒度交互描述配对。作者报告 HandsOn Core-50 为 50.3%，对比 TouchWAM 43.0%；六项真实任务在每项 10 条示范下平均成功 28.3%，另一个 50 条示范加强化学习设置达到 66.7%。各数据预算及训练设置应分开比较。",
+        "why": null,
+        "priority": 1,
+        "project": "https://primotion-ai.github.io/Paidex/",
+        "github": "https://github.com/primotion-ai/Paidex",
+        "huggingface": "https://huggingface.co/papers/2612.44304",
+        "arxiv": "https://arxiv.org/abs/2612.44304"
+      },
+      {
+        "id": "2612.36549",
+        "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+        "authors": "Alexander Weers、Daniel Rueckert、Martin J. Menten",
+        "topics": [
+          "可验证奖励",
+          "信用分配",
+          "强化学习"
+        ],
+        "explainer": "据作者摘要，CIPS 将正确答案与同组错误答案在推理前缀下的相对概率作为进展信号，缓解仅看正确答案概率时的虚假相关。无需额外采样或训练奖励模型，在多个推理任务中优于所比较的结果奖励与稠密信用方法；达到 Dr. GRPO 最终水平的训练时间约减少 25%，单步耗时基本不变。",
+        "why": null,
+        "priority": 1,
+        "project": "https://aweers.de/blog/2026/cips/",
+        "github": "https://github.com/aweers/cips",
+        "huggingface": "https://huggingface.co/papers/2612.36549",
+        "arxiv": "https://arxiv.org/abs/2612.36549"
+      },
+      {
+        "id": "2612.44926",
+        "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+        "authors": "Weirong Chen、Duncan Frost、Henry Howard-Jenkins 等",
+        "topics": [
+          "世界动作模型",
+          "空间定位",
+          "机器人视觉"
+        ],
+        "explainer": "据作者摘要，Kinvas 将已知机器人运动学与相机几何投影为图像中的结构线索，同步预测动作、未来观察与运动学画布；通过关注交互区域实现更集中的视觉输入。作者报告不同基准中均优于所用纯 RGB 基线。",
+        "why": null,
+        "priority": 1,
+        "project": "https://wrchen530.github.io/kinvas/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44926",
+        "arxiv": "https://arxiv.org/abs/2612.44926"
+      },
+      {
         "id": "2612.47620",
         "title": "Learning the dynamics of clinical trajectories during hospitalization",
         "authors": "The LYNIC Project Team",
@@ -377,6 +513,57 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.31360",
         "arxiv": "https://arxiv.org/abs/2612.31360"
+      },
+      {
+        "id": "2612.47616",
+        "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+        "authors": "Yinhan Zhang、Xuyi Yang、Haoran Mo 等",
+        "topics": [
+          "动画补帧",
+          "稀疏注意力",
+          "线稿"
+        ],
+        "explainer": "据作者摘要，SketchInbetween 通过端点约束的稀疏运动轨迹保持线条连续；作者在合成基准上报告 Chamfer 距离相对次优方法降低 61%，在 ML240 上注意力计算减少 50% 且质量未下降。",
+        "why": null,
+        "priority": 2,
+        "project": "https://yinhan-zhang.github.io/sketchinbetween/",
+        "github": "https://github.com/YinHan-Zhang/SketchIn-between",
+        "huggingface": "https://huggingface.co/papers/2612.47616",
+        "arxiv": "https://arxiv.org/abs/2612.47616"
+      },
+      {
+        "id": "2612.48898",
+        "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+        "authors": "Noé Y. Flandre、Ananthu Aniraj、Roberto Interdonato 等",
+        "topics": [
+          "遥感视觉语言",
+          "多语数据",
+          "地表理解"
+        ],
+        "explainer": "据作者摘要，PAMPA 提供约 1.18 亿条带地理位置的地表描述，包括 88 种语言的 9,990 万句文本及 1,780 万图像描述；空间留出测试中，文本在多数设置下改善地表类别预测。",
+        "why": null,
+        "priority": 2,
+        "project": "https://noeflandre.github.io/PAMPA/",
+        "github": "https://github.com/NoeFlandre/PAMPA",
+        "huggingface": "https://huggingface.co/papers/2612.48898",
+        "arxiv": "https://arxiv.org/abs/2612.48898"
+      },
+      {
+        "id": "2612.46857",
+        "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
+        "authors": "Yicheng Xu、Muting Wang、Jiayin Chen",
+        "topics": [
+          "图像后处理",
+          "天空修复",
+          "边缘保留"
+        ],
+        "explainer": "据作者摘要，SMSP 使用连续融合掩膜修复生成图像天空的低频斑驳；三个场景的 36 对受控图像中，作者报告平坦误差降低指标 0.692、边缘保留 99.86%，但可能损失云层纹理。",
+        "why": null,
+        "priority": 2,
+        "project": "https://lab.miyang.cn/sky/",
+        "github": "https://github.com/miyang-ai/soft-matte-sky-purification",
+        "huggingface": "https://huggingface.co/papers/2612.46857",
+        "arxiv": "https://arxiv.org/abs/2612.46857"
       }
     ]
   },
