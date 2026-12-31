@@ -2,7 +2,7 @@
   {
     "date": "2026-12-31",
     "title": "12 月 31 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 47 篇，本站收录全部 47 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 49 篇，本站收录全部 49 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.47191",
@@ -651,6 +651,23 @@
         "arxiv": "https://arxiv.org/abs/2612.29415"
       },
       {
+        "id": "2612.49042",
+        "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+        "authors": "Zihan Chen、Di Zhu、Zixuan Li 等",
+        "topics": [
+          "交互 Agent",
+          "用户意图",
+          "模拟用户评测"
+        ],
+        "explainer": "据作者摘要，研究分析两个公开日志中逾 3,000 名用户收到的 21,289 个选择式澄清问题：开发者选择首项的比例为 59%，普通用户为 33%。在模拟用户比较的抽样问题中，真人开发者和普通用户跳出选项菜单的比例分别为 17% 与 34%，三个 Claude 模拟用户均不超过 4%；作者建议报告首项选择及固定选择率基线，避免将模拟用户的顺从误作澄清能力。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/ZihanChen1995/asking-or-confirming",
+        "huggingface": "https://huggingface.co/papers/2612.49042",
+        "arxiv": "https://arxiv.org/abs/2612.49042"
+      },
+      {
         "id": "2612.47620",
         "title": "Learning the dynamics of clinical trajectories during hospitalization",
         "authors": "The LYNIC Project Team",
@@ -802,6 +819,23 @@
         "github": "https://github.com/adulau/fimi-misp-paper",
         "huggingface": "https://huggingface.co/papers/2612.44631",
         "arxiv": "https://arxiv.org/abs/2612.44631"
+      },
+      {
+        "id": "2612.47693",
+        "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+        "authors": "Daniel Sungho Jung、Kyoung Mu Lee",
+        "topics": [
+          "边缘视觉",
+          "手部姿态",
+          "存储效率"
+        ],
+        "explainer": "据作者摘要，ByteHand 在 64×64 RGB 手部图像上估计 21 个关节点，将代码及权重纳入同一存储预算；FreiHAND 的 PCK@0.1 在 1,017 字节配置下为 33.07%，16,374 字节配置为 55.44%。",
+        "why": null,
+        "priority": 2,
+        "project": "https://bytehand-release.github.io/",
+        "github": "https://github.com/dqj5182/ByteHand_RELEASE",
+        "huggingface": "https://huggingface.co/papers/2612.47693",
+        "arxiv": "https://arxiv.org/abs/2612.47693"
       }
     ]
   },
