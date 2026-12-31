@@ -1,8 +1,151 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "12 月 31 日 Hugging Face 论文速览",
+    "summary": "核对时 Hugging Face 日榜可见 8 篇，本站收录全部 8 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "papers": [
+      {
+        "id": "2612.47191",
+        "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+        "authors": "Yawen Luo、Nanxuan Zhao、Ziwen Chen 等",
+        "topics": [
+          "统一多模态模型",
+          "图像编辑",
+          "空间定位"
+        ],
+        "explainer": "据作者摘要，PreciseGen 让理解模块先生成物体级边界框和描述，再将空间计划传递给生成模块；通过区域限定的注意力和边界位置编码改善细粒度合成。两种机制无需新增可训练参数，配套 PreciseGen360K 数据集提供物体位置与描述。",
+        "why": null,
+        "priority": 1,
+        "project": "https://luo0207.github.io/PreciseGen/",
+        "github": "https://github.com/luo0207/PreciseGen",
+        "huggingface": "https://huggingface.co/papers/2612.47191",
+        "arxiv": "https://arxiv.org/abs/2612.47191"
+      },
+      {
+        "id": "2612.47867",
+        "title": "OCR Without Neural Nets",
+        "authors": "Xingsong Ye、Yanglin Huang、Pinxuan Chen 等",
+        "topics": [
+          "OCR",
+          "传统图像处理",
+          "误差诊断"
+        ],
+        "explainer": "据作者摘要，研究以字体为唯一训练数据，探索由传统视觉方法构成的可解释文字识别流程。三项公开基准的 35 个任务中，16 个超过 Tesseract，但总体仍由 Tesseract 领先；其主要价值是将转录错误追溯到原始图像、比较错误解释。",
+        "why": null,
+        "priority": 1,
+        "project": "https://huggingface.co/spaces/Yesianrohn/ocr-without-neural-nets",
+        "github": "https://github.com/YesianRohn/ocr-without-neural-nets",
+        "huggingface": "https://huggingface.co/papers/2612.47867",
+        "arxiv": "https://arxiv.org/abs/2612.47867"
+      },
+      {
+        "id": "2612.47118",
+        "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+        "authors": "Haowen Sun、Yiwei Zhang、Ruian Zeng 等",
+        "topics": [
+          "多 Agent 世界模型",
+          "全景共享状态",
+          "视频一致性"
+        ],
+        "explainer": "据作者摘要，PanoExchange 将多视角视频生成改为联合预测全景场景与各视角观察，利用几何约束在两类视频之间交换信息。配套 PanoXAgent 数据包含同步视频、位姿、动作和文本，作者报告共同可见区域的一致性改善；这是视频生成评测，并非真实多 Agent 协作成功率。",
+        "why": null,
+        "priority": 1,
+        "project": "https://haowensun-me.github.io/panoexchange/",
+        "github": "https://github.com/sunboy0617/PanoExchange",
+        "huggingface": "https://huggingface.co/papers/2612.47118",
+        "arxiv": "https://arxiv.org/abs/2612.47118"
+      },
+      {
+        "id": "2612.28931",
+        "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+        "authors": "Jingyang Chen、Chao Huang、Xianming Hu 等",
+        "topics": [
+          "视频记忆",
+          "视觉 token 预算",
+          "证据检索"
+        ],
+        "explainer": "据作者摘要，InMem 利用冻结 VLM 的解码器特征识别事件边界并保存低分辨率缓存，在提问时根据预测归因选择相关事件，再以更高分辨率和更密集采样回看源帧。三个流式视频基准、两种骨干模型的实验中，在 StreamArena 历史回溯与 S-EMBER 上超过所比较的免训练记忆基线，无需新增检索模型或更新骨干。",
+        "why": null,
+        "priority": 1,
+        "project": "https://inmem.pages.dev/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.28931",
+        "arxiv": "https://arxiv.org/abs/2612.28931"
+      },
+      {
+        "id": "2612.44220",
+        "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+        "authors": "Jun-Chuan Chiew、Ching-Chun Huang、Chien-Yi Wang 等",
+        "topics": [
+          "视听理解",
+          "多模态定位",
+          "评测"
+        ],
+        "explainer": "据作者摘要，CATI 通过调整声学属性并配对相应文本构建反事实样本，MISA 学习依赖声音而非单纯视觉与文字相关性。作者在按模态依赖划分的 C-Ref-AVSBench 上报告音频为主的任务改善，增益主要集中于可分离多声源场景。",
+        "why": null,
+        "priority": 1,
+        "project": "https://kyoyachuan.github.io/CATI/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44220",
+        "arxiv": "https://arxiv.org/abs/2612.44220"
+      },
+      {
+        "id": "2612.47240",
+        "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+        "authors": "Faisal Ladhak、Shantanu Acharya、Adi Renduchintala 等",
+        "topics": [
+          "循环语言模型",
+          "测试时计算",
+          "深度蒸馏"
+        ],
+        "explainer": "据作者摘要，Dory2.0 通过重复应用共享模块调节推理计算量，使用深循环模型蒸馏浅循环模型。13 项基准平均分从单循环 43.3 提高至四循环 58.6，输出长度减少 44%；同一检查点的自投机解码相较标准四循环解码最高达 1.78 倍吞吐。",
+        "why": null,
+        "priority": 1,
+        "project": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.47240",
+        "arxiv": "https://arxiv.org/abs/2612.47240"
+      },
+      {
+        "id": "2612.44628",
+        "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+        "authors": "Jianlei Chang、Weiyu Guo、Xiangyu Xu",
+        "topics": [
+          "机器人 Agent",
+          "强化学习",
+          "训练效率"
+        ],
+        "explainer": "据作者摘要，GoodRUA 动态分配采样预算，结合教师纠错与一致的视觉增强提高机器人 Agent 的后训练效率。相同初始化与 RL 更新次数下，有效采样组比例从 17.9% 提升到 51.0%，在线训练提速 2.42 倍；LIBERO、LIBERO-PRO 与 LIBERO-Plus 成功率分别为 98.50%、88.12% 和 86.79%，属于对应基准实验。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.44628",
+        "arxiv": "https://arxiv.org/abs/2612.44628"
+      },
+      {
+        "id": "2612.47551",
+        "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+        "authors": "Seongyun Lee、Gangwoo Kim、Çağatay Demiralp 等",
+        "topics": [
+          "Agent 规划",
+          "预算分配",
+          "动态重规划"
+        ],
+        "explainer": "据作者摘要，DECAF 在同一预算中协调规划搜索、执行费用和重规划，避免规划本身耗尽执行资源。五个基准的等调参预算对比中，作者报告消耗更少、四项成功率提高且一项持平；另一个不设上限的 TAPE 对比平均提高 4.2 点准确率、token 消耗为其 0.65 倍。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.47551",
+        "arxiv": "https://arxiv.org/abs/2612.47551"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "12 月 30 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 37 篇，本站收录全部 37 篇，榜单仍可能新增。简介依据作者公开摘要及项目资料整理。",
+    "summary": "核对时 Hugging Face 日榜可见 40 篇，本站收录全部 40 篇。简介依据作者公开摘要及项目资料整理。",
     "papers": [
       {
         "id": "2612.43788",
@@ -499,6 +642,40 @@
         "arxiv": "https://arxiv.org/abs/2612.43775"
       },
       {
+        "id": "2612.41708",
+        "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+        "authors": "Furkan Yilmaz、Habibe Aleyna Tasdemir、Muhammed Faruk Gozay",
+        "topics": [
+          "OCR",
+          "文档解析",
+          "土耳其语评测"
+        ],
+        "explainer": "据作者摘要，MoganOCR-TR 在 Qwen3.5-2B 上使用 357,763 个样本微调，输出文本、表格与公式。TurkishOCR-Bench 包含 368 份文档的 488 张高难页面，并分别评测文本、表格和公式；18 个模型中，该模型得分 89.9、排名第四，基础模型为 51.0，最高模型为 96.2。",
+        "why": null,
+        "priority": 1,
+        "project": "https://moganai.com/modeller/moganocr-tr-1-5",
+        "github": "https://github.com/moganai/TurkishOCR-Bench",
+        "huggingface": "https://huggingface.co/papers/2612.41708",
+        "arxiv": "https://arxiv.org/abs/2612.41708"
+      },
+      {
+        "id": "2612.46914",
+        "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+        "authors": "Aditya Jain、Anmol Pandey、Liang Chen",
+        "topics": [
+          "Agent 记忆",
+          "边界完整性",
+          "安全评测"
+        ],
+        "explainer": "据作者摘要，MnemBound 评测多租户记忆中信息片段的授权有效性与完整事件的真实性之间的差别。两种模型的受控实验显示，保持租户边界的检索条件未出现跨边界的错误事件复述；作者强调需要独立检查事件层面的边界一致性，而不仅是片段来源。这不是实际部署系统的泄露发生率。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/adi271213/mnembound",
+        "huggingface": "https://huggingface.co/papers/2612.46914",
+        "arxiv": "https://arxiv.org/abs/2612.46914"
+      },
+      {
         "id": "2612.45409",
         "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
         "authors": "Yanghao Wang、Hongrui Wang 等",
@@ -631,6 +808,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.45362",
         "arxiv": "https://arxiv.org/abs/2612.45362"
+      },
+      {
+        "id": "2612.41775",
+        "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+        "authors": "Modi Jin、Chenyu Ge、Boyuan Sun 等",
+        "topics": [
+          "地理编码",
+          "LoRA 专家",
+          "地址理解"
+        ],
+        "explainer": "据作者摘要，GeoExperts 以按地区专门化的轻量专家处理不同地址体系，GeoMosaic-Bench 包含 4 万样本；结构化地址测试中，相对基础模型的中位误差从 49.85 km 降至 1.44 km。",
+        "why": null,
+        "priority": 2,
+        "project": "https://ghost233lism.github.io/GeoExperts-page/",
+        "github": "https://github.com/ghost233lism/GeoExperts",
+        "huggingface": "https://huggingface.co/papers/2612.41775",
+        "arxiv": "https://arxiv.org/abs/2612.41775"
       }
     ]
   },
