@@ -2,7 +2,7 @@
   {
     "date": "2026-12-30",
     "title": "12 月 30 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 36 篇，本站收录全部 36 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 37 篇，本站收录全部 37 篇，榜单仍可能新增。简介依据作者公开摘要及项目资料整理。",
     "papers": [
       {
         "id": "2612.43788",
@@ -480,6 +480,23 @@
         "github": "https://github.com/meituan-longcat/omni-flow",
         "huggingface": "https://huggingface.co/papers/2606.31093",
         "arxiv": "https://arxiv.org/abs/2606.31093"
+      },
+      {
+        "id": "2612.43775",
+        "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+        "authors": "Bin Xia、Jian Wang、Jiehui Huang 等",
+        "topics": [
+          "视觉设计 Agent",
+          "偏好记忆",
+          "可编辑图层"
+        ],
+        "explainer": "据作者摘要与项目页，DesignX 通过模板检索、偏好记忆和生成技能辅助设计，再由视觉语言模型、图层生成模型和文字属性预测器把平面图拆成可编辑的图片、矢量与文字。作者在 150 张设计图的分解实验中报告 8,096 个有效图层、平均每图 47 秒及 LPIPS 0.1382；这不等于所有文字和布局均可无损还原。",
+        "why": null,
+        "priority": 1,
+        "project": "https://zj-binxia.github.io/designx-project-page/",
+        "github": "https://github.com/Aixio-AI/DesignX",
+        "huggingface": "https://huggingface.co/papers/2612.43775",
+        "arxiv": "https://arxiv.org/abs/2612.43775"
       },
       {
         "id": "2612.45409",
