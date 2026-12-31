@@ -2,7 +2,7 @@
   {
     "date": "2026-12-31",
     "title": "12 月 31 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 45 篇，本站收录全部 45 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 47 篇，本站收录全部 47 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.47191",
@@ -634,6 +634,23 @@
         "arxiv": "https://arxiv.org/abs/2612.49053"
       },
       {
+        "id": "2612.29415",
+        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+        "authors": "Jungwon Choi、Saehoon Kim、Byungseok Roh 等",
+        "topics": [
+          "全双工语音",
+          "KV 缓存",
+          "长对话"
+        ],
+        "explainer": "据作者摘要，全双工语音模型即使在静音期间也会随会话时长累积缓存；缓存压缩可能保留接话能力，却丢失回复内容，常规逐 token 损失难以衡量这种问题。DuplexKV 结合学习式保留策略与回复质量评判，在 MiniCPM-o 4.5 和 Raon-SpeechChat 上取得较所比较淘汰策略更高的打断任务评分，较长对话中的优势更大。",
+        "why": null,
+        "priority": 1,
+        "project": "https://jungwon-choi.github.io/DuplexKV/",
+        "github": "https://github.com/jungwon-choi/DuplexKV",
+        "huggingface": "https://huggingface.co/papers/2612.29415",
+        "arxiv": "https://arxiv.org/abs/2612.29415"
+      },
+      {
         "id": "2612.47620",
         "title": "Learning the dynamics of clinical trajectories during hospitalization",
         "authors": "The LYNIC Project Team",
@@ -768,6 +785,23 @@
         "github": "https://github.com/jinwoo0302/ENCORE",
         "huggingface": "https://huggingface.co/papers/2612.47778",
         "arxiv": "https://arxiv.org/abs/2612.47778"
+      },
+      {
+        "id": "2612.44631",
+        "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+        "authors": "Alexandre Dulaunoy、Cédric Bonhomme",
+        "topics": [
+          "信息完整性",
+          "证据溯源",
+          "威胁情报"
+        ],
+        "explainer": "据作者摘要，文章研究 MISP 中信息传播证据、协调归因与影响评估的独立记录。一个虚构案例的格式转换测试发现，原生 JSON 保留证据与更正关联，但所测 STIX 2.1 转换丢失这些链接，强调共享评估时的证据完整性。",
+        "why": null,
+        "priority": 2,
+        "project": "https://misp-project.org/",
+        "github": "https://github.com/adulau/fimi-misp-paper",
+        "huggingface": "https://huggingface.co/papers/2612.44631",
+        "arxiv": "https://arxiv.org/abs/2612.44631"
       }
     ]
   },
