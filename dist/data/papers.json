@@ -2,7 +2,7 @@
   {
     "date": "2026-12-31",
     "title": "12 月 31 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录全部 42 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 45 篇，本站收录全部 45 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.47191",
@@ -581,6 +581,57 @@
         "github": "https://github.com/kyrozepto/offline-agent-selection",
         "huggingface": "https://huggingface.co/papers/2612.45616",
         "arxiv": "https://arxiv.org/abs/2612.45616"
+      },
+      {
+        "id": "2612.41457",
+        "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+        "authors": "Shengqiong Wu、Michael Ying Yang、Long Chen 等",
+        "topics": [
+          "场景图",
+          "世界状态",
+          "具身 Agent"
+        ],
+        "explainer": "据作者摘要，综述从任务所需信息是否保留的角度审视显式场景图，覆盖图像、视频及三维和四维场景。已有受控比较支持其在检索、问答、生成和仿真导航中的价值，但少数仅使用场景图的模型弱于直接读取原始输入；跨视角实体关联、动作后的状态更新及独立验证仍缺乏统一测量。",
+        "why": null,
+        "priority": 1,
+        "project": "https://scene-graph.github.io/survey/",
+        "github": "https://github.com/scene-graph/Awesome-Scene-Graph-Generation",
+        "huggingface": "https://huggingface.co/papers/2612.41457",
+        "arxiv": "https://arxiv.org/abs/2612.41457"
+      },
+      {
+        "id": "2612.46643",
+        "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+        "authors": "Zhengyuan Lin、Xiaojie Xu、Zhen Li 等",
+        "topics": [
+          "多 Agent",
+          "三维生成",
+          "独立审查"
+        ],
+        "explainer": "据作者摘要，VividWorld 将文本需求转换为共享世界规范，由规划、建模、审查及监督 Agent 协作构建可探索的动态三维世界。独立审查 Agent 检查不同视点的渲染与运动片段，监督者据反馈安排修订；生成产物保留显式几何和运动，可继续编辑，摘要未给量化对比。",
+        "why": null,
+        "priority": 1,
+        "project": "https://zylinh.github.io/VividWorld/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46643",
+        "arxiv": "https://arxiv.org/abs/2612.46643"
+      },
+      {
+        "id": "2612.49053",
+        "title": "Image Generation Is Not Pixel Reconstruction",
+        "authors": "Kam Woh Ng、Zhong Ken Hew、Chee Seng Chan",
+        "topics": [
+          "视觉表示",
+          "生成渲染",
+          "计算效率"
+        ],
+        "explainer": "据作者摘要，GiR 将粗粒度场景生成与随机细节渲染分离，减少生成先验处理的 token 数。ImageNet-256 上细网格有利于重建，但所测网格中 4×4 达到最佳端到端生成 FID；GiR-B 为 2.31，作者报告约为单次 SD-VAE 解码 FLOPs 的五分之一。这不表示所有重建或理解任务都适合相同压缩。",
+        "why": null,
+        "priority": 1,
+        "project": "https://kamwoh.github.io/gir",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.49053",
+        "arxiv": "https://arxiv.org/abs/2612.49053"
       },
       {
         "id": "2612.47620",
