@@ -2,7 +2,7 @@
   {
     "date": "2026-12-31",
     "title": "12 月 31 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 33 篇，本站收录全部 33 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 42 篇，本站收录全部 42 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.47191",
@@ -464,6 +464,125 @@
         "arxiv": "https://arxiv.org/abs/2612.44926"
       },
       {
+        "id": "2612.46057",
+        "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+        "authors": "Ningning Wang、Zhiyuan Han、Wenwen Tong 等",
+        "topics": [
+          "NEO",
+          "原生多模态",
+          "视听理解"
+        ],
+        "explainer": "据作者摘要，NEO-Omni 在统一无独立模态编码器的骨干中直接建模音频、视觉与文本 token，并通过共享时间轴对齐音视频。经过估计 810 亿额外训练 token，9B 模型在十个音频及视听理解基准中均超过 Gemma 4 12B Unified，平均领先 9.58 点；2B 模型在其中八项领先。该结果不直接衡量视觉 token 剪枝。",
+        "why": null,
+        "priority": 1,
+        "project": "https://beierlab.github.io/NEO-Omni/",
+        "github": "https://github.com/BeierLab/NEO-Omni",
+        "huggingface": "https://huggingface.co/papers/2612.46057",
+        "arxiv": "https://arxiv.org/abs/2612.46057"
+      },
+      {
+        "id": "2612.39124",
+        "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+        "authors": "Di Yin、Junru Lu、Xinyi Dai 等",
+        "topics": [
+          "多模态训练数据",
+          "文档视觉",
+          "数据验证"
+        ],
+        "explainer": "据作者摘要，综述梳理文本与视觉预训练及中期训练的数据构建，区分复用原始材料与复用处理方法，比较训练目标、数据采集和验证流程。强调仅凭语料规模难判断评测污染、独立证据、表格单位保留或模态暴露量。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.39124",
+        "arxiv": "https://arxiv.org/abs/2612.39124"
+      },
+      {
+        "id": "2612.35352",
+        "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+        "authors": "Yuyang Liu、Xueguang Lyu、Yang Gao",
+        "topics": [
+          "机器人 Agent",
+          "视觉指令遵循",
+          "控制变量评测"
+        ],
+        "explainer": "据作者摘要，RoboVIF 覆盖 22 类操作任务、超过 1,000 万个不同任务实例；同一执行环境配对不同视觉示范，专门评测机器人是否按示范改变行为，而不只是完成熟悉任务。基准将未见环境泛化与未见任务要求泛化分别评估。",
+        "why": null,
+        "priority": 1,
+        "project": "https://robovif.github.io/",
+        "github": "https://github.com/robovif/robovif",
+        "huggingface": "https://huggingface.co/papers/2612.35352",
+        "arxiv": "https://arxiv.org/abs/2612.35352"
+      },
+      {
+        "id": "2611.02440",
+        "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+        "authors": "Ao Lu、Yuanhao Zeng、Shaocheng Lan 等",
+        "topics": [
+          "Coding Agent",
+          "真实交互日志",
+          "可执行评测"
+        ],
+        "explainer": "据作者摘要，SessionFarmer 将开发者与 Agent 的交互记录对齐提交历史，整理成独立软件工程任务，并校准单元测试与质量评分规则。公开 CropChat 包含 61 个仓库的 242 项任务，12 种模型与 Harness 配置中最强方案的 Pass@1 仅 39.3%；结果对 Harness 与采样波动敏感。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2611.02440",
+        "arxiv": "https://arxiv.org/abs/2611.02440"
+      },
+      {
+        "id": "2612.47699",
+        "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+        "authors": "Di Yin、Junru Lu、Xinyi Dai 等",
+        "topics": [
+          "多模态训练数据",
+          "语音视听",
+          "具身数据"
+        ],
+        "explainer": "据作者摘要，第二篇综述以样本保留的信息、预测目标和验证方式比较语音、视听及具身训练数据，15 张概览表共列出 287 个资源条目（跨类别重复计数）。强调新标注不消除原始录音或轨迹的重叠，仿真状态验证也不等于真实机器人执行能力。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.47699",
+        "arxiv": "https://arxiv.org/abs/2612.47699"
+      },
+      {
+        "id": "2612.46094",
+        "title": "Weight-Space Programming as Compilation",
+        "authors": "Ahmed Bahloul",
+        "topics": [
+          "权重空间编程",
+          "确定性编译",
+          "形式验证"
+        ],
+        "explainer": "据作者摘要，wsp-compiler 将可读程序与神经网络权重生成分离，在八项 WeightBench 任务中作者报告平均得分 0.962，无需模型前向评测来搜索权重。工作还展示受控程序到网络表示的编译与形式验证；这些结果不等于任意模型修改都具备正确性保证。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46094",
+        "arxiv": "https://arxiv.org/abs/2612.46094"
+      },
+      {
+        "id": "2612.45616",
+        "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+        "authors": "Bahiskara Ananda Arryanto",
+        "topics": [
+          "Agent 评测",
+          "离线与闭环",
+          "证据收集"
+        ],
+        "explainer": "据作者摘要，固定历史离线测试可能只测给定证据下的决策，无法反映 Agent 自己收集证据及解释轨迹的能力。在一个 BoxingGym 环境中，离线选出的模型在 300 个新任务上的误差为在线选出模型的 1.7 倍；其他部分设置未出现明显差距。以完整在线成本的 10% 进行自适应在线筛选，在故障定位回放实验中选出近最优 Agent。",
+        "why": null,
+        "priority": 1,
+        "project": "https://kyrozepto.github.io/offline-agent-selection/",
+        "github": "https://github.com/kyrozepto/offline-agent-selection",
+        "huggingface": "https://huggingface.co/papers/2612.45616",
+        "arxiv": "https://arxiv.org/abs/2612.45616"
+      },
+      {
         "id": "2612.47620",
         "title": "Learning the dynamics of clinical trajectories during hospitalization",
         "authors": "The LYNIC Project Team",
@@ -564,6 +683,40 @@
         "github": "https://github.com/miyang-ai/soft-matte-sky-purification",
         "huggingface": "https://huggingface.co/papers/2612.46857",
         "arxiv": "https://arxiv.org/abs/2612.46857"
+      },
+      {
+        "id": "2612.47762",
+        "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+        "authors": "Xulu Zhang、Yuanhang Li、Taiheng Zhang 等",
+        "topics": [
+          "数字人",
+          "实时渲染",
+          "推理成本"
+        ],
+        "explainer": "据作者摘要，DofiAvatar 提供 14B 离线与 5B 流式模型；作者报告单张 Ascend 910B4 可生成 832×480、24 FPS 视频，实时因子 0.85，估算每分钟生成成本 0.005 美元，实际成本取决于硬件和部署条件。",
+        "why": null,
+        "priority": 2,
+        "project": "https://dofiavatar.github.io/",
+        "github": "https://github.com/dofiavatar/dofiavatar.github.io",
+        "huggingface": "https://huggingface.co/papers/2612.47762",
+        "arxiv": "https://arxiv.org/abs/2612.47762"
+      },
+      {
+        "id": "2612.47778",
+        "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+        "authors": "Jinwoo Jung、DongHoon Lim、Joon-Hyuk Chang 等",
+        "topics": [
+          "扩散模型",
+          "少步采样",
+          "免训练修正"
+        ],
+        "explainer": "据作者摘要，ENCORE 利用采样过程中已有的相邻去噪输出进行终端分布修正，不需额外去噪网络调用；作者在像素、图像潜空间及音频潜空间扩散实验中报告质量改善与较低额外开销。",
+        "why": null,
+        "priority": 2,
+        "project": "https://jinwoo0302.github.io/ENCORE/",
+        "github": "https://github.com/jinwoo0302/ENCORE",
+        "huggingface": "https://huggingface.co/papers/2612.47778",
+        "arxiv": "https://arxiv.org/abs/2612.47778"
       }
     ]
   },
