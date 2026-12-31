@@ -2,7 +2,7 @@
   {
     "date": "2026-12-31",
     "title": "12 月 31 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 8 篇，本站收录全部 8 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 22 篇，本站收录全部 22 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.47191",
@@ -139,6 +139,244 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.47551",
         "arxiv": "https://arxiv.org/abs/2612.47551"
+      },
+      {
+        "id": "2612.46430",
+        "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+        "authors": "Kuang Wang、Yunxin Li、Zhaokai Sun 等",
+        "topics": [
+          "全双工语音",
+          "实时视觉",
+          "多模态 Agent"
+        ],
+        "explainer": "据作者摘要，VisualFD 利用真实视频和合成对话构建 2.73 万小时的中英双语视听交互数据，覆盖近 60 万对话及 30 万视频。微调 MiniCPM-o 4.5 后，在作者基准中对变化意图的跟踪从 70% 提至 81%，实时自我修正成功率由 8.16% 提至 15.31%；数据中的打断和修正并非真实用户对话实录。",
+        "why": null,
+        "priority": 1,
+        "project": "https://slai-aitp-team.github.io/VisualFD-27K/",
+        "github": "https://github.com/SLAI-AITP-Team/VisualFD-27K",
+        "huggingface": "https://huggingface.co/papers/2612.46430",
+        "arxiv": "https://arxiv.org/abs/2612.46430"
+      },
+      {
+        "id": "2612.48994",
+        "title": "Omni Agents' Last Exam",
+        "authors": "Jiahao Wang、Yize Zhang、Yukai Huang 等",
+        "topics": [
+          "多模态 Agent",
+          "专业工作流评测",
+          "产物验证"
+        ],
+        "explainer": "据作者摘要，OmniALE 包含 8 个领域的 88 项长链路视听制作任务，以统一 GPU 环境和 24 个本地专用模型支持执行，依据产物完整性、重渲染及其他指标验证结果。17 种前沿模型与 Harness 配置的三轮评测，领先的 Claude Opus 5.6 平均 62.34/100；70.5% 的零分源于未交付产物或未通过验证门槛。",
+        "why": null,
+        "priority": 1,
+        "project": "https://nju-link.github.io/OmniALE/",
+        "github": "https://github.com/NJU-LINK/OmniALE",
+        "huggingface": "https://huggingface.co/papers/2612.48994",
+        "arxiv": "https://arxiv.org/abs/2612.48994"
+      },
+      {
+        "id": "2612.45391",
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+        "authors": "Merrick Lei、Yujia Zhang、Longbin Ji 等",
+        "topics": [
+          "Agent 自改进",
+          "视频生成",
+          "可复用工作流"
+        ],
+        "explainer": "据作者摘要，Reelvolve 利用控制实验改进代码驱动的视频制作策略，积累验证过的程序和知识，以平衡时空控制与视觉质量。CVRSI-Bench 实验中，相对初始 Agent 的总体分数在 MiniMax H3 和 Seedance 2.5 上分别提高 7.1% 和 6.0%。",
+        "why": null,
+        "priority": 1,
+        "project": "https://reelvolve.github.io/",
+        "github": "https://github.com/merrick-lei/reelvolve",
+        "huggingface": "https://huggingface.co/papers/2612.45391",
+        "arxiv": "https://arxiv.org/abs/2612.45391"
+      },
+      {
+        "id": "2612.45939",
+        "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+        "authors": "Xiaoyang Chen、Zefeng He、Xinyu Zhang 等",
+        "topics": [
+          "循环 Transformer",
+          "推理长度",
+          "计算量控制"
+        ],
+        "explainer": "据作者摘要，研究在六个开源权重模型中对比共享循环层与展开后的独立层，并严格匹配每 token 计算量。所测成对配置下，独立参数模型准确率更高，响应也更短；作者据此认为此前循环模型的推理缩短主要来自计算扩展及准确率改善，而非参数复用本身。",
+        "why": null,
+        "priority": 1,
+        "project": "https://lankshdj.github.io/Loop/",
+        "github": "https://github.com/Lankshdj/Loop",
+        "huggingface": "https://huggingface.co/papers/2612.45939",
+        "arxiv": "https://arxiv.org/abs/2612.45939"
+      },
+      {
+        "id": "2612.48731",
+        "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+        "authors": "Hongcheng Gao、Zelin Zheng、Alex Zhou 等",
+        "topics": [
+          "物理理解",
+          "执行验证",
+          "多模态模型"
+        ],
+        "explainer": "据作者摘要，VisionCoder 从视频重建可执行的交互式 3D 仿真，以物理环境检验生成结果；训练数据含 6,311 个物体、1,309 类。仅用单物体重建训练后，作者报告 VSI-Bench 与 MMSI-Bench 分别提高 3.4 和 2.5 个百分点，机器人操作基准最高提高 5.2 个百分点、推理 token 最多减少 43%。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.48731",
+        "arxiv": "https://arxiv.org/abs/2612.48731"
+      },
+      {
+        "id": "2612.47186",
+        "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+        "authors": "Zijie Wu、Wenbo Hu、Wangbo Yu 等",
+        "topics": [
+          "世界模型",
+          "三维记忆",
+          "长期一致性"
+        ],
+        "explainer": "据作者摘要，WorldBind 将三维表面元几何与历史关键帧纹理结合，通过跨视角一致性保护记忆更新并生成对齐的条件视图。作者报告在记忆污染、反复回访及长时漫游评测中减少闭环漂移，保持紧凑记忆并优于所比较的三维和检索式方法。",
+        "why": null,
+        "priority": 1,
+        "project": "https://jarrentwu1031.github.io/WorldBind/",
+        "github": "https://github.com/TencentARC/WorldBind",
+        "huggingface": "https://huggingface.co/papers/2612.47186",
+        "arxiv": "https://arxiv.org/abs/2612.47186"
+      },
+      {
+        "id": "2612.48151",
+        "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+        "authors": "Kishan Panaganti、Zixun Huang、Haitao Mi、Leowei Liang",
+        "topics": [
+          "交互 Agent",
+          "强化学习",
+          "长链路信用分配"
+        ],
+        "explainer": "据作者摘要，Multi-Turn FlowBalance 与 FlowRL 利用完整交互结果训练策略，区分 Agent 的动作和环境观察，使分段训练仍保留回合级反馈。八种 ALFWorld/AppWorld 模型环境组合的匹配预算比较中，Flow 方法均领先；FlowRL 相对 GRPO 的成功率增益最高分别为 4.69 和 5.91 个百分点。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.48151",
+        "arxiv": "https://arxiv.org/abs/2612.48151"
+      },
+      {
+        "id": "2612.47800",
+        "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+        "authors": "Chak-Wing Mak、Zewen Yang、Xiaojie Zhang 等",
+        "topics": [
+          "机器人评测",
+          "长链路操作",
+          "完成度"
+        ],
+        "explainer": "据作者摘要，TOWER 以积木塔的接触和结构稳定性构建六类双臂操作任务，含 6,000 条真实遥操作及 6,000 条仿真示范。48 个真实与仿真配对设置、960 条人工评分轨迹中，零二元成功率仍可掩盖 11.9%–77.5% 的部分完成度；真实与仿真得分相关系数为 0.880。",
+        "why": null,
+        "priority": 1,
+        "project": "https://tower-benchmark.com",
+        "github": "https://github.com/tower-benchmark/TOWER",
+        "huggingface": "https://huggingface.co/papers/2612.47800",
+        "arxiv": "https://arxiv.org/abs/2612.47800"
+      },
+      {
+        "id": "2612.46283",
+        "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+        "authors": "Kangjie Chen、Xiangyu Li、Boyi Sun 等",
+        "topics": [
+          "机器人 Agent",
+          "技能复用",
+          "推理效率"
+        ],
+        "explainer": "据作者摘要，Instant-RUA 复用成功程序，仅在迁移或局部修复失败时调用语言模型。固定库的六个仿真套件中，成功率由 82.6% 提至 95.9%，共同成功任务的合并耗时提速 8.44 倍；另一个在线建库实验含首次访问，提速 3.70 倍，成功率 95.8% 降至 95.1%。",
+        "why": null,
+        "priority": 1,
+        "project": "https://chenkangjie1123.github.io/Instant-RUA/",
+        "github": "https://github.com/chenkangjie1123/Instant-RUA",
+        "huggingface": "https://huggingface.co/papers/2612.46283",
+        "arxiv": "https://arxiv.org/abs/2612.46283"
+      },
+      {
+        "id": "2612.48085",
+        "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+        "authors": "Guanjie Chen、Runjia Qian、Zile Wang 等",
+        "topics": [
+          "世界动作模型",
+          "公开数据",
+          "机器人学习"
+        ],
+        "explainer": "据作者摘要，WeaveWAM 是约 31B 参数的因果世界动作模型，利用公开人类与机器人数据完成预训练及中期训练，分离视觉目标生成和闭环动作更新。作者报告 RoboTwin 2.0 成功率 96.37%，探索性 RoboDojo 裸模型 28.53%、加入轻量 Harness 31.48%；另有真实双臂实验，不能将不同环境的结果混为一谈。",
+        "why": null,
+        "priority": 1,
+        "project": "https://guanjiechen118.github.io/WeaveWAM/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.48085",
+        "arxiv": "https://arxiv.org/abs/2612.48085"
+      },
+      {
+        "id": "2612.43824",
+        "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+        "authors": "Tianfei Ren、Minhao Jing、Haodong Li 等",
+        "topics": [
+          "多模态 Agent",
+          "Blender",
+          "可执行验证"
+        ],
+        "explainer": "据作者摘要，BlenderWorks 包含 67 项构建、动画和修复任务，先绑定语义部件，再用 505 项可执行检查验证几何、运动学及原始内容保留。八个模型比较中 GPT-6.2 Sol 得分最高为 81.4%，但完整任务完成率仅 49.3%；逼真渲染不代表三维产物真正可用。",
+        "why": null,
+        "priority": 1,
+        "project": "https://nopnor.github.io/BlenderWorks/",
+        "github": "https://github.com/nopnor/BlenderWorks",
+        "huggingface": "https://huggingface.co/papers/2612.43824",
+        "arxiv": "https://arxiv.org/abs/2612.43824"
+      },
+      {
+        "id": "2612.47620",
+        "title": "Learning the dynamics of clinical trajectories during hospitalization",
+        "authors": "The LYNIC Project Team",
+        "topics": [
+          "医疗世界模型",
+          "时序建模",
+          "临床数据"
+        ],
+        "explainer": "据作者摘要，LYNIC 基于 5.064 亿临床事件学习住院轨迹，预训练涉及 149 万患者、209 万次住院；两个医院队列的 606 项预测与检索任务检验冻结表征的迁移能力。这是回顾性研究评测，不等于临床应用已获验证。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.47620",
+        "arxiv": "https://arxiv.org/abs/2612.47620"
+      },
+      {
+        "id": "2612.46912",
+        "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+        "authors": "Yiyang Cai、Nan Chen、Rongchang Xie 等",
+        "topics": [
+          "视频生成",
+          "流式交互",
+          "长时一致性"
+        ],
+        "explainer": "据作者摘要，StreamingR2V 支持长视频生成期间增删参考主体，降低历史画面对新主体的干扰，并在训练中模拟历史误差积累；作者在主体进出场评测中报告长期一致性与交互遵循改善。",
+        "why": null,
+        "priority": 2,
+        "project": "https://sr2v-demo.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.46912",
+        "arxiv": "https://arxiv.org/abs/2612.46912"
+      },
+      {
+        "id": "2612.31360",
+        "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+        "authors": "Kiet A. Nguyen、Aneesh Vartakavi、Serdar Cellat、Ismini Lourentzou",
+        "topics": [
+          "图像补全",
+          "三维几何",
+          "多视角"
+        ],
+        "explainer": "据作者摘要，WEAVE 利用冻结几何模型预测的位姿与深度对齐参考图，融合整体及单视角的互补信息；作者报告在 MegaDepth 和 RealBench 上无需逐场景优化即可改善重建质量。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.31360",
+        "arxiv": "https://arxiv.org/abs/2612.31360"
       }
     ]
   },
