@@ -2,7 +2,7 @@
   {
     "date": "2027-01-01",
     "title": "1 月 1 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 8 篇，本站收录全部 8 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 12 篇，本站收录全部 12 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43762",
@@ -139,6 +139,74 @@
         "github": "https://github.com/chenyuen0103/causalmix-benchmark",
         "huggingface": "https://huggingface.co/papers/2612.47348",
         "arxiv": "https://arxiv.org/abs/2612.47348"
+      },
+      {
+        "id": "2612.51119",
+        "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+        "authors": "Zengyi Wo、Yukang Cao、Shiyu Zhang 等",
+        "topics": [
+          "机器人 Agent",
+          "失败回放",
+          "纠错训练"
+        ],
+        "explainer": "据作者摘要，RoboITT 将失败轨迹在错误出现之前及出现时分别回放，以学习预防和恢复，并利用纠正后的有效片段继续训练。两轮后，50 项 RoboTwin 2.0 任务 Clean 成功率从 70.68% 提升至 83.28%，Random 从 43.74% 提升至 57.14%；五项真实任务平均从 14% 提升至 84%，两类评测范围不同。",
+        "why": null,
+        "priority": 1,
+        "project": "https://wozengyi.github.io/RoboITT/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.51119",
+        "arxiv": "https://arxiv.org/abs/2612.51119"
+      },
+      {
+        "id": "2612.47860",
+        "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+        "authors": "Yan Jiang、Yanran Tang、Ruihong Qiu 等",
+        "topics": [
+          "扩散语言模型",
+          "强化学习",
+          "自适应计算"
+        ],
+        "explainer": "据作者摘要，HiBlock 将扩散 LLM 的生成块大小从固定超参数改为可学习决策，高层根据任务选块大小，低层生成文本，通过 GRPO 训练两个层次的策略。作者在 13 个基准报告跨领域泛化改善，摘要未提供具体增益数据。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.47860",
+        "arxiv": "https://arxiv.org/abs/2612.47860"
+      },
+      {
+        "id": "2612.49429",
+        "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+        "authors": "Dejan Čugalj",
+        "topics": [
+          "语音数据",
+          "强制对齐",
+          "塞尔维亚语"
+        ],
+        "explainer": "据作者摘要，汇集 419 个议会开会日的 2,150.7 小时公开语音，与官方文字记录配对，提供词及字母时间标注；作者披露筛选规则和排除数据，便于研究语音对齐。",
+        "why": null,
+        "priority": 2,
+        "project": "https://huggingface.co/datasets/datatab/serbian-parliament-2013-2022-aligned",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.49429",
+        "arxiv": "https://arxiv.org/abs/2612.49429"
+      },
+      {
+        "id": "2612.50249",
+        "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+        "authors": "Qing Xu、Zhen Chen",
+        "topics": [
+          "算法搜索",
+          "医学图像",
+          "轻量分割"
+        ],
+        "explainer": "据作者摘要，ReClassic 使用 LLM 辅助搜索传统图像分割算法，最终推理不调用模型；作者报告在若干医学图像数据集上 Dice 可匹配或超过七种深度网络，单 CPU 线程耗时 15–32 ms/图。这是基准结果，并非临床有效性验证。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.50249",
+        "arxiv": "https://arxiv.org/abs/2612.50249"
       }
     ]
   },
