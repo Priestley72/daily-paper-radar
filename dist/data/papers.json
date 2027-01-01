@@ -2,7 +2,7 @@
   {
     "date": "2027-01-01",
     "title": "1 月 1 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 12 篇，本站收录全部 12 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 13 篇，本站收录全部 13 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43762",
@@ -173,6 +173,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.47860",
         "arxiv": "https://arxiv.org/abs/2612.47860"
+      },
+      {
+        "id": "2612.49350",
+        "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+        "authors": "Yiming Ma、Vicky Goh、Sebastien Ourselin 等",
+        "topics": [
+          "视觉表征",
+          "自监督训练",
+          "多模态医学影像"
+        ],
+        "explainer": "据作者摘要，PAVE 以遮挡视图和完整上下文视图共享教师目标，减少高分辨率医学图像训练开销。768×768 设置中峰值 GPU 显存减少 60%、单步时间减少 22%；联合训练的 PAVE-MoE 在八项基准中七项优于 DINOv3 训练方案，属于表征评测而非临床验证。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/Yiming-M/PAVE",
+        "huggingface": "https://huggingface.co/papers/2612.49350",
+        "arxiv": "https://arxiv.org/abs/2612.49350"
       },
       {
         "id": "2612.49429",
