@@ -2,7 +2,7 @@
   {
     "date": "2027-01-01",
     "title": "1 月 1 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 13 篇，本站收录全部 13 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 14 篇，本站收录全部 14 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43762",
@@ -224,6 +224,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.50249",
         "arxiv": "https://arxiv.org/abs/2612.50249"
+      },
+      {
+        "id": "2612.51060",
+        "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+        "authors": "Eyüpcan Çelik、Mehmet Kemal Güllü",
+        "topics": [
+          "联邦学习",
+          "对抗鲁棒性",
+          "防御评测"
+        ],
+        "explainer": "据作者摘要，ARM-FAT 自适应调整混合样本训练目标，以改善联邦学习中的对抗鲁棒性；在四个图像分类数据集及不同聚合、客户端条件下，作者报告防御表现优于或接近所比较基线。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": "https://github.com/Skyress1/ARM-FAT",
+        "huggingface": "https://huggingface.co/papers/2612.51060",
+        "arxiv": "https://arxiv.org/abs/2612.51060"
       }
     ]
   },
