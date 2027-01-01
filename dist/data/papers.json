@@ -1,8 +1,49 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "1 月 1 日 Hugging Face 论文速览",
+    "summary": "核对时 Hugging Face 日榜可见 2 篇，本站收录全部 2 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "papers": [
+      {
+        "id": "2612.43762",
+        "title": "In Search of Lost Consistency in Dataset Distillation",
+        "authors": "Dingcheng Duan、Haoyang Liu、Weichen Zhou 等",
+        "topics": [
+          "数据蒸馏",
+          "评测一致性",
+          "搜索成本"
+        ],
+        "explainer": "据作者摘要，DataDistillBed 覆盖 13 种蒸馏方法与五个数据集，区分下游准确率和搜索排序一致性。每类 50 张图时，对训练超参数的中位 Spearman 相关系数为 0.83，对网络架构仅 0.52；蒸馏数据尚不能在相同预算下全面替代原数据，作为搜索首阶段则在模拟搜索实验中以约一半成本匹配最强全数据基线。",
+        "why": null,
+        "priority": 1,
+        "project": "https://namelessness5.github.io/datadistillbed/",
+        "github": "https://github.com/Namelessness5/datadistillbed",
+        "huggingface": "https://huggingface.co/papers/2612.43762",
+        "arxiv": "https://arxiv.org/abs/2612.43762"
+      },
+      {
+        "id": "2612.48314",
+        "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+        "authors": "Yanlin Li、Hongzhan Lin、Meng Luo 等",
+        "topics": [
+          "全模态 Agent",
+          "可执行状态",
+          "多轮一致性"
+        ],
+        "explainer": "据作者摘要，UniPR 将事实、实体、关系与带时间的事件存入统一可执行程序，通过不同模态的实现层生成输出。作者以一个预训练多模态模型实现免训练的理解、输出与多轮修改，报告语义一致性及跨轮内容保留优于所比较的统一模型；摘要未给出量化结果。",
+        "why": null,
+        "priority": 1,
+        "project": "https://omni-galaxies.github.io/UniPR/",
+        "github": "https://github.com/Omni-Galaxies/UniPR",
+        "huggingface": "https://huggingface.co/papers/2612.48314",
+        "arxiv": "https://arxiv.org/abs/2612.48314"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "12 月 31 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 51 篇，本站收录全部 51 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 53 篇，本站收录全部 53 篇。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.47191",
@@ -668,6 +709,23 @@
         "arxiv": "https://arxiv.org/abs/2612.49042"
       },
       {
+        "id": "2612.45789",
+        "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+        "authors": "Lalit Yadav、Swaitlana Agnihotri",
+        "topics": [
+          "Agent 交接",
+          "过期状态",
+          "评测可靠性"
+        ],
+        "explainer": "据作者摘要，研究用成对隐藏世界同时考查交接后错误提交与正确任务完成，防止把一律不执行视为稳健。在 65 个零错误提交的模型与呈现方式组合中，22 个未达到 90% 完成率；受控实验显示明确区分新旧状态有助于稳健交接，但在不同模型间仍有失效，不能据零错误提交推断普遍可靠性。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.45789",
+        "arxiv": "https://arxiv.org/abs/2612.45789"
+      },
+      {
         "id": "2612.47620",
         "title": "Learning the dynamics of clinical trajectories during hospitalization",
         "authors": "The LYNIC Project Team",
@@ -870,6 +928,23 @@
         "github": null,
         "huggingface": "https://huggingface.co/papers/2612.33914",
         "arxiv": "https://arxiv.org/abs/2612.33914"
+      },
+      {
+        "id": "2612.48191",
+        "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+        "authors": "Wentao Li、Honghao Chen、Jiangjie Qiu 等",
+        "topics": [
+          "催化剂研究",
+          "科学计算",
+          "生成建模"
+        ],
+        "explainer": "据作者摘要，CatPass 研究结合物理模型的生成式催化反应能垒预测，作者报告四域分布外测试中位误差为 0.070 eV；外部 DFT 路径为 0.125 eV。这是计算筛选评测，并非实际催化实验验证。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.48191",
+        "arxiv": "https://arxiv.org/abs/2612.48191"
       }
     ]
   },
