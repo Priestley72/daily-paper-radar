@@ -2,7 +2,7 @@
   {
     "date": "2027-01-01",
     "title": "1 月 1 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 14 篇，本站收录全部 14 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 18 篇，本站收录全部 18 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43762",
@@ -190,6 +190,74 @@
         "github": "https://github.com/Yiming-M/PAVE",
         "huggingface": "https://huggingface.co/papers/2612.49350",
         "arxiv": "https://arxiv.org/abs/2612.49350"
+      },
+      {
+        "id": "2612.39189",
+        "title": "MetaEnv: Learning to Build an Agent-Native World",
+        "authors": "Zihao Li、Sirui Chen、Xuying Ning 等",
+        "topics": [
+          "Agent 环境",
+          "经验迁移",
+          "适配器"
+        ],
+        "explainer": "据作者摘要，MetaEnv 研究反向适配环境而非只训练 Agent：从以人为中心的环境经验提炼通用原则，并检索与目标环境相似的案例，结合本地探索构建适配器。作者报告在多个现实场景基准上优于对比方案，摘要未给出量化结果。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/Violet24K/MetaEnv",
+        "huggingface": "https://huggingface.co/papers/2612.39189",
+        "arxiv": "https://arxiv.org/abs/2612.39189"
+      },
+      {
+        "id": "2612.49973",
+        "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+        "authors": "Cai Xu、Zheyuan Yang、Yilun Zhao",
+        "topics": [
+          "AI 科研",
+          "消融设计",
+          "评测"
+        ],
+        "explainer": "据作者摘要，ABForge 将消融实验拆为目标识别及受控实验方案生成，用基于论文的审查环节构建训练数据。Ablation-Eval 共 1,000 个专家标注实例；200 个评测实例上，8B 模型目标识别得分 45.8→59.2，实验设计 51.8→67.8；去掉审查环节后后者降低 10.3 点。方案评分并非已执行实验的科学结论。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/SlowGuess/Abforge",
+        "huggingface": "https://huggingface.co/papers/2612.49973",
+        "arxiv": "https://arxiv.org/abs/2612.49973"
+      },
+      {
+        "id": "2612.48539",
+        "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+        "authors": "Yingbo Xiao、Zhenyu Li、Bin Hu 等",
+        "topics": [
+          "Coding Agent",
+          "三维场景",
+          "可编辑重建"
+        ],
+        "explainer": "据作者摘要，ReconViaGen-Agent 将复杂物体交给专用三维模型，再由 Coding Agent 构建房间结构、材质与灯光。ReconSceneNet 包含逾 1,000 个室内场景的 61,062 个物体实例；在不更新开放权重 VLM 的情况下，作者报告 ScanNet++ 上两个模型的渲染质量和深度准确率改善。",
+        "why": null,
+        "priority": 1,
+        "project": "https://akirikka.github.io/ReconViaGen-Agent/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.48539",
+        "arxiv": "https://arxiv.org/abs/2612.48539"
+      },
+      {
+        "id": "2612.48018",
+        "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+        "authors": "Arya Fayyazi、Saeid Shokoufa、Seyedarmin Azizi 等",
+        "topics": [
+          "LLM 记忆",
+          "事实更新",
+          "注意力干预"
+        ],
+        "explainer": "据作者摘要，RII 在推理中降低旧信息的竞争影响，缓解同一事实多次修改后的过期回答。每个键更新 24 次的列表测试中，Qwen2.5-7B 准确率从 0.017 提至 0.733，72B 从 0.457 提至 0.664；修订事实问题上 14 个模型中 10 个改善，但可能损害与旧事实相似的有效信息。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": "https://github.com/AryaFayyazi/RII",
+        "huggingface": "https://huggingface.co/papers/2612.48018",
+        "arxiv": "https://arxiv.org/abs/2612.48018"
       },
       {
         "id": "2612.49429",
