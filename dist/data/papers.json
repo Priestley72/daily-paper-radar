@@ -2,7 +2,7 @@
   {
     "date": "2026-12-31",
     "title": "12 月 31 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 49 篇，本站收录全部 49 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 51 篇，本站收录全部 51 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.47191",
@@ -836,6 +836,40 @@
         "github": "https://github.com/dqj5182/ByteHand_RELEASE",
         "huggingface": "https://huggingface.co/papers/2612.47693",
         "arxiv": "https://arxiv.org/abs/2612.47693"
+      },
+      {
+        "id": "2612.36047",
+        "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+        "authors": "Hugo Moison、Liam Smyth、Stephen Kerr 等",
+        "topics": [
+          "材料模拟",
+          "动力学蒙特卡洛",
+          "科学计算"
+        ],
+        "explainer": "据作者摘要，pyKMC 动态构建原子尺度事件目录并复用相似局部环境中的机制；作者报告在多个材料扩散及缺陷模拟中达到毫秒时间尺度，镍材料测试较前代 kinetic ART 提速 39 倍。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36047",
+        "arxiv": "https://arxiv.org/abs/2612.36047"
+      },
+      {
+        "id": "2612.33914",
+        "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+        "authors": "Rohit Goswami",
+        "topics": [
+          "黎曼度量",
+          "势能面",
+          "数值优化"
+        ],
+        "explainer": "据作者摘要，研究使用对称不变描述符构造势能面搜索的黎曼度量。在两个机器学习原子间势上，作者报告相对笛卡尔坐标方法，力计算次数降至 0.56–0.71 倍；搜索结果仍取决于度量及测试问题。",
+        "why": null,
+        "priority": 2,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.33914",
+        "arxiv": "https://arxiv.org/abs/2612.33914"
       }
     ]
   },
