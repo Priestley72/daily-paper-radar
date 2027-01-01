@@ -2,7 +2,7 @@
   {
     "date": "2027-01-01",
     "title": "1 月 1 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录全部 6 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 8 篇，本站收录全部 8 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43762",
@@ -105,6 +105,40 @@
         "github": "https://github.com/Zanue/Dropout-Forcing",
         "huggingface": "https://huggingface.co/papers/2612.49296",
         "arxiv": "https://arxiv.org/abs/2612.49296"
+      },
+      {
+        "id": "2609.37656",
+        "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+        "authors": "Bowen Yuan、Danny Wang、Ruihong Qiu 等",
+        "topics": [
+          "视觉 token",
+          "归因分析",
+          "多模态推理"
+        ],
+        "explainer": "据作者摘要，VTrace 汇总视觉证据通过中间推理 token 影响输出的直接与间接路径，再用模态贡献校准图文分数，以改善统一排序。作者在六项视觉推理基准和七种对比方法中报告更忠实的归因；依据是输入扰动后的回复似然变化，并非被剪除 token 的准确率实验或人工标注的唯一正确证据。",
+        "why": null,
+        "priority": 1,
+        "project": "https://vtrace-attribution.github.io/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2609.37656",
+        "arxiv": "https://arxiv.org/abs/2609.37656"
+      },
+      {
+        "id": "2612.47348",
+        "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+        "authors": "Yuen Chen、Hari Sundaram、Han Zhao",
+        "topics": [
+          "因果发现",
+          "证据与先验",
+          "控制变量评测"
+        ],
+        "explainer": "据作者摘要，CausalMix 通过固定语义或数值信息分别干预另一来源，评测模型究竟使用什么证据。七个 LLM 与 31 个因果图的实验中，GPT-6-Astra 加入样本后平均有向边 F1 从 53.32% 提升到 62.63%；大型图受上下文限制，在改变关系但保留变量名的测试中仅恢复 52.13% 的新边。",
+        "why": null,
+        "priority": 1,
+        "project": "https://chenyuen0103.github.io/causalmix/",
+        "github": "https://github.com/chenyuen0103/causalmix-benchmark",
+        "huggingface": "https://huggingface.co/papers/2612.47348",
+        "arxiv": "https://arxiv.org/abs/2612.47348"
       }
     ]
   },
