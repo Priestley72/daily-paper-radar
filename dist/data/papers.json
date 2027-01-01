@@ -2,7 +2,7 @@
   {
     "date": "2027-01-01",
     "title": "1 月 1 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 2 篇，本站收录全部 2 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 6 篇，本站收录全部 6 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43762",
@@ -37,6 +37,74 @@
         "github": "https://github.com/Omni-Galaxies/UniPR",
         "huggingface": "https://huggingface.co/papers/2612.48314",
         "arxiv": "https://arxiv.org/abs/2612.48314"
+      },
+      {
+        "id": "2612.51192",
+        "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+        "authors": "Junyu Zhang、Mingtong Zhang、Runpei Dong 等",
+        "topics": [
+          "世界动作模型",
+          "机器人自改进",
+          "视频监督"
+        ],
+        "explainer": "据作者摘要，DreamOne 利用统一世界动作模型生成可能的未来视频，再由视觉理解能力选择符合任务的想象轨迹用于测试时微调，不需要额外动作示范。作者报告仿真与真实 Franka 操作实验中，未见任务泛化能力改善，并通过迭代训练进一步提升；视频判断仍不等于实际操作成功。",
+        "why": null,
+        "priority": 1,
+        "project": "https://projects.thelabone.org/dreamone/",
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.51192",
+        "arxiv": "https://arxiv.org/abs/2612.51192"
+      },
+      {
+        "id": "2612.44359",
+        "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+        "authors": "Xuanwang Zhang、Yuteng Han、Xinyu Liu 等",
+        "topics": [
+          "Coding Agent",
+          "Web Agent",
+          "跨层产物验证"
+        ],
+        "explainer": "据作者摘要，webProgramBench 在受控基准中要求 Agent 通过参考应用交互重建可部署行为，并联合检验界面、服务和持久化层。40 个应用、六个领域，包含 14,302 个已验证可执行测试和 526,229 条断言；所测五个前沿模型均未在任一应用达到近完整重建要求的 95% 测试通过率。",
+        "why": null,
+        "priority": 1,
+        "project": "https://webprogrambench.com/",
+        "github": "https://github.com/NJUNLP/webProgramBench",
+        "huggingface": "https://huggingface.co/papers/2612.44359",
+        "arxiv": "https://arxiv.org/abs/2612.44359"
+      },
+      {
+        "id": "2612.47935",
+        "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+        "authors": "Weifeng Lin、Xuecheng Wu、Ruiqi Yan 等",
+        "topics": [
+          "机器人 Agent",
+          "快慢策略路由",
+          "成本优化"
+        ],
+        "explainer": "据作者摘要，Reflex-RUA 将常规动作交给快速策略，由轻量监测模型在停滞、失败或高精度需求时引入慢速分支。RoboDojo 上 Turbo 达到 80.1% 成功率，API 成本较 HexaShell 降低 31.9%；Flash 成功率为 71.5%，较同一基线 API 成本下降 69.7%、运行时间下降 31.6%，体现成功率与费用的折中。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.47935",
+        "arxiv": "https://arxiv.org/abs/2612.47935"
+      },
+      {
+        "id": "2612.49296",
+        "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+        "authors": "Zanwei Zhou、Yizhen Zhang、Xijun Wang 等",
+        "topics": [
+          "长视频生成",
+          "历史缓存",
+          "训练正则"
+        ],
+        "explainer": "据作者摘要，Dropout Forcing 训练时随机屏蔽历史值而保留注意力归一化，并让模型适应不完整历史。三种视频生成框架的 60 秒及 240 秒评测中，作者报告质量、动态及稳定性改善，每段推理延迟减少 11.1%；这不是整视频生成耗时的直接测量。",
+        "why": null,
+        "priority": 1,
+        "project": "https://zanue.github.io/dropout-forcing/",
+        "github": "https://github.com/Zanue/Dropout-Forcing",
+        "huggingface": "https://huggingface.co/papers/2612.49296",
+        "arxiv": "https://arxiv.org/abs/2612.49296"
       }
     ]
   },
