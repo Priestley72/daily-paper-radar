@@ -2,7 +2,7 @@
   {
     "date": "2027-01-01",
     "title": "1 月 1 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 20 篇，本站收录全部 20 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 21 篇，本站收录全部 21 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43762",
@@ -292,6 +292,23 @@
         "github": "https://github.com/CCSunrain/ACGaussian",
         "huggingface": "https://huggingface.co/papers/2612.41929",
         "arxiv": "https://arxiv.org/abs/2612.41929"
+      },
+      {
+        "id": "2612.36489",
+        "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+        "authors": "Jie Zhang",
+        "topics": [
+          "机器人 Agent",
+          "示范数据",
+          "鲁棒性评估"
+        ],
+        "explainer": "据作者摘要，框架在策略训练前通过质量与摩擦扰动复测示范轨迹，识别偶然成功但不稳健的数据，并复用或替换其来源。两项插入任务、四种机械臂共审查 1,300 条示范，905 条被标记的示范中 677 条（74.8%）找到经复核的稳健替代；Square-IIWA 测试中修复 1,000 条示范中的 380 条后，行为克隆在物理扰动下的成功率由 58.0% 升至 80.3%，不代表通用真实环境表现。",
+        "why": null,
+        "priority": 1,
+        "project": null,
+        "github": null,
+        "huggingface": "https://huggingface.co/papers/2612.36489",
+        "arxiv": "https://arxiv.org/abs/2612.36489"
       },
       {
         "id": "2612.49429",
