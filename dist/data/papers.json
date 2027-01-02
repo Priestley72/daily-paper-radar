@@ -2,7 +2,7 @@
   {
     "date": "2027-01-01",
     "title": "1 月 1 日 Hugging Face 论文速览",
-    "summary": "核对时 Hugging Face 日榜可见 18 篇，本站收录全部 18 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
+    "summary": "核对时 Hugging Face 日榜可见 20 篇，本站收录全部 20 篇，榜单仍可能新增。简介依据作者公开摘要整理。",
     "papers": [
       {
         "id": "2612.43762",
@@ -258,6 +258,40 @@
         "github": "https://github.com/AryaFayyazi/RII",
         "huggingface": "https://huggingface.co/papers/2612.48018",
         "arxiv": "https://arxiv.org/abs/2612.48018"
+      },
+      {
+        "id": "2612.49288",
+        "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+        "authors": "Chong Zeng、Xuanda Yang、Lvmin Zhang 等",
+        "topics": [
+          "Coding Agent",
+          "Blender",
+          "可微优化"
+        ],
+        "explainer": "据作者摘要，MatDuet 使用视频模型生成多光照和视角下的材质参考，再交替进行代码结构搜索与可微渲染参数拟合，得到仍可编辑的 Blender 材质程序。作者在合成、现有材质和真实照片数据集上报告 LPIPS 相较各自最强基线降低 9.3%–26.1%；生成参考是估计而非物理测量。",
+        "why": null,
+        "priority": 1,
+        "project": "https://matduet-agent.github.io/",
+        "github": "https://github.com/iamNCJ/MatDuet",
+        "huggingface": "https://huggingface.co/papers/2612.49288",
+        "arxiv": "https://arxiv.org/abs/2612.49288"
+      },
+      {
+        "id": "2612.41929",
+        "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+        "authors": "Xu Wang、Haojie Chen、Lingzhuo Liu 等",
+        "topics": [
+          "3D Gaussian Splatting",
+          "语义压缩",
+          "视觉表征"
+        ],
+        "explainer": "据作者摘要，ACGaussian 对既有三维高斯的语义特征进行区域共享与压缩，保持原几何及下游渲染接口。3D-OVS 实验中语义载体从 625.9 MB 降至 0.8 MB，mIoU 由 86.7 降至 86.2；这是语义存储压缩，不等同于完整场景存储量。",
+        "why": null,
+        "priority": 1,
+        "project": "https://ccsunrain.github.io/ACGaussian/",
+        "github": "https://github.com/CCSunrain/ACGaussian",
+        "huggingface": "https://huggingface.co/papers/2612.41929",
+        "arxiv": "https://arxiv.org/abs/2612.41929"
       },
       {
         "id": "2612.49429",
